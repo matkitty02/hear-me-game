@@ -1,15 +1,20 @@
-/* Sketchbook look. Palette from the art prompt: pale scooter blue, brick red, leaf green, convenience-store yellow. */
+/* Sketchbook layout, coloured with the film's poster palette. */
 :root {
-  --paper: #f6f1e6;
-  --paper-2: #fbf8f1;
-  --ink: #2b2a28;
-  --ink-soft: #5d5a54;
-  --line: #c9c0ad;
-  --blue: #8fb8d6;
-  --blue-deep: #3f6f93;
-  --brick: #b5543c;
-  --leaf: #6f9a5b;
-  --yellow: #f2c84b;
+  /* Taken from the two official posters: hazy overexposed summer light, pale sky blue,
+     mint and soft pink (the two title colours), aqua, sunlit leaf green, navy darks. */
+  --paper: #f5f9fc;
+  --paper-2: #ffffff;
+  --ink: #2a3445;
+  --ink-soft: #5c6878;
+  --line: #c9d6e3;
+  --sky: #c4dcf2;
+  --sky-deep: #5f8fb8;
+  --mint: #8cc4ac;
+  --mint-deep: #3f8f74;
+  --pink: #f4b6c0;
+  --pink-deep: #d9707f;
+  --aqua: #47b5c9;
+  --leaf: #8fae8a;
   --radius: 14px;
   --hand: 'Gaegu', 'Comic Sans MS', cursive;
   --body: 'Gowun Dodum', system-ui, -apple-system, 'Segoe UI', sans-serif;
@@ -25,8 +30,9 @@ body {
   background-color: var(--paper);
   /* faint ruled-paper texture */
   background-image:
-    repeating-linear-gradient(0deg, transparent 0 31px, rgba(143, 184, 214, 0.18) 31px 32px),
-    radial-gradient(circle at 20% 10%, rgba(255, 255, 255, 0.7), transparent 60%);
+    radial-gradient(ellipse at 80% -10%, rgba(255, 255, 255, 0.95), transparent 55%),
+    linear-gradient(180deg, #d6e8f7 0%, var(--paper) 45%, #f3f8f2 100%);
+  background-attachment: fixed;
   color: var(--ink);
   font-family: var(--body);
   font-size: 17px;
@@ -39,7 +45,7 @@ body {
 h1, h2, h3 { font-family: var(--hand); font-weight: 700; line-height: 1.1; margin: 0 0 0.4em; }
 h2 { font-size: 2.2rem; }
 h3 { font-size: 1.5rem; }
-a { color: var(--blue-deep); }
+a { color: var(--sky-deep); }
 p { margin: 0 0 0.8em; }
 
 .screen { animation: fade-in 0.35s ease both; }
@@ -63,9 +69,9 @@ p { margin: 0 0 0.8em; }
 }
 .btn:hover { background: #fff; }
 .btn:active { transform: translate(2px, 2px); box-shadow: 1px 1px 0 var(--ink); }
-.btn:focus-visible, .link-btn:focus-visible, a:focus-visible { outline: 3px solid var(--blue-deep); outline-offset: 3px; }
-.btn-primary { background: var(--yellow); }
-.btn-primary:hover { background: #f6d56e; }
+.btn:focus-visible, .link-btn:focus-visible, a:focus-visible { outline: 3px solid var(--sky-deep); outline-offset: 3px; }
+.btn-primary { background: var(--pink); }
+.btn-primary:hover { background: #f8c6ce; }
 .btn-ghost { display: inline-block; width: auto; min-height: 44px; font-size: 1.15rem; box-shadow: none; border-color: var(--line); }
 .back { margin-bottom: 16px; }
 .link-btn {
@@ -76,9 +82,9 @@ p { margin: 0 0 0.8em; }
 /* Title */
 .screen-title { min-height: calc(100dvh - 64px); display: flex; flex-direction: column; justify-content: center; }
 .title-card { text-align: center; padding: 24px 8px; }
-.eyebrow { font-family: var(--hand); font-size: 1.15rem; color: var(--brick); letter-spacing: 0.02em; }
+.eyebrow { font-family: var(--hand); font-size: 1.15rem; color: var(--mint-deep); letter-spacing: 0.02em; }
 .title { font-size: clamp(3rem, 14vw, 5.2rem); margin: 0.1em 0 0.3em; transform: rotate(-1.5deg); }
-.title { text-shadow: 3px 3px 0 rgba(143, 184, 214, 0.55); }
+.title { text-shadow: 3px 3px 0 rgba(244, 182, 192, 0.6); }
 .premise { max-width: 30ch; margin: 0 auto 28px; font-size: 1.1rem; color: var(--ink-soft); }
 .menu { display: grid; gap: 14px; max-width: 320px; margin: 0 auto 12px; }
 
@@ -88,7 +94,7 @@ p { margin: 0 0 0.8em; }
   background: var(--paper-2);
   border: 2px solid var(--ink);
   border-radius: 6px 14px 8px 12px;
-  box-shadow: 4px 4px 0 rgba(43, 42, 40, 0.15);
+  box-shadow: 4px 4px 0 rgba(95, 143, 184, 0.18);
   padding: 18px;
   margin-bottom: 18px;
 }
@@ -104,7 +110,7 @@ p { margin: 0 0 0.8em; }
 .card { display: grid; gap: 14px; margin: 0; }
 .card h3 { font-size: 1.7rem; margin-bottom: 0.15em; }
 .card .ko { font-family: var(--body); font-size: 1rem; color: var(--ink-soft); font-weight: 400; }
-.role { font-weight: 700; color: var(--blue-deep); }
+.role { font-weight: 700; color: var(--sky-deep); }
 .actor { font-size: 0.88rem; color: var(--ink-soft); margin: 0; }
 .cards-small .card h3 { font-size: 1.4rem; }
 
@@ -117,22 +123,22 @@ p { margin: 0 0 0.8em; }
   display: grid;
   place-items: center;
   background:
-    repeating-linear-gradient(45deg, transparent 0 9px, rgba(43, 42, 40, 0.05) 9px 10px),
+    repeating-linear-gradient(45deg, transparent 0 9px, rgba(95, 143, 184, 0.07) 9px 10px),
     #fff;
   overflow: hidden;
 }
 .card-sketch img { width: 100%; height: 100%; object-fit: contain; }
 .sketch-initial { font: 700 1.9rem var(--hand); color: var(--line); transform: rotate(-4deg); }
 
-.card:nth-child(3n + 1) .sketch-initial { color: var(--blue); }
-.card:nth-child(3n + 2) .sketch-initial { color: var(--brick); opacity: 0.6; }
-.card:nth-child(3n + 3) .sketch-initial { color: var(--leaf); opacity: 0.7; }
+.card:nth-child(3n + 1) .sketch-initial { color: var(--sky-deep); opacity: 0.6; }
+.card:nth-child(3n + 2) .sketch-initial { color: var(--pink-deep); opacity: 0.6; }
+.card:nth-child(3n + 3) .sketch-initial { color: var(--aqua); opacity: 0.7; }
 
 .tag {
   display: inline-block; padding: 0 8px; border-radius: 999px;
   font: 400 0.75rem var(--body); vertical-align: middle;
 }
-.tag-confidence { background: #fdf0c4; color: #7a5b00; border: 1px solid #e8cf7a; }
+.tag-confidence { background: #fde7eb; color: #9a3f4e; border: 1px solid var(--pink); }
 
 .later { text-align: center; padding: 40px 18px; }
 
