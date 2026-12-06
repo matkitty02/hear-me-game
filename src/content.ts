@@ -2,6 +2,7 @@ import charactersFile from '../content/characters.json';
 import locationsFile from '../content/locations.json';
 import endingsFile from '../content/dialogue/endings.json';
 import creditsFile from '../content/credits.json';
+import { isChoice } from './game';
 import type { Content, Dialogue, Endings, Location, Character, District, Credits } from './types';
 
 // Every dialogue file except endings.json, keyed by file name.
@@ -26,7 +27,7 @@ export function loadContent(): Content {
     const id = path.split('/').pop()!.replace(/\.json$/, '');
     if (d.location !== id) warnings.push(`dialogue/${id}.json says location "${d.location}"`);
     d.beats.forEach((b, i) => {
-      const lines = 'choice' in b ? b.options.flatMap((o) => o.reply ?? []) : [b];
+      const lines = isChoice(b) ? b.options.flatMap((o) => o.reply ?? []) : [b];
       for (const l of lines) if (!MODES.includes(l.mode)) warnings.push(`dialogue/${id}.json beat ${i}: unknown mode "${l.mode}"`);
     });
     dialogue[id] = d;
@@ -66,10 +67,15 @@ export function contentSummary(c: Content): string {
   return `${c.locations.length} places · ${playable.length} playable · ${withNotes} with scene notes · ${photos} photos`;
 }
 
-/** "Yong-jun" from "Lee Yong-jun". Falls back to the id for unknown speakers. */
+/** "Yong-jun" from "Lee Yong-jun": drops the family name. */
+export function givenName(name: string): string {
+  return name.split(' ').slice(1).join(' ') || name;
+}
+
+/** Short name for a speaker id. Falls back to the id for unknown speakers. */
 export function speakerName(c: Content, id: string): string {
   const ch = c.characters.find((x) => x.id === id);
-  return ch ? ch.name.replace(/^(Lee|Seo|Jo)\s+/, '') : id;
+  return ch ? givenName(ch.name) : id;
 }
 
 /** Playable stops in story order: by filmOrder once the rewatch fills it in, otherwise file order. */
@@ -85,4 +91,9 @@ export function storyStops(c: Content): Location[] {
       return a.i - b.i;
     })
     .map((x) => x.l);
+}
+
+/** The one stop the player can play now, or undefined when the route is finished. */
+export function nextStop(c: Content, completed: string[]): Location | undefined {
+  return storyStops(c).find((s) => !completed.includes(s.id));
 }

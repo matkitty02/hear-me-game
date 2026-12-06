@@ -3,14 +3,16 @@
 import { h } from '../dom';
 import { go } from '../router';
 import { state } from '../game';
-import { storyStops } from '../content';
-import { openJournal } from '../ui';
+import { storyStops, nextStop } from '../content';
+import { notebookButton } from '../ui';
 import { backButton } from './common';
 import type { Content } from '../types';
 
+const STATUS_LABEL = { done: 'delivered', next: 'next stop', locked: 'locked' };
+
 export function mapScreen(c: Content): HTMLElement {
   const stops = storyStops(c);
-  const next = stops.find((s) => !state.completed.includes(s.id));
+  const next = nextStop(c, state.completed);
   const district = (id: string) => c.districts.find((d) => d.id === id)?.name ?? '';
   return h(
     'main',
@@ -19,7 +21,7 @@ export function mapScreen(c: Content): HTMLElement {
       'div',
       { class: 'topbar' },
       backButton(),
-      h('button', { class: 'btn btn-ghost', type: 'button', onclick: () => openJournal(c) }, 'Notebook'),
+      notebookButton(c),
     ),
     h('h2', {}, 'Delivery route'),
     h('p', { class: 'lede' }, next ? 'Ride to the next stop.' : 'Route finished. The ending arrives in milestone 5.'),
@@ -27,17 +29,15 @@ export function mapScreen(c: Content): HTMLElement {
       'ol',
       { class: 'stops' },
       ...stops.map((s) => {
-        const done = state.completed.includes(s.id);
-        const open = s === next;
-        const status = done ? 'done' : open ? 'next' : 'locked';
+        const status = state.completed.includes(s.id) ? 'done' : s === next ? 'next' : 'locked';
         return h(
           'li',
           { class: `stop stop-${status}` },
           h(
             'button',
-            { type: 'button', disabled: !open, onclick: () => go('scene', s.id) },
+            { type: 'button', disabled: status !== 'next', onclick: () => go('scene', s.id) },
             h('span', { class: 'stop-name' }, s.name),
-            h('span', { class: 'stop-meta' }, `${district(s.district)} · ${done ? 'delivered' : open ? 'next stop' : 'locked'}`),
+            h('span', { class: 'stop-meta' }, `${district(s.district)} · ${STATUS_LABEL[status]}`),
           ),
         );
       }),

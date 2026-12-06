@@ -1,8 +1,9 @@
 import { h } from '../dom';
-import { go } from '../router';
+import { go, onLeave } from '../router';
 import { state, save, passes, effectsOf, applyEffects, addJournal, isChoice } from '../game';
-import { speakerName, storyStops } from '../content';
-import { openJournal, toast } from '../ui';
+import { speakerName } from '../content';
+import { notebookButton, toast } from '../ui';
+import { backButton } from './common';
 import type { Content, Line, Mode, Sound } from '../types';
 
 const MODE_LABEL: Record<Mode, string> = {
@@ -16,14 +17,9 @@ const MODE_LABEL: Record<Mode, string> = {
 const SOUND_LEVEL: Record<Sound, number> = { street: 4, quiet: 2, muffled: 1, silence: 0 };
 
 export function sceneScreen(c: Content, id: string): HTMLElement {
-  const loc = c.locations.find((l) => l.id === id);
+  // main.ts only routes here for the next stop on the route, so both exist.
+  const loc = c.locations.find((l) => l.id === id)!;
   const dialogue = c.dialogue[id];
-  const next = storyStops(c).find((s) => !state.completed.includes(s.id));
-  // Only the next stop on the route can be played.
-  if (!loc || !dialogue || loc !== next) {
-    queueMicrotask(() => go('map'));
-    return h('main');
-  }
   if (state.current?.stop !== id) {
     state.current = { stop: id, beat: 0 };
     save();
@@ -54,9 +50,9 @@ export function sceneScreen(c: Content, id: string): HTMLElement {
     h(
       'div',
       { class: 'topbar' },
-      h('button', { class: 'btn btn-ghost', type: 'button', onclick: () => go('map') }, '← Route'),
+      backButton('map', 'Route'),
       h('span', { class: 'place' }, loc.name),
-      h('button', { class: 'btn btn-ghost', type: 'button', onclick: () => openJournal(c) }, 'Notebook'),
+      notebookButton(c),
     ),
     h(
       'div',
@@ -72,9 +68,9 @@ export function sceneScreen(c: Content, id: string): HTMLElement {
 
   // --- Showing beats ---
   function setSound(focusGaeul: boolean) {
-    const level = focusGaeul ? 0 : SOUND_LEVEL[loc!.sound];
+    const level = focusGaeul ? 0 : SOUND_LEVEL[loc.sound];
     sound.dataset.level = String(level);
-    soundLabel.textContent = focusGaeul ? 'silence' : loc!.sound;
+    soundLabel.textContent = focusGaeul ? 'silence' : loc.sound;
     sound.setAttribute('aria-label', `Sound: ${soundLabel.textContent}`);
   }
 
@@ -156,7 +152,6 @@ export function sceneScreen(c: Content, id: string): HTMLElement {
 
   // Keyboard on desktop: Enter / Space for Next, 1-3 for choices.
   const onKey = (e: KeyboardEvent) => {
-    if (!document.contains(root)) return window.removeEventListener('keydown', onKey);
     if (document.querySelector('dialog[open]')) return;
     const btns = actions.querySelectorAll<HTMLButtonElement>('button');
     if ((e.key === 'Enter' || e.key === ' ') && btns.length === 1 && btns[0].classList.contains('next')) {
@@ -168,6 +163,7 @@ export function sceneScreen(c: Content, id: string): HTMLElement {
     }
   };
   window.addEventListener('keydown', onKey);
+  onLeave(() => window.removeEventListener('keydown', onKey));
 
   step();
   return root;

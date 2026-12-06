@@ -45,7 +45,6 @@ export function mountDebug(c: Content): void {
   }
   panel.addEventListener('toggle', render);
   window.addEventListener('hashchange', render);
-  setInterval(() => panel.open && render(), 500);
   document.body.append(panel);
   render();
 }

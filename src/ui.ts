@@ -28,3 +28,7 @@ export function openJournal(c: Content): void {
   document.body.append(dialog);
   dialog.showModal();
 }
+
+export function notebookButton(c: Content): HTMLButtonElement {
+  return h('button', { class: 'btn btn-ghost', type: 'button', onclick: () => openJournal(c) }, 'Notebook');
+}

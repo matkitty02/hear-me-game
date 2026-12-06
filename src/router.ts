@@ -21,7 +21,18 @@ export function go(id: ScreenId, param?: string): void {
   else location.hash = hash;
 }
 
+// Cleanup for the screen being left (e.g. a window key listener). Run before each new screen renders.
+let leaving: (() => void)[] = [];
+export function onLeave(fn: () => void): void {
+  leaving.push(fn);
+}
+
 export function onRouteChange(render: (r: Route) => void): void {
-  window.addEventListener('hashchange', () => render(currentRoute()));
-  render(currentRoute());
+  const run = () => {
+    leaving.forEach((fn) => fn());
+    leaving = [];
+    render(currentRoute());
+  };
+  window.addEventListener('hashchange', run);
+  run();
 }

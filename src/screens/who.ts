@@ -1,5 +1,6 @@
 import { h } from '../dom';
 import { backButton, confidenceTag } from './common';
+import { givenName } from '../content';
 import type { Character, Content } from '../types';
 
 export function whoScreen(c: Content): HTMLElement {
@@ -18,7 +19,7 @@ export function whoScreen(c: Content): HTMLElement {
 }
 
 function card(ch: Character): HTMLElement {
-  const given = ch.name.replace(/^(Lee|Seo|Jo)\s+/, '');
+  const given = givenName(ch.name);
   return h(
     'article',
     { class: `card${ch.main ? ' card-main' : ''}` },
