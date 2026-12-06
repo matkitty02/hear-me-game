@@ -1,0 +1,66 @@
+import charactersFile from '../content/characters.json';
+import locationsFile from '../content/locations.json';
+import endingsFile from '../content/dialogue/endings.json';
+import creditsFile from '../content/credits.json';
+import type { Content, Dialogue, Endings, Location, Character, District, Credits } from './types';
+
+// Every dialogue file except endings.json, keyed by file name.
+const dialogueFiles = import.meta.glob<Dialogue>(['../content/dialogue/*.json', '!../content/dialogue/endings.json'], {
+  eager: true,
+  import: 'default',
+});
+
+const STOP_TYPES = ['delivery', 'conversation', 'passing', 'map-only'];
+const SOUNDS = ['street', 'quiet', 'muffled', 'silence'];
+const MODES = ['spoken', 'signed', 'written', 'narration', 'silent'];
+
+/** Loads every content file and checks the parts later milestones rely on. Problems become warnings, not crashes. */
+export function loadContent(): Content {
+  const warnings: string[] = [];
+  const characters = charactersFile.characters as Character[];
+  const districts = locationsFile.districts as District[];
+  const locations = locationsFile.locations as Location[];
+
+  const dialogue: Record<string, Dialogue> = {};
+  for (const [path, d] of Object.entries(dialogueFiles)) {
+    const id = path.split('/').pop()!.replace(/\.json$/, '');
+    if (d.location !== id) warnings.push(`dialogue/${id}.json says location "${d.location}"`);
+    for (const b of d.beats) {
+      if (!MODES.includes(b.mode)) warnings.push(`dialogue/${id}.json beat ${b.id}: unknown mode "${b.mode}"`);
+    }
+    dialogue[id] = d;
+  }
+
+  const ids = new Set<string>();
+  const districtIds = new Set(districts.map((d) => d.id));
+  for (const l of locations) {
+    if (ids.has(l.id)) warnings.push(`duplicate location id "${l.id}"`);
+    ids.add(l.id);
+    if (!districtIds.has(l.district)) warnings.push(`${l.id}: unknown district "${l.district}"`);
+    if (!STOP_TYPES.includes(l.type)) warnings.push(`${l.id}: unknown type "${l.type}"`);
+    if (!SOUNDS.includes(l.sound)) warnings.push(`${l.id}: unknown sound "${l.sound}"`);
+    if (l.type !== 'map-only' && !dialogue[l.id]) warnings.push(`${l.id}: playable stop has no dialogue file`);
+  }
+  for (const id of Object.keys(dialogue)) {
+    if (!ids.has(id)) warnings.push(`dialogue/${id}.json has no matching location`);
+  }
+
+  if (warnings.length) console.warn('[content]', warnings);
+  return {
+    characters,
+    districts,
+    locations,
+    dialogue,
+    endings: endingsFile as unknown as Endings,
+    credits: creditsFile as Credits,
+    warnings,
+  };
+}
+
+/** Short status line, shown on the title screen in dev builds. */
+export function contentSummary(c: Content): string {
+  const playable = c.locations.filter((l) => l.type !== 'map-only');
+  const withNotes = playable.filter((l) => l.sceneNotes).length;
+  const photos = c.locations.reduce((n, l) => n + l.fieldwork.photos.length, 0);
+  return `${c.locations.length} places · ${playable.length} playable · ${withNotes} with scene notes · ${photos} photos`;
+}

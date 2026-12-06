@@ -1,0 +1,13 @@
+{
+  "location": "hyewon",
+  "status": "needs-scene-notes",
+  "_note": "Placeholder. Dialogue is written only after Matina's scene notes for this stop exist (GAME_SPEC.md 8.3).",
+  "beats": [
+    {
+      "id": "placeholder",
+      "speaker": null,
+      "mode": "narration",
+      "text": "Scene notes needed: Bangulnae-ro 1-gil, in front of Hyewon Villa. This stop gets its dialogue after the rewatch notes are filled in."
+    }
+  ]
+}

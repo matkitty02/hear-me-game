@@ -1,0 +1,13 @@
+{
+  "location": "samseon-2",
+  "status": "needs-scene-notes",
+  "_note": "Placeholder. Dialogue is written only after Matina's scene notes for this stop exist (GAME_SPEC.md 8.3).",
+  "beats": [
+    {
+      "id": "placeholder",
+      "speaker": null,
+      "mode": "narration",
+      "text": "Scene notes needed: Samseongyo-ro (tree-lined road). This stop gets its dialogue after the rewatch notes are filled in."
+    }
+  ]
+}

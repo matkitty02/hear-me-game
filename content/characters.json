@@ -1,0 +1,71 @@
+{
+  "_note": "Who's who cards. Facts come only from GAME_SPEC.md section 5. 'confidence' mirrors the spec: '2+' = two or more sources, '1' = one source (check in the rewatch). 'art' is the clothes-and-hair description used by the sprite script (section 4); characters without 'art' get no sprite. Cards must not spoil the ending twist.",
+  "characters": [
+    {
+      "id": "yongjun",
+      "name": "Lee Yong-jun",
+      "nameKo": "이용준",
+      "actor": "Hong Kyung",
+      "role": "The player. Delivery rider for his family's lunchbox shop.",
+      "description": "A philosophy graduate looking for a job, with no clear idea of what he wants to do. His mother pushes him into delivering for the family lunchbox shop, so he spends his days on a scooter. He learned sign language when he was younger.",
+      "confidence": "2+",
+      "sprite": "yongjun",
+      "art": "early twenties, short dark hair, navy-and-white striped T-shirt, jeans, white sneakers, sometimes a light helmet; carries a lunchbox bag",
+      "main": true
+    },
+    {
+      "id": "yeoreum",
+      "name": "Seo Yeo-reum",
+      "nameKo": "서여름",
+      "actor": "Roh Yoon-seo",
+      "role": "Ga-eul's older sister. The person Yong-jun falls for.",
+      "description": "She works part-time jobs to pay for her younger sister's training, and she studies international sign language on the side. Her whole life is built around Ga-eul's goal, so she has very little time left for herself, or for eating. She doesn't like accepting help for free and always wants to pay it back.",
+      "confidence": "2+",
+      "sprite": "yeoreum",
+      "art": "early twenties, dark hair in a low ponytail, loose white shirt, denim shorts, canvas shoulder bag",
+      "main": true
+    },
+    {
+      "id": "gaeul",
+      "name": "Seo Ga-eul",
+      "nameKo": "서가을",
+      "actor": "Kim Min-ju",
+      "role": "Yeo-reum's younger sister. A deaf swimmer.",
+      "description": "Ga-eul is deaf and swims every single day. She is aiming for the national-team selection trials and, one day, the Olympics. She cheers Yong-jun on and quietly makes time for him and her sister to be alone. Underneath, she resents how much her sister gives up for her.",
+      "confidence": "2+",
+      "sprite": "gaeul",
+      "art": "late teens to early twenties, athletic build, hair tied back, track jacket, big swim bag over one shoulder",
+      "main": true
+    },
+    {
+      "id": "parents-lee",
+      "name": "Mi-jeong and In-cheol",
+      "nameKo": "미정 · 인철",
+      "actor": "Jeong Hye-young, Hyun Bong-sik",
+      "role": "Yong-jun's parents. They run the lunchbox shop Mijeong Dosirak.",
+      "description": "His mother Mi-jeong owns the shop and is the reason Yong-jun is on a delivery scooter at all. His father In-cheol works alongside her. Both are kind and a little comic.",
+      "confidence": "1",
+      "main": false
+    },
+    {
+      "id": "jaejin",
+      "name": "Jo Jae-jin",
+      "nameKo": "조재진",
+      "actor": "Jung Yong-joo",
+      "role": "Yong-jun's friend. Runs a motorcycle repair shop.",
+      "description": "He looks like a slacker, but he has no prejudice about disability at all. He is close to Yong-jun's parents. He falls for Ga-eul at first sight, learns a few simple signs and goes to tell her. This character was created for the Korean remake and does not exist in the original film.",
+      "confidence": "1",
+      "main": false
+    },
+    {
+      "id": "parents-seo",
+      "name": "The sisters' parents",
+      "nameKo": "",
+      "actor": "",
+      "role": "They run a guesthouse (pension) outside Seoul.",
+      "description": "The sisters' parents run a pension close enough to Seoul for a day trip. This is a change from the Taiwanese original, where the sisters' mother had died and their father was abroad.",
+      "confidence": "1",
+      "main": false
+    }
+  ]
+}

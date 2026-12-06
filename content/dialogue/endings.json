@@ -1,0 +1,29 @@
+{
+  "_note": "Endings from GAME_SPEC.md section 7. Selection rules are in section 6. The canon beats must come from Matina's rewatch notes: do not guess them.",
+  "canon": {
+    "id": "canon",
+    "title": "Our Summer",
+    "status": "todo-rewatch",
+    "todo": "TODO (Matina): fill canon.beats from the rewatch. For each beat: scene, place (location id), who is there, what happens.",
+    "beats": []
+  },
+  "lid": {
+    "id": "lid",
+    "title": "Written on the Lid",
+    "status": "to-write-milestone-5",
+    "summary": "They don't become a couple yet, but Yeo-reum finds a note on a lunchbox lid and writes back. A warm, open ending.",
+    "beats": []
+  },
+  "season": {
+    "id": "season",
+    "title": "Out of Season",
+    "status": "to-write-milestone-5",
+    "summary": "Yeo-reum steps back to focus on Ga-eul. Yong-jun rides home alone, and for the first time he knows what he wants to do next. Bittersweet but not punishing.",
+    "beats": []
+  },
+  "epilogue": {
+    "title": "Who heard what",
+    "status": "to-write-milestone-5",
+    "text": []
+  }
+}

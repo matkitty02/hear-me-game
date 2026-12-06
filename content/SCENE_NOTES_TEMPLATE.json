@@ -1,0 +1,12 @@
+{
+  "_how": "Copy this into the 'sceneNotes' field of the matching stop in content/locations.json while rewatching (GAME_SPEC.md 8.3). Dialogue for a stop is written only after this exists.",
+  "id": "huiu-456",
+  "filmOrder": "00:34:10",
+  "type": "conversation",
+  "who": ["Yong-jun", "Yeo-reum"],
+  "whatHappens": "2 to 4 sentences, in my own words",
+  "mood": "e.g. awkward, funny, tense",
+  "howTheyTalk": "signed / spoken / written / mixed",
+  "storyPoint": "what a new viewer learns here about the film or the characters",
+  "fieldwork": { "visited": "2026-12-xx", "photos": ["huiu-456-1.jpg"], "changedSinceFilming": "" }
+}
