@@ -29,7 +29,6 @@ export function titleScreen(c: Content): HTMLElement {
           h('em', {}, 'Hear Me: Our Summer'),
           ' (청설, 2024). At each stop, play the scene, make choices the sisters will remember, and see the place as it looks today in photos taken on site.',
         ),
-        h('p', { class: 'meta' }, 'about 15–20 minutes · three endings · captions always on'),
       ),
       h(
         'nav',

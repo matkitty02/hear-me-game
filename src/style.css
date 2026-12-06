@@ -91,7 +91,6 @@ p { margin: 0 0 0.8em; }
 .premise { max-width: 34ch; margin: 0 auto 14px; font: 1.15rem/1.6 var(--serif); color: var(--ink); }
 .about { max-width: 46ch; margin: 0 auto 28px; text-align: left; color: var(--ink-soft); font-size: 0.98rem; }
 .about p { margin-bottom: 0.7em; }
-.about .meta { font-family: var(--hand); font-size: 1.3rem; line-height: 1.2; color: var(--mint-deep); text-align: center; margin-top: 1em; }
 .menu { display: grid; gap: 14px; max-width: 320px; margin: 0 auto 12px; }
 
 
