@@ -1,12 +1,50 @@
 {
   "location": "hyewon",
-  "status": "needs-scene-notes",
-  "_note": "Placeholder. Dialogue is written only after Matina's scene notes for this stop exist (GAME_SPEC.md 8.3).",
+  "status": "research",
+  "_note": "Written in our own words from research/scene-notes.md (cross-checked recaps, no rewatch). Scooter swap, numbers exchanged, repair at Jae-jin's, washing it by hand [2+] (godlife24, syachi27, note.com). That this ride is the swap is our framing for a filler stop [?]. Jae-jin's line is game dialogue.",
   "beats": [
     {
-      "speaker": null,
       "mode": "narration",
-      "text": "Scene notes needed: Bangulnae-ro 1-gil, in front of Hyewon Villa. This stop gets its dialogue after the rewatch notes are filled in."
+      "text": "Bangulnae-ro 1-gil, Mangwon-dong. He's riding a mint scooter that isn't his."
+    },
+    {
+      "mode": "narration",
+      "text": "A few days ago he found the young woman from the pool by the road with a scooter that wouldn't start. He signed that he was the delivery guy from the pool."
+    },
+    {
+      "mode": "narration",
+      "text": "Her name is Yeo-reum. They swapped scooters for a day and swapped numbers too. He took hers to his friend Jae-jin's repair shop."
+    },
+    {
+      "speaker": "jaejin",
+      "mode": "spoken",
+      "text": "Fixed. Who's the girl? You never wash your own scooter."
+    },
+    {
+      "choice": "Before you give the scooter back:",
+      "options": [
+        {
+          "text": "Wash it by hand until it shines.",
+          "effects": {
+            "yeoreum": 1,
+            "flags": [
+              "washed_scooter"
+            ]
+          },
+          "journal": "Washed her scooter by hand."
+        },
+        {
+          "text": "Tell Jae-jin to mind his own business.",
+          "journal": "Told Jae-jin to mind his own business. He didn't."
+        },
+        {
+          "text": "Ask Jae-jin to come with you to meet the sisters.",
+          "effects": {
+            "gaeul": 1
+          },
+          "journal": "Jae-jin wants to meet the sisters."
+        }
+      ]
     }
   ]
 }

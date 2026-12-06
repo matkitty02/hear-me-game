@@ -1,29 +1,232 @@
 {
-  "_note": "Endings from GAME_SPEC.md section 7. Selection rules are in section 6. The canon beats must come from Matina's rewatch notes: do not guess them.",
+  "_note": "Endings (GAME_SPEC 7). Canon beats are outlined in research/canon-beats.draft.json (cross-checked recaps; Matina approved them in place of rewatch notes, 6 Dec 2026). Beats 1-7 of that outline are told during the yeonnam and huiu-439 stops; the canon ending plays beats 8-14 in order. Lines are in our own words. 'beat' = outline number, 'place' = location id.",
   "canon": {
     "id": "canon",
     "title": "Our Summer",
-    "status": "todo-rewatch",
-    "todo": "TODO (Matina): fill canon.beats from the rewatch. For each beat: scene, place (location id), who is there, what happens.",
-    "beats": []
+    "status": "research",
+    "place": "shop",
+    "open": [
+      "Still open: who signs \"I like you\", and where (godlife24 puts it at the shop, brunch 4db66 at the pool). This follows godlife24."
+    ],
+    "beats": [
+      {
+        "mode": "narration",
+        "text": "Night at the pool. Yeo-reum walks into the water and goes under. Ga-eul once told her she feels safest down here, where everything is quiet.",
+        "beat": 8,
+        "place": "pool-dowon"
+      },
+      {
+        "mode": "narration",
+        "text": "Yong-jun comes in behind her. She has her back to him. He thinks she can't hear him, so he says it out loud, to himself as much as to her.",
+        "beat": 9,
+        "place": "pool-dowon"
+      },
+      {
+        "speaker": "yongjun",
+        "mode": "spoken",
+        "text": "I'm sorry, Yeo-reum. I thought I understood everything. I didn't.",
+        "beat": 9,
+        "place": "pool-dowon"
+      },
+      {
+        "mode": "narration",
+        "text": "She goes very still, as if she is listening. Then she turns round. He waves, a bit stupidly. She takes his hand and pulls him into the water.",
+        "beat": 9,
+        "place": "pool-dowon"
+      },
+      {
+        "mode": "narration",
+        "text": "Soaked and laughing, he has an idea.",
+        "beat": 9,
+        "place": "pool-dowon"
+      },
+      {
+        "speaker": "yongjun",
+        "mode": "signed",
+        "text": "Come and work at my parents' shop.",
+        "beat": 9,
+        "place": "pool-dowon"
+      },
+      {
+        "mode": "narration",
+        "text": "Mijeong Dosirak. Yeo-reum has come for the job. His parents have heard all about the girl who turned their son down.",
+        "beat": 10,
+        "place": "shop"
+      },
+      {
+        "mode": "narration",
+        "text": "His mother holds up a sketchbook. His father has been practising signs all week.",
+        "beat": 10,
+        "place": "shop"
+      },
+      {
+        "speaker": "Mi-jeong",
+        "mode": "written",
+        "text": "WELCOME! We are learning sign. Slowly. Sorry.",
+        "beat": 10,
+        "place": "shop"
+      },
+      {
+        "speaker": "In-cheol",
+        "mode": "signed",
+        "text": "Will you give our son another chance?",
+        "beat": 10,
+        "place": "shop"
+      },
+      {
+        "speaker": "yeoreum",
+        "mode": "spoken",
+        "text": "Yes!",
+        "beat": 11,
+        "place": "shop"
+      },
+      {
+        "mode": "narration",
+        "text": "Out loud. Clear as a bell. Nobody moves.",
+        "beat": 11,
+        "place": "shop"
+      },
+      {
+        "speaker": "Mi-jeong",
+        "mode": "spoken",
+        "text": "...She can hear?",
+        "beat": 11,
+        "place": "shop"
+      },
+      {
+        "mode": "narration",
+        "text": "She can. She is the only hearing person in a Deaf family. Yong-jun signed to her the very first day, so she always thought he was Deaf too. At the pool, when he spoke, she finally understood he wasn't.",
+        "beat": 11,
+        "place": "shop"
+      },
+      {
+        "speaker": "yongjun",
+        "mode": "spoken",
+        "text": "Wait. Yes to the job, or yes to me?",
+        "beat": 12,
+        "place": "shop"
+      },
+      {
+        "mode": "narration",
+        "text": "She answers with her hands, the way they've always talked.",
+        "beat": 12,
+        "place": "shop"
+      },
+      {
+        "speaker": "yeoreum",
+        "mode": "signed",
+        "text": "I like you.",
+        "beat": 12,
+        "place": "shop"
+      },
+      {
+        "speaker": "In-cheol",
+        "mode": "spoken",
+        "text": "Being able to hear and speak doesn't mean you know how to talk to each other. Remember that, son.",
+        "beat": 12,
+        "place": "shop"
+      },
+      {
+        "mode": "narration",
+        "text": "After that summer they go on dates and, finally, talk with their voices too. Ga-eul goes back to training.",
+        "beat": 13,
+        "place": null
+      },
+      {
+        "mode": "narration",
+        "text": "One more thing. At Ga-eul's pool, Jae-jin kneels at the edge and confesses to her in signs he made up himself. Ga-eul laughs. Then she smiles.",
+        "beat": 14,
+        "place": "pool-dowon"
+      }
+    ]
   },
   "lid": {
     "id": "lid",
     "title": "Written on the Lid",
-    "status": "to-write-milestone-5",
-    "summary": "They don't become a couple yet, but Yeo-reum finds a note on a lunchbox lid and writes back. A warm, open ending.",
-    "beats": []
+    "status": "game-original",
+    "place": "shop",
+    "beats": [
+      {
+        "mode": "narration",
+        "text": "Mijeong Dosirak, end of summer. Yong-jun packs one more lunchbox than the order list says. Habit."
+      },
+      {
+        "mode": "narration",
+        "text": "He leaves it at the sisters' building, the way he always did. On the lid he writes one line."
+      },
+      {
+        "speaker": "yongjun",
+        "mode": "written",
+        "text": "\"No need to pay me back. Just eat.\""
+      },
+      {
+        "mode": "narration",
+        "text": "Nothing for three days. Then, on the shop counter, a clean empty lunchbox. Someone dropped it off before opening."
+      },
+      {
+        "mode": "narration",
+        "text": "On the lid, in neat handwriting:"
+      },
+      {
+        "speaker": "yeoreum",
+        "mode": "written",
+        "text": "\"I ate all of it. Ga-eul is swimming again. Next time I'm buying the coffee. Friends?\""
+      },
+      {
+        "mode": "narration",
+        "text": "It isn't a yes. It isn't a no either. It's a door left open."
+      },
+      {
+        "mode": "narration",
+        "text": "He writes under the first line in his notebook: \"Coffee. Soon.\""
+      }
+    ]
   },
   "season": {
     "id": "season",
     "title": "Out of Season",
-    "status": "to-write-milestone-5",
-    "summary": "Yeo-reum steps back to focus on Ga-eul. Yong-jun rides home alone, and for the first time he knows what he wants to do next. Bittersweet but not punishing.",
-    "beats": []
+    "status": "game-original",
+    "place": "shop",
+    "beats": [
+      {
+        "mode": "narration",
+        "text": "End of summer. Yeo-reum hasn't called. Ga-eul is back in the water, and her sister is back to doing everything for her."
+      },
+      {
+        "mode": "narration",
+        "text": "Yong-jun understands. He doesn't like it, but he understands."
+      },
+      {
+        "mode": "narration",
+        "text": "He rides home along the river with the empty delivery box rattling behind him."
+      },
+      {
+        "mode": "narration",
+        "text": "Somewhere on the way he realises he has stopped thinking about job applications. He has been thinking about signs. About the parent at the pool. About who gets to be heard."
+      },
+      {
+        "mode": "narration",
+        "text": "At home he opens the notebook. Under \"Find something you actually want,\" for the first time, he writes an answer."
+      },
+      {
+        "speaker": "yongjun",
+        "mode": "written",
+        "text": "\"Learn sign properly. Work with people like Ga-eul. Start Monday.\""
+      },
+      {
+        "mode": "narration",
+        "text": "It's not the summer he wanted. It might be the one he needed."
+      }
+    ]
   },
   "epilogue": {
     "title": "Who heard what",
-    "status": "to-write-milestone-5",
-    "text": []
+    "text": [
+      "The twist of Hear Me: Our Summer is that Yeo-reum can hear. She is the only hearing person in a Deaf family, and she spent the whole film thinking Yong-jun was Deaf, because the first thing he ever did was sign to her.",
+      "So both of them talked in sign the whole time, each believing the other couldn't hear, and neither of them ever said the words out loud.",
+      "The film uses silence on purpose: the club music drops only when the camera is on Ga-eul, so we hear the world the way she does, and sign language is shown as a full way of talking, not a replacement for one.",
+      "The misunderstanding isn't a joke on Yeo-reum. It shows how easily hearing people assume, and how much a story changes depending on who you think can hear.",
+      "If you haven't seen it yet: watch who drives the scooter, who reacts to the car in the dark, and whose close-up the music fades on. The film tells you the truth early."
+    ]
   }
 }

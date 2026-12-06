@@ -2,6 +2,7 @@ import charactersFile from '../content/characters.json';
 import locationsFile from '../content/locations.json';
 import endingsFile from '../content/dialogue/endings.json';
 import creditsFile from '../content/credits.json';
+import assetsFile from '../content/assets.json';
 import { isChoice } from './game';
 import type { Content, Dialogue, Endings, Location, Character, District, Credits } from './types';
 
@@ -20,7 +21,7 @@ export function loadContent(): Content {
   const warnings: string[] = [];
   const characters = charactersFile.characters as Character[];
   const districts = locationsFile.districts as District[];
-  const locations = locationsFile.locations as Location[];
+  const locations = locationsFile.locations as unknown as Location[];
 
   const dialogue: Record<string, Dialogue> = {};
   for (const [path, d] of Object.entries(dialogueFiles)) {
@@ -96,4 +97,22 @@ export function storyStops(c: Content): Location[] {
 /** The one stop the player can play now, or undefined when the route is finished. */
 export function nextStop(c: Content, completed: string[]): Location | undefined {
   return storyStops(c).find((s) => !completed.includes(s.id));
+}
+
+// Images that exist in public/ (content/assets.json, written by scripts/list-assets.mjs).
+const BASE = import.meta.env.BASE_URL;
+const has = (list: string[], file: string) => list.includes(file);
+
+/** Matina's first photo of a place, or null. */
+export function photoUrl(l: Location): string | null {
+  const f = l.fieldwork.photos.find((p) => has(assetsFile.photos, p));
+  return f ? `${BASE}photos/${f}` : null;
+}
+
+export function sketchUrl(id: string): string | null {
+  return has(assetsFile.sketches, `${id}.png`) ? `${BASE}sketches/${id}.png` : null;
+}
+
+export function spriteUrl(name: string): string | null {
+  return has(assetsFile.sprites, `${name}.png`) ? `${BASE}sprites/${name}.png` : null;
 }

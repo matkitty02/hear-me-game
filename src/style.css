@@ -262,3 +262,68 @@ p { margin: 0 0 0.8em; }
 .debug button { font: inherit; margin: 2px; padding: 2px 6px; }
 
 
+
+/* ---------- Map ---------- */
+.screen-map .topbar .place { flex: 1; text-align: center; font: 700 0.95rem var(--serif); }
+.map {
+  height: min(60dvh, 560px); border: 1.5px solid var(--ink); border-radius: 14px; overflow: hidden;
+  background: var(--sky);
+}
+/* Sketchbook look for the tiles: washed out, slightly cool, so the pins and the route stand out. */
+.map .leaflet-tile-pane { filter: grayscale(0.85) sepia(0.12) contrast(1.05) brightness(1.06) hue-rotate(170deg) saturate(0.6); }
+.leaflet-container { font: inherit; }
+.leaflet-popup-content { margin: 12px 14px; min-width: 200px; }
+.popup p { margin: 6px 0; }
+.popup .btn { margin-top: 6px; min-height: 44px; font-size: 0.95rem; }
+.pin { display: grid; place-items: center; border-radius: 50%; border: 2px solid var(--ink); background: #fff; box-shadow: 0 2px 6px rgba(42, 52, 69, 0.3); }
+.pin span { font: 700 0.8rem var(--serif); color: var(--ink); }
+.pin-done { background: var(--mint); }
+.pin-next { background: var(--pink); animation: pulse 1.6s ease-in-out infinite; }
+.pin-locked { background: #e6e9ee; opacity: 0.75; }
+.pin-locked span { color: var(--ink-soft); }
+.pin-film { background: var(--aqua); border-width: 1.5px; border-color: #fff; }
+@keyframes pulse { 50% { box-shadow: 0 0 0 8px rgba(217, 112, 127, 0.25); } }
+@media (prefers-reduced-motion: reduce) { .pin-next { animation: none; } }
+.scooter { font-size: 28px; line-height: 34px; text-align: center; filter: drop-shadow(0 2px 2px rgba(0, 0, 0, 0.3)); }
+.map-card {
+  margin-top: 12px; padding: 18px 20px; background: var(--paper-2); border: 1.5px solid var(--ink); border-radius: 14px;
+  box-shadow: 0 6px 20px rgba(95, 143, 184, 0.18);
+}
+.map-card h2 { font-size: 1.5rem; margin-bottom: 0.2em; }
+.map-card .btn { margin-top: 8px; }
+.map-card-label { font: 1.25rem var(--hand); color: var(--mint-deep); margin: 0; }
+
+/* ---------- Reveal ---------- */
+.reveal { position: relative; aspect-ratio: 16 / 9; border-radius: 14px; overflow: hidden; border: 1.5px solid var(--ink); background: #ddd; }
+.reveal img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.reveal-then.animate { transition: clip-path 1.6s ease; }
+.reveal-slider { position: absolute; left: 4%; right: 4%; bottom: 12px; width: 92%; accent-color: var(--pink-deep); }
+.reveal .tag { position: absolute; top: 10px; background: rgba(255, 255, 255, 0.85); padding: 2px 10px; }
+.reveal-tag-then { left: 10px; }
+.reveal-tag-now { right: 10px; }
+.fieldwork { margin-top: 14px; }
+
+/* ---------- Gallery ---------- */
+.gallery { display: grid; grid-template-columns: minmax(0, 1fr); gap: 16px; }
+@media (min-width: 640px) { .gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.gallery-item { gap: 8px; }
+.gallery-item h3 { font-size: 1.15rem; margin: 4px 0 0; }
+.gallery-item p { margin: 0; }
+.gallery-imgs { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); gap: 6px; }
+.gallery-imgs img, .img-slot { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 8px; }
+.img-slot {
+  display: grid; place-items: center; font: 1.1rem var(--hand); color: var(--ink-soft);
+  border: 1.5px dashed var(--line); background: repeating-linear-gradient(45deg, transparent 0 9px, rgba(95, 143, 184, 0.07) 9px 10px), #fff;
+}
+.btn-danger { margin-top: 28px; border-color: var(--pink-deep); color: #9a3f4e; }
+.confirm { width: min(92vw, 420px); border: 1.5px solid var(--ink); border-radius: 14px; padding: 22px; background: var(--paper-2); color: var(--ink); }
+.confirm::backdrop { background: rgba(42, 52, 69, 0.4); }
+.confirm-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 14px; }
+.confirm-actions .btn-danger { margin-top: 0; }
+
+/* ---------- Ending ---------- */
+.ending-title { flex: 1; text-align: center; margin: 0; font: 700 1rem var(--serif); color: var(--pink-deep); }
+.end-actions { display: grid; gap: 10px; }
+.epilogue { margin-top: 18px; }
+.epilogue h2 { color: var(--sky-deep); }
+.epilogue p:last-child { font-weight: 700; color: var(--ink); }

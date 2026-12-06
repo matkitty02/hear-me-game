@@ -1,0 +1,248 @@
+{
+  "_note": "Draft canon.beats outline for content/dialogue/endings.json (GAME_SPEC 7A). Built from cross-checked plot recaps instead of a rewatch (Matina approved, 6 Dec 2026). Each beat is an outline, not dialogue: write lines in our own words; don't transcribe the film. Beats 1-9 may already be covered by stops; the canon ending itself is beats 10-14.",
+  "source_file": "research/scene-notes.md",
+  "beats": [
+    {
+      "n": 1,
+      "what": "Ga-eul is home alone when a fire breaks out and doesn't hear the alarm; she gets out but breathes in a lot of smoke and is taken to hospital.",
+      "place": "greenworld (building [?]) -> hospital",
+      "who": [
+        "Ga-eul"
+      ],
+      "howTheyTalk": "silent / signed",
+      "confidence": "[2+]",
+      "sources": [
+        "godlife24",
+        "paranmint",
+        "syachi27",
+        "note.com",
+        "OhmyStar",
+        "brunch gaon"
+      ]
+    },
+    {
+      "n": 2,
+      "what": "At that moment Yeo-reum is out with Yong-jun, who is about to tell her how he feels; the news comes and she runs to the hospital before he finishes.",
+      "place": "dasan / date (exact place [?])",
+      "who": [
+        "Yong-jun",
+        "Yeo-reum"
+      ],
+      "howTheyTalk": "signed",
+      "confidence": "fire-while-together [2+]; interrupted confession [1]",
+      "sources": [
+        "godlife24",
+        "syachi27",
+        "paranmint"
+      ]
+    },
+    {
+      "n": 3,
+      "what": "Ga-eul says it isn't her fault, but Yeo-reum blames herself. Ga-eul's lungs are hurt and she can't enter the national team trials.",
+      "place": "hospital",
+      "who": [
+        "Yeo-reum",
+        "Ga-eul"
+      ],
+      "howTheyTalk": "signed",
+      "confidence": "[2]",
+      "sources": [
+        "godlife24",
+        "oppanoona",
+        "brunch 4db66"
+      ]
+    },
+    {
+      "n": 4,
+      "what": "Yeo-reum stops answering Yong-jun. When he comes to her door she tells him not to contact her again; he asks in sign if he is making things hard for her too, she says yes, and he leaves.",
+      "place": "greenworld [?] (her home)",
+      "who": [
+        "Yong-jun",
+        "Yeo-reum"
+      ],
+      "howTheyTalk": "signed",
+      "confidence": "cut-off [2+]; door exchange [1]",
+      "sources": [
+        "godlife24",
+        "syachi27",
+        "brunch 4db66",
+        "oppanoona"
+      ]
+    },
+    {
+      "n": 5,
+      "what": "Yong-jun walks the streets with his ears covered to understand her world; he misses a car horn and passers-by warn him.",
+      "place": "yeonnam",
+      "who": [
+        "Yong-jun"
+      ],
+      "howTheyTalk": "silent",
+      "confidence": "[2+]; exact position in this stretch [?]",
+      "sources": [
+        "stills #65-68",
+        "trailer 0:30",
+        "viewofthearts",
+        "brunch 4db66",
+        "note.com"
+      ]
+    },
+    {
+      "n": 6,
+      "what": "Yeo-reum finds Ga-eul crying alone at the pool. Ga-eul tells her she hates that her sister's dream is her dream, wants her to find her own, says she'll get back up on her own, and tells her not to give up on Yong-jun.",
+      "place": "pool-dowon [?]",
+      "who": [
+        "Yeo-reum",
+        "Ga-eul"
+      ],
+      "howTheyTalk": "signed",
+      "confidence": "[2+]",
+      "sources": [
+        "godlife24",
+        "oppanoona",
+        "brunch pm0105",
+        "MT",
+        "brunch 4db66"
+      ]
+    },
+    {
+      "n": 7,
+      "what": "Yeo-reum visits her Deaf parents. She asks if they were afraid of disability when she was born and whether her helping isn't good; her mother says that's pity, not help, and tells her to live her own life.",
+      "place": "pension",
+      "who": [
+        "Yeo-reum",
+        "mother",
+        "father"
+      ],
+      "howTheyTalk": "signed",
+      "confidence": "[2+]",
+      "sources": [
+        "godlife24",
+        "eToday",
+        "Namuwiki",
+        "muko"
+      ]
+    },
+    {
+      "n": 8,
+      "what": "Back at the pool, Yeo-reum walks into the water and dives, remembering Ga-eul feels safest underwater.",
+      "place": "pool-dowon [?]",
+      "who": [
+        "Yeo-reum"
+      ],
+      "howTheyTalk": "silent",
+      "confidence": "[2+]",
+      "sources": [
+        "godlife24",
+        "viewofthearts",
+        "OhmyStar",
+        "brunch gaon",
+        "trailer 0:27"
+      ]
+    },
+    {
+      "n": 9,
+      "what": "Yong-jun comes in behind her and apologises out loud, thinking she can't hear: he thought he understood, but didn't. She stops as if listening, turns; he waves; she takes his hand and pulls him into the water. Splashing, he suggests she work at his parents' shop.",
+      "place": "pool-dowon [?]",
+      "who": [
+        "Yong-jun",
+        "Yeo-reum"
+      ],
+      "howTheyTalk": "spoken (him), then signed",
+      "confidence": "[2+]; job offer here [1]",
+      "sources": [
+        "godlife24",
+        "muko",
+        "brunch 4db66"
+      ]
+    },
+    {
+      "n": 10,
+      "what": "Yeo-reum comes to Mijeong Dosirak for the job. His parents, who know about the girl who turned him down, greet her with clumsy sign and sketchbook notes and ask if she'll give their son another chance.",
+      "place": "shop",
+      "who": [
+        "Yeo-reum",
+        "Yong-jun",
+        "Mi-jeong",
+        "In-cheol"
+      ],
+      "howTheyTalk": "written + signed",
+      "confidence": "[2+]",
+      "sources": [
+        "godlife24",
+        "syachi27",
+        "brunch 4db66",
+        "oppanoona"
+      ]
+    },
+    {
+      "n": 11,
+      "what": "She answers out loud: 'Yes!' Everyone is stunned. She is the only hearing person in a Deaf family and took Yong-jun for Deaf because he signed first; she realised at the pool that he can hear.",
+      "place": "shop",
+      "who": [
+        "Yeo-reum",
+        "Yong-jun",
+        "Mi-jeong",
+        "In-cheol"
+      ],
+      "howTheyTalk": "spoken",
+      "confidence": "[2+]",
+      "sources": [
+        "godlife24",
+        "syachi27",
+        "brunch 4db66",
+        "Namuwiki",
+        "oppanoona",
+        "eToday"
+      ]
+    },
+    {
+      "n": 12,
+      "what": "Yong-jun asks if she means yes to the job or yes to him; she answers in sign that she likes him. His father notes that hearing and speaking doesn't mean you know how to communicate.",
+      "place": "shop",
+      "who": [
+        "Yong-jun",
+        "Yeo-reum",
+        "In-cheol"
+      ],
+      "howTheyTalk": "signed + spoken",
+      "confidence": "her signed reply [1] (brunch 4db66 puts an 'I like you' at the pool instead) [?]; father's line [2]",
+      "sources": [
+        "godlife24",
+        "viewofthearts",
+        "oppanoona"
+      ]
+    },
+    {
+      "n": 13,
+      "what": "They date and finally talk out loud; Ga-eul trains again.",
+      "place": "—",
+      "who": [
+        "Yong-jun",
+        "Yeo-reum",
+        "Ga-eul"
+      ],
+      "howTheyTalk": "spoken + signed",
+      "confidence": "[1]",
+      "sources": [
+        "godlife24"
+      ]
+    },
+    {
+      "n": 14,
+      "what": "Cookie: Jae-jin, who fell for Ga-eul and got her out of the lift in the fire, kneels at her pool and confesses in his own clumsy signs; she smiles.",
+      "place": "pool (Ga-eul's)",
+      "who": [
+        "Jae-jin",
+        "Ga-eul"
+      ],
+      "howTheyTalk": "signed (homemade)",
+      "confidence": "confession [2+]; lift rescue [1]",
+      "sources": [
+        "godlife24",
+        "syachi27",
+        "brunch gaon",
+        "Namuwiki"
+      ]
+    }
+  ]
+}

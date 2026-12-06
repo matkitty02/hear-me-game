@@ -1,64 +1,140 @@
 {
   "location": "store",
-  "status": "draft",
-  "_note": "Matina's first-pass draft from GAME_SPEC.md section 9, in game format for engine testing. Rewritten once scene notes exist (spec 8.4: show Yeo-reum too busy to eat, not a shift).",
+  "status": "research",
+  "_note": "Written in our own words from research/scene-notes.md (cross-checked recaps, no rewatch). Still: Yeo-reum eating alone at the window, mint scooter outside [seen]. She has no time to eat and he packs lunchboxes for her [2+]. No source says she works at this store, so she doesn't here.",
   "beats": [
-    { "mode": "narration", "text": "Samseon-dong, the last light of the day. Yong-jun rode across the city anyway." },
-    { "mode": "narration", "text": "Yeo-reum is eating alone at the window counter. She's eating triangle kimbap, not a lunchbox." },
-    { "mode": "narration", "text": "Behind the glass, nobody can hear anything. Speaking or signing, it makes no difference now." },
     {
-      "choice": "How do you get her attention?",
+      "mode": "narration",
+      "text": "Samseon-dong, between two of Yeo-reum's jobs. Her mint scooter is parked outside a convenience store."
+    },
+    {
+      "mode": "narration",
+      "text": "Inside, she eats alone at the window counter. A triangle kimbap, standing up, one eye on the clock."
+    },
+    {
+      "mode": "narration",
+      "text": "She barely has time to eat. So Yong-jun has started packing lunchboxes for her."
+    },
+    {
+      "choice": "How do you get her attention through the glass?",
       "options": [
         {
-          "text": "Knock and call her name.",
-          "effects": { "yeoreum": -1 },
-          "reply": [{ "mode": "narration", "text": "The glass swallows it." }],
-          "journal": "Knocked and called her name. The glass swallowed it."
-        },
-        {
-          "if": "has_number",
           "text": "Text her: \"Look up.\"",
-          "effects": { "yeoreum": 2 },
+          "effects": {
+            "yeoreum": 2
+          },
           "journal": "Texted her \"Look up.\" She did."
         },
         {
-          "text": "Write \"Dinner?\" on your phone and hold it to the glass.",
-          "effects": { "yeoreum": 1 },
-          "journal": "Held \"Dinner?\" up to the glass."
+          "text": "Hold up the lunchbox and wave it.",
+          "effects": {
+            "yeoreum": 1
+          },
+          "journal": "Waved a lunchbox at the window."
+        },
+        {
+          "text": "Knock on the glass and call her name.",
+          "effects": {
+            "yeoreum": -1
+          },
+          "reply": [
+            {
+              "mode": "narration",
+              "text": "A couple of customers turn to look. She keeps eating, then finally notices him waving."
+            }
+          ],
+          "journal": "Knocked and called her name through the glass."
         }
       ]
     },
-    { "speaker": "yeoreum", "mode": "signed", "text": "I told you not to come." },
-    { "speaker": "yeoreum", "mode": "signed", "text": "Ga-eul has selection trials soon. I can't have anything else in my life right now. Not even something nice." },
     {
-      "choice": "How do you answer?",
+      "speaker": "yeoreum",
+      "mode": "signed",
+      "text": "Again? You made me lunch again?"
+    },
+    {
+      "speaker": "yongjun",
+      "mode": "signed",
+      "text": "The shop makes too much. Somebody has to eat it."
+    },
+    {
+      "speaker": "yeoreum",
+      "mode": "signed",
+      "text": "That's a lie. I'll pay for this one."
+    },
+    {
+      "choice": "She reaches for her wallet. You:",
       "options": [
         {
-          "text": "\"Then I'll wait until after the trials.\"",
-          "effects": { "yeoreum": 1, "gaeul": 1 },
-          "journal": "Said I'd wait until after the trials."
+          "text": "\"Pay me by eating all of it.\"",
+          "effects": {
+            "yeoreum": 2
+          },
+          "reply": [
+            {
+              "mode": "narration",
+              "text": "She opens the lid, looks at the rice, the egg, the spinach. She eats."
+            }
+          ],
+          "journal": "Told her the price is eating all of it."
         },
         {
-          "text": "\"That's not fair to you.\"",
-          "effects": { "yeoreum": -1 },
-          "effectsIf": { "flag": "asked_what_she_wants", "effects": { "yeoreum": 1 } },
-          "journal": "Told her it isn't fair to her."
+          "text": "Let her pay.",
+          "effects": {
+            "yeoreum": 1
+          },
+          "journal": "Let her pay for the lunchbox."
         },
         {
-          "text": "Leave the lunchbox on the counter and go.",
-          "effects": { "flags": ["left_lunch"] },
-          "journal": "Left the lunchbox on the counter and went."
+          "text": "\"You can't run on kimbap forever.\"",
+          "effects": {
+            "yeoreum": -1
+          },
+          "reply": [
+            {
+              "speaker": "yeoreum",
+              "mode": "signed",
+              "text": "Everybody tells me that."
+            }
+          ],
+          "journal": "Lectured her about kimbap."
         }
       ]
     },
-    { "if": "shouted_once", "speaker": "yeoreum", "mode": "signed", "text": "You know, the first time we met, you yelled at me. I almost walked away." },
     {
-      "choice": "One last message, written on the lunchbox lid:",
+      "speaker": "yeoreum",
+      "mode": "signed",
+      "text": "Ga-eul's coach called. The trials are getting close. I have three more places to be tonight."
+    },
+    {
+      "choice": "Write on the lunchbox lid:",
       "options": [
-        { "text": "\"Eat first. Then save the world.\"", "effects": { "yeoreum": 1 }, "journal": "On the lid: \"Eat first. Then save the world.\"" },
-        { "text": "\"I'm not going anywhere.\"", "effects": { "yeoreum": 1, "gaeul": 1 }, "journal": "On the lid: \"I'm not going anywhere.\"" },
-        { "text": "Leave it blank.", "journal": "Left the lid blank." }
+        {
+          "text": "\"Eat first. Then save the world.\"",
+          "effects": {
+            "yeoreum": 1
+          },
+          "journal": "On the lid: \"Eat first. Then save the world.\""
+        },
+        {
+          "text": "\"Tomorrow, same time.\"",
+          "effects": {
+            "yeoreum": 1,
+            "flags": [
+              "daily_lunch"
+            ]
+          },
+          "journal": "On the lid: \"Tomorrow, same time.\""
+        },
+        {
+          "text": "Leave it blank.",
+          "journal": "Left the lid blank."
+        }
       ]
+    },
+    {
+      "mode": "narration",
+      "text": "She tucks the lid into her bag and rides off. It is Yeo-reum, again, who drives."
     }
   ]
 }

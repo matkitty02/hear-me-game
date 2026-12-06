@@ -1,12 +1,19 @@
 {
   "location": "sulgeurida",
-  "status": "needs-scene-notes",
-  "_note": "Placeholder. Dialogue is written only after Matina's scene notes for this stop exist (GAME_SPEC.md 8.3).",
+  "status": "research",
+  "_note": "Written in our own words from research/scene-notes.md (cross-checked recaps, no rewatch). Still: rider on a scooter at this corner [seen]. Filler stop, placement [?].",
   "beats": [
     {
-      "speaker": null,
       "mode": "narration",
-      "text": "Scene notes needed: Sulgeurida (street outside). This stop gets its dialogue after the rewatch notes are filled in."
+      "text": "A street corner by the river road near Yanghwa Bridge. The scooters stop for the lights."
+    },
+    {
+      "mode": "narration",
+      "text": "Somewhere ahead, music is already thumping. Ga-eul puts her hand flat on the scooter seat, feeling it."
+    },
+    {
+      "mode": "narration",
+      "text": "Ga-eul taps Yong-jun's helmet from the other scooter and signs one word: \"Faster!\""
     }
   ]
 }

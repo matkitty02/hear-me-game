@@ -4,28 +4,110 @@
     "titleKo": "청설",
     "year": 2024,
     "director": "Cho Sun-ho",
-    "cast": ["Hong Kyung (Lee Yong-jun)", "Roh Yoon-seo (Seo Yeo-reum)", "Kim Min-ju (Seo Ga-eul)", "Jung Yong-joo (Jo Jae-jin)", "Jeong Hye-young (Mi-jeong)", "Hyun Bong-sik (In-cheol)"],
+    "cast": [
+      "Hong Kyung (Lee Yong-jun)",
+      "Roh Yoon-seo (Seo Yeo-reum)",
+      "Kim Min-ju (Seo Ga-eul)",
+      "Jung Yong-joo (Jo Jae-jin)",
+      "Jeong Hye-young (Mi-jeong)",
+      "Hyun Bong-sik (In-cheol)"
+    ],
     "remakeOf": "Remake of the Taiwanese film Hear Me (2009)."
   },
   "course": "IKS2053 K-Culture Through Films, final project (Option 1, thematic mapping).",
-  "made": ["Game: Matina Asgari", "Photos: Matina Asgari", "Sketches generated from my photos with the OpenAI Images API"],
+  "made": [
+    "Game: Matina Asgari",
+    "Photos: Matina Asgari",
+    "Sketches generated from my photos with the OpenAI Images API"
+  ],
   "map": "Map data © OpenStreetMap contributors. Map display with Leaflet.",
   "locationSource": [
-    { "label": "Haechi, Hear Me: Our Summer filming locations (English)", "url": "https://haechi-travel-eng.tistory.com/59" },
-    { "label": "Haechi, 청설 촬영지 (Korean original, with film stills)", "url": "https://haechi-travel.tistory.com/592" },
-    { "label": "Diningcode, the cafe at 439-8 Hapjeong-dong", "url": "https://www.diningcode.com/profile.php?rid=dlublZbarDHm" },
-    { "label": "Soollife, Sulgeurida", "url": "https://soollife.com/?p=5235" }
+    {
+      "label": "Haechi, Hear Me: Our Summer filming locations (English)",
+      "url": "https://haechi-travel-eng.tistory.com/59"
+    },
+    {
+      "label": "Haechi, 청설 촬영지 (Korean original, with film stills)",
+      "url": "https://haechi-travel.tistory.com/592"
+    },
+    {
+      "label": "Diningcode, the cafe at 439-8 Hapjeong-dong",
+      "url": "https://www.diningcode.com/profile.php?rid=dlublZbarDHm"
+    },
+    {
+      "label": "Soollife, Sulgeurida",
+      "url": "https://soollife.com/?p=5235"
+    },
+    {
+      "label": "Coordinates: Kakao Map address search, 6 Dec 2026",
+      "url": "https://map.kakao.com/"
+    }
   ],
   "storySources": [
-    { "label": "Namuwiki, 청설(한국 영화)", "url": "https://namu.wiki/w/청설(한국%20영화)" },
-    { "label": "Brunch review, 청설 - 그냥 로맨스 영화", "url": "https://brunch.co.kr/@4db66fb277b44f5/31" },
-    { "label": "Nate View plot summary", "url": "https://view.nate.com/enter/view/326713/" },
-    { "label": "Chosun Ilbo review (via Daum)", "url": "https://v.daum.net/v/P1Vooo5rFS" },
-    { "label": "Cine Lab review", "url": "https://cinelab.co.kr/insight_sub_details.html?i_id=5754" },
-    { "label": "Cine21, interview with cinematographer Kang Min-woo", "url": "https://cine21.com/news/view/?mag_id=106508" },
-    { "label": "SR Times, interview with director Cho Sun-ho", "url": "http://www.srtimes.kr/news/articleView.html?idxno=165829" },
-    { "label": "Muko viewer thread on the twist clues", "url": "https://muko.kr/movietalk/12843968" },
-    { "label": "Brunch @pm0105, the sisters' fight", "url": "https://brunch.co.kr/@pm0105/32" }
+    {
+      "label": "Namuwiki, 청설(한국 영화)",
+      "url": "https://namu.wiki/w/청설(한국%20영화)"
+    },
+    {
+      "label": "Brunch review, 청설 - 그냥 로맨스 영화",
+      "url": "https://brunch.co.kr/@4db66fb277b44f5/31"
+    },
+    {
+      "label": "Nate View plot summary",
+      "url": "https://view.nate.com/enter/view/326713/"
+    },
+    {
+      "label": "Chosun Ilbo review (via Daum)",
+      "url": "https://v.daum.net/v/P1Vooo5rFS"
+    },
+    {
+      "label": "Cine Lab review",
+      "url": "https://cinelab.co.kr/insight_sub_details.html?i_id=5754"
+    },
+    {
+      "label": "Cine21, interview with cinematographer Kang Min-woo",
+      "url": "https://cine21.com/news/view/?mag_id=106508"
+    },
+    {
+      "label": "SR Times, interview with director Cho Sun-ho",
+      "url": "http://www.srtimes.kr/news/articleView.html?idxno=165829"
+    },
+    {
+      "label": "Muko viewer thread on the twist clues",
+      "url": "https://muko.kr/movietalk/12843968"
+    },
+    {
+      "label": "Brunch @pm0105, the sisters' fight",
+      "url": "https://brunch.co.kr/@pm0105/32"
+    },
+    {
+      "label": "godlife24, full plot recap (Korean)",
+      "url": "https://godlife24.tistory.com/entry/청설-영화-후기-쿠키-줄거리-결말-원작-영화-추천-달달한-영화-힐링-영화-11월-개봉-최신-영화"
+    },
+    {
+      "label": "syachi27, full plot recap (Korean)",
+      "url": "https://syachi27.tistory.com/122"
+    },
+    {
+      "label": "eToday review",
+      "url": "https://www.etoday.co.kr/news/view/2423752"
+    },
+    {
+      "label": "MT (Money Today) review",
+      "url": "https://www.mt.co.kr/entertainment/2024/11/10/2024111012007225850"
+    },
+    {
+      "label": "Xportsnews interview with Roh Yoon-seo",
+      "url": "https://www.xportsnews.com/article/1922410"
+    },
+    {
+      "label": "View of the Arts, interview with director Cho Sun-ho",
+      "url": "https://viewofthearts.com/2025/05/04/27th-far-east-film-festival-in-conversation-with-jo-seon-ho-and-kim-jae-joong-director-and-producer-respectively-of-hear-me-our-summer/"
+    },
+    {
+      "label": "Official main trailer (Plus M)",
+      "url": "https://www.youtube.com/watch?v=mGhUIExGY4Y"
+    }
   ],
   "note": "Dialogue is written in our own words. No film stills, script text or actors' likenesses are used in the game."
 }

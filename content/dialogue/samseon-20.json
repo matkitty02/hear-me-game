@@ -1,12 +1,19 @@
 {
   "location": "samseon-20",
-  "status": "needs-scene-notes",
-  "_note": "Placeholder. Dialogue is written only after Matina's scene notes for this stop exist (GAME_SPEC.md 8.3).",
+  "status": "research",
+  "_note": "Written in our own words from research/scene-notes.md (cross-checked recaps, no rewatch). Her international sign class [2+] (sign-center, map-only). Filler stop, placement [?].",
   "beats": [
     {
-      "speaker": null,
       "mode": "narration",
-      "text": "Scene notes needed: Samseongyo-ro 20-gil. This stop gets its dialogue after the rewatch notes are filled in."
+      "text": "Samseongyo-ro 20-gil. A crossing, a red light, a minute to think."
+    },
+    {
+      "mode": "narration",
+      "text": "Yeo-reum told him she studies international sign language in a class between jobs, so she can work with Deaf people from anywhere."
+    },
+    {
+      "mode": "narration",
+      "text": "He wonders when she sleeps."
     }
   ]
 }

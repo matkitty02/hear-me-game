@@ -1,12 +1,96 @@
 {
   "location": "shop",
-  "status": "needs-scene-notes",
-  "_note": "Placeholder. Dialogue is written only after Matina's scene notes for this stop exist (GAME_SPEC.md 8.3).",
+  "status": "research",
+  "_note": "Written in our own words from research/scene-notes.md (cross-checked recaps, no rewatch). Shop is the start stop and the ending place (spec 8.2). Parents' lines are game dialogue, not film lines; their names come from Namuwiki [1]. University sign-language detail [2] (godlife24, syachi27).",
   "beats": [
     {
-      "speaker": null,
       "mode": "narration",
-      "text": "Scene notes needed: 꿈이있는교회 (listed as \"Dreaming Church\"). This stop gets its dialogue after the rewatch notes are filled in."
+      "text": "Ssangmun-dong, a summer morning. Mijeong Dosirak, the family lunchbox shop, smells of rice and sesame oil."
+    },
+    {
+      "mode": "narration",
+      "text": "Yong-jun has a philosophy degree, a stack of job applications and no idea what he actually wants to do."
+    },
+    {
+      "speaker": "Mi-jeong",
+      "mode": "spoken",
+      "text": "Applications can wait until after lunch. The orders can't. Helmet, son."
+    },
+    {
+      "speaker": "In-cheol",
+      "mode": "spoken",
+      "text": "Don't argue with her. I lost that argument twenty years ago and I'm still delivering."
+    },
+    {
+      "mode": "narration",
+      "text": "His mother owns the shop, so his mother decides. For now he is the delivery guy."
+    },
+    {
+      "mode": "narration",
+      "text": "He has a notebook with one line written in it: \"Find something you actually want.\" Under it, nothing."
+    },
+    {
+      "choice": "What do you write under it today?",
+      "options": [
+        {
+          "text": "\"Something. Anything. Soon.\"",
+          "journal": "Something. Anything. Soon."
+        },
+        {
+          "text": "\"Deliver the lunchboxes first.\"",
+          "journal": "Deliver the lunchboxes first. Think later."
+        },
+        {
+          "text": "Leave it blank.",
+          "journal": "Left the page blank again."
+        }
+      ]
+    },
+    {
+      "speaker": "Mi-jeong",
+      "mode": "spoken",
+      "text": "Today's big order is for a swimming pool. A team that trains there. Don't be late."
+    },
+    {
+      "mode": "narration",
+      "text": "A pool full of hungry swimmers. Twenty lunchboxes in the box on the back of his white scooter."
+    },
+    {
+      "mode": "narration",
+      "text": "He doesn't know it yet, but this delivery is where the whole story starts."
+    },
+    {
+      "speaker": "In-cheol",
+      "mode": "spoken",
+      "text": "And come back with an empty box!"
+    },
+    {
+      "choice": "Before you go:",
+      "options": [
+        {
+          "text": "Wave goodbye in sign, the way you learned at university.",
+          "effects": {
+            "flags": [
+              "signs_easily"
+            ]
+          },
+          "reply": [
+            {
+              "mode": "narration",
+              "text": "He learned sign language at university, because an older student told him it works anywhere. He still remembers most of it."
+            }
+          ],
+          "journal": "Signed goodbye to Mom and Dad. They laughed."
+        },
+        {
+          "text": "Shout \"See you later!\" over the rice cooker.",
+          "journal": "Shouted goodbye over the rice cooker."
+        },
+        {
+          "text": "Check the order list twice.",
+          "journal": "Checked the order list twice. Twenty lunchboxes."
+        }
+      ]
     }
   ]
 }

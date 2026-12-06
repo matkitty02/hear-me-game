@@ -45,6 +45,8 @@ export interface Location {
   stillsShow: string;
   stillsConfidence: Confidence;
   storyLink: string;
+  /** Player-facing, spoiler-free line about the scene shot here. */
+  filmScene: string;
   storyConfidence: Confidence;
   fieldwork: Fieldwork;
   sceneNotes: Record<string, unknown> | null;
@@ -89,20 +91,24 @@ export interface Dialogue {
   beats: Beat[];
 }
 
+export interface EndingLine extends Line {
+  place?: string | null;
+  beat?: number;
+}
+
 export interface Ending {
   id: string;
   title: string;
   status: string;
-  summary?: string;
-  todo?: string;
-  beats: Line[];
+  place: string;
+  beats: EndingLine[];
 }
 
 export interface Endings {
   canon: Ending;
   lid: Ending;
   season: Ending;
-  epilogue: { title: string; status: string; text: string[] };
+  epilogue: { title: string; text: string[] };
 }
 
 export interface LinkRef {

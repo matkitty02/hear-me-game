@@ -1,12 +1,59 @@
 {
   "location": "huiu-445",
-  "status": "needs-scene-notes",
-  "_note": "Placeholder. Dialogue is written only after Matina's scene notes for this stop exist (GAME_SPEC.md 8.3).",
+  "status": "research",
+  "_note": "Written in our own words from research/scene-notes.md (cross-checked recaps, no rewatch). Rude parent and Yong-jun's line [2] (Cine21, eToday); sitting behind her afterwards [1] (Cine21). Event place is Sahmyook (map-only) [?]; this ride stop is filler placement [?].",
   "beats": [
     {
-      "speaker": null,
       "mode": "narration",
-      "text": "Scene notes needed: Huiujeong-ro alley (tree-lined lane). This stop gets its dialogue after the rewatch notes are filled in."
+      "text": "A lane between brick walls in Hapjeong-dong. He rides slowly. He is still angry about today."
+    },
+    {
+      "mode": "narration",
+      "text": "At the pool, a parent said deaf swimmers shouldn't share the water with his children. Ga-eul was right there."
+    },
+    {
+      "mode": "narration",
+      "text": "Yong-jun went after him in the car park."
+    },
+    {
+      "choice": "What did you tell him?",
+      "options": [
+        {
+          "text": "\"If we are people who hear, Deaf people are people who see.\"",
+          "effects": {
+            "yeoreum": 2,
+            "gaeul": 2
+          },
+          "reply": [
+            {
+              "mode": "narration",
+              "text": "The man drove off without a word. Yeo-reum had seen it all."
+            }
+          ],
+          "journal": "Told the parent: we hear, they see."
+        },
+        {
+          "text": "Nothing. You just glared.",
+          "effects": {
+            "gaeul": -1
+          },
+          "journal": "Only glared at the parent."
+        },
+        {
+          "text": "You yelled at him until he left.",
+          "effects": {
+            "gaeul": 1,
+            "flags": [
+              "yelled_at_parent"
+            ]
+          },
+          "journal": "Yelled at the parent. It felt good for one second."
+        }
+      ]
+    },
+    {
+      "mode": "narration",
+      "text": "Afterwards he sat quietly a little behind Yeo-reum at the poolside, not saying anything, while she watched her sister swim."
     }
   ]
 }

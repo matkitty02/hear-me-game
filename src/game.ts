@@ -15,12 +15,14 @@ export interface GameState {
   journal: JournalEntry[];
   /** The stop being played and the next beat, so a refresh resumes mid-scene. */
   current: { stop: string; beat: number } | null;
+  /** Picked once when the route is finished, so a refresh shows the same ending. */
+  ending: EndingId | null;
 }
 
 const KEY = 'hearme-save-v1';
 
 export function newState(): GameState {
-  return { yeoreum: 0, gaeul: 0, flags: [], completed: [], journal: [], current: null };
+  return { yeoreum: 0, gaeul: 0, flags: [], completed: [], journal: [], current: null, ending: null };
 }
 
 export const state: GameState = load() ?? newState();

@@ -1,12 +1,102 @@
 {
   "location": "yeonnam",
-  "status": "needs-scene-notes",
-  "_note": "Placeholder. Dialogue is written only after Matina's scene notes for this stop exist (GAME_SPEC.md 8.3).",
+  "status": "research",
+  "_note": "Written in our own words from research/scene-notes.md (cross-checked recaps, no rewatch). Meet win and day alone [2]; interrupted confession [1]; fire while they were together, Ga-eul not hearing the alarm, smoke [2+]; missing the trials [2]; door exchange [1]; ears covered and warned about a car [2+]; place and order [?].",
   "beats": [
     {
-      "speaker": null,
       "mode": "narration",
-      "text": "Scene notes needed: Donggyo-ro 41-gil. This stop gets its dialogue after the rewatch notes are filled in."
+      "text": "Donggyo-ro 41-gil, Yeonnam-dong. Two weeks have gone badly."
+    },
+    {
+      "mode": "narration",
+      "text": "Ga-eul raced at a city swim meet against hearing swimmers and won gold. She gave her sister and Yong-jun the day to themselves."
+    },
+    {
+      "mode": "narration",
+      "text": "It was a good day. He was about to tell Yeo-reum how he felt when her phone rang."
+    },
+    {
+      "mode": "narration",
+      "text": "There was a fire in the sisters' building. Ga-eul was home alone and didn't hear the alarm. She got out, but she breathed in too much smoke.",
+      "verify": "Fire at the sisters' home [2+]; building [?]."
+    },
+    {
+      "mode": "narration",
+      "text": "Her lungs were hurt. She can't swim at the national trials this year. Yeo-reum blames herself for being out with him."
+    },
+    {
+      "mode": "narration",
+      "text": "She stopped answering his messages. When he went to her door, she told him not to contact her again. He asked in sign if he was making things hard for her too. She said yes."
+    },
+    {
+      "mode": "narration",
+      "text": "So now he walks. Hands pressed over his ears, through a street full of students on their way home."
+    },
+    {
+      "mode": "narration",
+      "text": "Everything is muffled. He is trying to understand what her world is like. He thinks he is."
+    },
+    {
+      "mode": "narration",
+      "text": "A car horn sounds behind him. He doesn't hear it. Two students grab his sleeve and point."
+    },
+    {
+      "choice": "What do you do?",
+      "options": [
+        {
+          "text": "Thank them in sign, then in words.",
+          "effects": {
+            "yeoreum": 1
+          },
+          "journal": "Thanked the students who stopped me."
+        },
+        {
+          "text": "Keep your ears covered and keep walking.",
+          "effects": {
+            "flags": [
+              "kept_ears_covered"
+            ]
+          },
+          "journal": "Kept walking with my ears covered."
+        },
+        {
+          "text": "Take your hands off your ears.",
+          "journal": "Gave up and uncovered my ears."
+        }
+      ]
+    },
+    {
+      "mode": "narration",
+      "text": "He realises he has only been listening for what's missing. Deaf people don't live in a world with something missing. They see what he doesn't."
+    },
+    {
+      "choice": "Write in the notebook, under the first line:",
+      "options": [
+        {
+          "text": "\"I thought I understood. I didn't.\"",
+          "effects": {
+            "yeoreum": 2,
+            "flags": [
+              "understands"
+            ]
+          },
+          "journal": "I thought I understood. I didn't."
+        },
+        {
+          "text": "\"Give her time.\"",
+          "effects": {
+            "yeoreum": 1
+          },
+          "journal": "Give her time."
+        },
+        {
+          "text": "\"Forget her.\"",
+          "effects": {
+            "yeoreum": -1
+          },
+          "journal": "Forget her. (I won't.)"
+        }
+      ]
     }
   ]
 }

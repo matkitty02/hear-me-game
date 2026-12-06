@@ -1,12 +1,19 @@
 {
   "location": "samseon-44",
-  "status": "needs-scene-notes",
-  "_note": "Placeholder. Dialogue is written only after Matina's scene notes for this stop exist (GAME_SPEC.md 8.3).",
+  "status": "research",
+  "_note": "Written in our own words from research/scene-notes.md (cross-checked recaps, no rewatch). Bus scene: passing messages between the sisters in sign [2] (cinematographer interview, recaps). Place is Yeouinaru (map-only); this stop is filler [?].",
   "beats": [
     {
-      "speaker": null,
       "mode": "narration",
-      "text": "Scene notes needed: Samseongyo-ro (crossing). This stop gets its dialogue after the rewatch notes are filled in."
+      "text": "Samseongyo-ro. A woman crosses in front of him. He thinks about yesterday's bus."
+    },
+    {
+      "mode": "narration",
+      "text": "It was packed. Ga-eul at one end, Yeo-reum at the other, him in the middle, passing their messages back and forth in sign."
+    },
+    {
+      "mode": "narration",
+      "text": "Nobody else on the bus knew there was a whole conversation going on. Yeo-reum watched him the whole way."
     }
   ]
 }

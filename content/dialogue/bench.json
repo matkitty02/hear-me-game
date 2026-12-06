@@ -1,69 +1,147 @@
 {
   "location": "bench",
-  "status": "draft",
-  "_note": "Matina's first-pass draft from GAME_SPEC.md section 9, in game format for engine testing. Rewritten once scene notes exist (spec 8.4). The last line's reason for the store visit is unconfirmed (verify).",
+  "status": "research",
+  "_note": "Written in our own words from research/scene-notes.md (cross-checked recaps, no rewatch). Coffee on the bench, shot early [1] (Xportsnews); repaying him and his asking for friendship instead [2+] (godlife24, syachi27, note.com); her jobs, sign study, Ga-eul's goal [2+].",
   "beats": [
-    { "mode": "narration", "text": "The small garden in front of Samsung Villa: pots, ivy, a bench, a no-smoking sign nobody reads." },
-    { "if": "promised_lunch", "mode": "narration", "text": "Yong-jun has two lunchboxes. One of them was never on the order list." },
-    { "speaker": "yeoreum", "mode": "signed", "text": "You actually came." },
-    { "speaker": "gaeul", "mode": "silent", "text": "Ga-eul walks out with her swim bag and stops. She looks at Yong-jun the way a coach looks at a new swimmer." },
-    { "speaker": "gaeul", "mode": "signed", "text": "Who is this?" },
     {
-      "choice": "Answer Ga-eul:",
+      "mode": "narration",
+      "text": "The small garden in front of Samsung Villa in Hapjeong-dong. Ivy on the wall, a bench, two cups of coffee."
+    },
+    {
+      "mode": "narration",
+      "text": "He has just given Yeo-reum her scooter back, clean and running."
+    },
+    {
+      "speaker": "yeoreum",
+      "mode": "signed",
+      "text": "It looks better than when I bought it. What do I owe you? The repair, the washing, all of it."
+    },
+    {
+      "mode": "narration",
+      "text": "She doesn't like owing anyone. She works several part-time jobs and pays for her sister's training herself."
+    },
+    {
+      "choice": "What do you ask for?",
       "options": [
         {
-          "text": "Sign: \"The lunchbox guy. I wanted to see your sister again.\"",
-          "effects": { "gaeul": 2 },
-          "reply": [{ "speaker": "gaeul", "mode": "silent", "text": "She laughs at how direct he is." }],
-          "journal": "Told Ga-eul the truth. She laughed."
+          "text": "\"Nothing. Just be my friend.\"",
+          "effects": {
+            "yeoreum": 2,
+            "flags": [
+              "asked_friendship"
+            ]
+          },
+          "reply": [
+            {
+              "speaker": "yeoreum",
+              "mode": "signed",
+              "text": "Friend. That's a strange price. ...All right. Deal."
+            }
+          ],
+          "journal": "Asked her to be my friend instead of paying."
         },
         {
-          "text": "Turn to Yeo-reum and let her explain.",
-          "effects": { "gaeul": -1 },
-          "reply": [{ "speaker": "gaeul", "mode": "signed", "text": "He can't talk to me?" }],
-          "journal": "Let Yeo-reum answer for me. Ga-eul noticed."
+          "text": "\"Buy me a coffee and we're even.\"",
+          "effects": {
+            "yeoreum": 1
+          },
+          "reply": [
+            {
+              "mode": "narration",
+              "text": "She looks at the coffee in his hand, then at him, and laughs."
+            }
+          ],
+          "journal": "Let her buy the coffee."
         },
         {
-          "text": "Write \"Delivery\" on the lid.",
-          "journal": "Wrote \"Delivery\" on the lid."
+          "text": "\"Forget it, it was nothing.\"",
+          "effects": {
+            "yeoreum": -1
+          },
+          "reply": [
+            {
+              "speaker": "yeoreum",
+              "mode": "signed",
+              "text": "It wasn't nothing. I'll pay you back. I always do."
+            }
+          ],
+          "journal": "Told her it was nothing. She didn't like that."
         }
       ]
     },
-    { "speaker": "gaeul", "mode": "silent", "text": "Ga-eul leaves for training. On the way out, she gives Yong-jun a thumbs up behind her sister's back." },
-    { "speaker": "yeoreum", "mode": "signed", "text": "She's going to tease me for weeks." },
-    { "speaker": "yeoreum", "mode": "signed", "text": "Since we were kids it's been her races, her goals. I'm good at making her dream work." },
     {
-      "choice": "What do you ask?",
+      "speaker": "yeoreum",
+      "mode": "signed",
+      "text": "My sister Ga-eul trains every single day. National team trials, then maybe the Olympics. That's the plan."
+    },
+    {
+      "speaker": "yeoreum",
+      "mode": "signed",
+      "text": "I do the schedules, the money, the driving. And in between I study international sign language."
+    },
+    {
+      "choice": "How do you answer?",
       "options": [
         {
-          "text": "\"And what do you want?\"",
-          "effects": { "yeoreum": 2, "flags": ["asked_what_she_wants"] },
-          "reply": [{ "mode": "narration", "text": "She looks at him for a long time. Nobody has asked her that in a while." }],
+          "text": "Sign: \"And what do you want?\"",
+          "effects": {
+            "yeoreum": 2,
+            "flags": [
+              "asked_what_she_wants"
+            ]
+          },
+          "reply": [
+            {
+              "mode": "narration",
+              "text": "Her hands stop. She looks at him for a long time, as if nobody has asked her that in years."
+            }
+          ],
           "journal": "Asked what she wants. Nobody had asked her in a while."
         },
         {
-          "text": "\"She must be really fast.\"",
-          "effects": { "yeoreum": 1, "gaeul": 1 },
-          "journal": "Asked about Ga-eul's swimming."
+          "text": "Sign: \"She's lucky to have you.\"",
+          "effects": {
+            "yeoreum": 1,
+            "gaeul": 1
+          },
+          "journal": "Said Ga-eul is lucky to have her."
         },
         {
-          "text": "Speak slowly and loudly so she can read your lips.",
-          "effects": { "yeoreum": -2, "flags": ["shouted_once"] },
-          "journal": "Spoke loudly at her. Wrong move."
+          "text": "Say it out loud, slowly and loudly, so she can read your lips.",
+          "effects": {
+            "yeoreum": -2,
+            "flags": [
+              "shouted_once"
+            ]
+          },
+          "reply": [
+            {
+              "mode": "narration",
+              "text": "She frowns."
+            },
+            {
+              "speaker": "yeoreum",
+              "mode": "signed",
+              "text": "You don't have to do that. Your signing is fine."
+            }
+          ],
+          "journal": "Spoke loudly at her, as if volume would help. Wrong move."
         }
       ]
     },
-    { "if": "studying", "mode": "narration", "text": "He uses a sign he practised last night. He gets one handshape wrong, and she corrects it with her fingers on his." },
-    { "speaker": "yongjun", "mode": "signed", "text": "I don't know what I want either. I'm 24 and I deliver rice." },
-    { "speaker": "yeoreum", "mode": "signed", "text": "You deliver it well." },
     {
-      "choice": "Before she leaves:",
-      "options": [
-        { "text": "Ask for her number.", "effects": { "yeoreum": 1, "flags": ["has_number"] }, "journal": "Got her number." },
-        { "text": "Say you'll bring lunch every day this week.", "effects": { "yeoreum": 1, "flags": ["daily_lunch"] }, "journal": "Lunch every day this week. I said it, so I'll do it." },
-        { "text": "Let her go without asking.", "journal": "Let her go without asking." }
-      ]
+      "speaker": "yongjun",
+      "mode": "signed",
+      "text": "I don't know what I want either. Right now I deliver rice."
     },
-    { "speaker": "yeoreum", "mode": "signed", "text": "I have a shift tonight. A convenience store in Samseon-dong. Don't come.", "verify": "SCENE: check that she works there in the film; otherwise change the reason she's there." }
+    {
+      "speaker": "yeoreum",
+      "mode": "signed",
+      "text": "You deliver it well."
+    },
+    {
+      "mode": "narration",
+      "text": "She finishes her coffee, checks the time and stands up. Another job starts in twenty minutes."
+    }
   ]
 }

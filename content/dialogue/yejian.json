@@ -1,12 +1,122 @@
 {
   "location": "yejian",
-  "status": "needs-scene-notes",
-  "_note": "Placeholder. Dialogue is written only after Matina's scene notes for this stop exist (GAME_SPEC.md 8.3).",
+  "status": "research",
+  "_note": "Written in our own words from research/scene-notes.md (cross-checked recaps, no rewatch). Club: hands on the speaker [2]; music fading on Ga-eul [1]; where she first sees him differently [1] (director). Walk home and the car behind them [1]+[seen]. The text and deleted 'your voice' [2+].",
   "beats": [
     {
-      "speaker": null,
       "mode": "narration",
-      "text": "Scene notes needed: Bangulnae-ro 1-gil, in front of Yejian Park View. This stop gets its dialogue after the rewatch notes are filled in."
+      "text": "Bangulnae-ro 1-gil, after midnight. The three of them walk home with the club still ringing in the street."
+    },
+    {
+      "mode": "narration",
+      "text": "At the club they put their hands on a giant speaker and felt the music in their palms. When Ga-eul danced, it was as if the whole room went quiet."
+    },
+    {
+      "mode": "narration",
+      "text": "And Yeo-reum, under the lights, looked at Yong-jun differently. He noticed. He's pretty sure he noticed."
+    },
+    {
+      "speaker": "gaeul",
+      "mode": "signed",
+      "text": "I'm going in. You two take the long way."
+    },
+    {
+      "speaker": "gaeul",
+      "mode": "silent",
+      "text": "Ga-eul disappears into the building, and doesn't look back."
+    },
+    {
+      "mode": "narration",
+      "text": "Now it's just the two of them, walking between the parked cars."
+    },
+    {
+      "choice": "What do you say?",
+      "options": [
+        {
+          "text": "Sign: \"Tonight was the best night I've had in years.\"",
+          "effects": {
+            "yeoreum": 2
+          },
+          "journal": "Told her it was the best night in years."
+        },
+        {
+          "text": "Sign: \"Your sister is a terrible liar. 'The long way.'\"",
+          "effects": {
+            "yeoreum": 1,
+            "gaeul": 1
+          },
+          "journal": "Joked about Ga-eul's 'long way'."
+        },
+        {
+          "text": "Say nothing. Just walk.",
+          "effects": {
+            "yeoreum": 1
+          },
+          "journal": "Walked with her without saying anything."
+        }
+      ]
+    },
+    {
+      "mode": "narration",
+      "text": "A car comes up behind them, fast and quiet. Before Yong-jun even turns, Yeo-reum grabs his arm and pulls him out of the way."
+    },
+    {
+      "speaker": "yeoreum",
+      "mode": "signed",
+      "text": "Careful. Look behind you sometimes."
+    },
+    {
+      "mode": "narration",
+      "text": "She was quicker than him. He doesn't think about it. Not yet."
+    },
+    {
+      "mode": "narration",
+      "text": "Later, at home, his phone lights up. A text from Yeo-reum."
+    },
+    {
+      "speaker": "yeoreum",
+      "mode": "written",
+      "text": "If you could hear just one sound, which would you want it to be?"
+    },
+    {
+      "choice": "He types \"your voice\".",
+      "options": [
+        {
+          "text": "Delete it before sending.",
+          "effects": {
+            "yeoreum": 1,
+            "flags": [
+              "deleted_your_voice"
+            ]
+          },
+          "reply": [
+            {
+              "mode": "narration",
+              "text": "He deletes it letter by letter, and sends something about rain instead."
+            }
+          ],
+          "journal": "Typed \"your voice\". Deleted it."
+        },
+        {
+          "text": "Send it.",
+          "effects": {
+            "flags": [
+              "sent_your_voice"
+            ]
+          },
+          "reply": [
+            {
+              "mode": "narration",
+              "text": "The message is read. No answer comes for a long time."
+            }
+          ],
+          "journal": "Sent \"your voice\". She hasn't answered."
+        },
+        {
+          "text": "Send \"the sea\".",
+          "journal": "Answered \"the sea\"."
+        }
+      ]
     }
   ]
 }

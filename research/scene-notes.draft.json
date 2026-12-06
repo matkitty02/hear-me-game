@@ -1,9 +1,10 @@
 {
-  "_note": "Research draft from research/scene-notes.md. Not applied to content/locations.json. Check each in the rewatch, fill filmOrder, then copy into sceneNotes. Stills are for study only; never ship them.",
+  "_note": "Research draft from research/scene-notes.md. filmOrder is a sort code (S01..S18, letters = same stretch), not a timestamp: there was no rewatch; order comes from cross-checked plot recaps. Not applied to content/locations.json. Check each in the rewatch, fill filmOrder, then copy into sceneNotes. Stills are for study only; never ship them.",
   "notes": [
     {
       "id": "pool-seobu",
-      "filmOrder": null,
+      "filmOrder": "S01",
+      "filmOrderConfidence": "[2+]",
       "approxStoryStep": 1,
       "type": "map-only",
       "who": [
@@ -34,7 +35,8 @@
     },
     {
       "id": "huiu-456",
-      "filmOrder": null,
+      "filmOrder": "S02",
+      "filmOrderConfidence": "[?] ride, no source places it",
       "approxStoryStep": 2,
       "type": "passing",
       "who": [
@@ -58,7 +60,8 @@
     },
     {
       "id": "sahmyook",
-      "filmOrder": null,
+      "filmOrder": "S06",
+      "filmOrderConfidence": "[2] lunchbox + rude parent stretch",
       "approxStoryStep": 3,
       "type": "map-only",
       "who": [
@@ -85,7 +88,8 @@
     },
     {
       "id": "store",
-      "filmOrder": null,
+      "filmOrder": "S05",
+      "filmOrderConfidence": "[2+] lunchbox stretch; place [?]",
       "approxStoryStep": 3,
       "type": "conversation",
       "who": [
@@ -111,7 +115,8 @@
     },
     {
       "id": "bench",
-      "filmOrder": null,
+      "filmOrder": "S04",
+      "filmOrderConfidence": "[1] shot early, friendship",
       "approxStoryStep": 3,
       "type": "conversation",
       "who": [
@@ -138,7 +143,8 @@
     },
     {
       "id": "alley",
-      "filmOrder": null,
+      "filmOrder": "S04b",
+      "filmOrderConfidence": "[?] filler",
       "approxStoryStep": 3,
       "type": "passing",
       "who": [
@@ -163,7 +169,8 @@
     },
     {
       "id": "huiu-445",
-      "filmOrder": null,
+      "filmOrder": "S05e",
+      "filmOrderConfidence": "[?] filler",
       "approxStoryStep": 3,
       "type": "passing",
       "who": [],
@@ -185,7 +192,8 @@
     },
     {
       "id": "sulgeurida",
-      "filmOrder": null,
+      "filmOrder": "S08b",
+      "filmOrderConfidence": "[?] filler",
       "approxStoryStep": 3,
       "type": "passing",
       "who": [],
@@ -207,7 +215,8 @@
     },
     {
       "id": "hyewon",
-      "filmOrder": null,
+      "filmOrder": "S03b",
+      "filmOrderConfidence": "[?] mint scooter = after the swap?",
       "approxStoryStep": 3,
       "type": "passing",
       "who": [],
@@ -229,7 +238,8 @@
     },
     {
       "id": "greenworld",
-      "filmOrder": null,
+      "filmOrder": "S08",
+      "filmOrderConfidence": "[?] outing with the sisters",
       "approxStoryStep": 3,
       "type": "conversation",
       "who": [
@@ -257,7 +267,8 @@
     },
     {
       "id": "bus",
-      "filmOrder": null,
+      "filmOrder": "S07",
+      "filmOrderConfidence": "[?] between friendship and club",
       "approxStoryStep": 5,
       "type": "map-only",
       "who": [
@@ -285,7 +296,8 @@
     },
     {
       "id": "club",
-      "filmOrder": null,
+      "filmOrder": "S09",
+      "filmOrderConfidence": "[2+] after lunchboxes/parent",
       "approxStoryStep": 6,
       "type": "map-only",
       "who": [
@@ -314,7 +326,8 @@
     },
     {
       "id": "yejian",
-      "filmOrder": null,
+      "filmOrder": "S10",
+      "filmOrderConfidence": "[1] right after the club",
       "approxStoryStep": 7,
       "type": "conversation",
       "who": [
@@ -341,7 +354,8 @@
     },
     {
       "id": "yejian-area",
-      "filmOrder": null,
+      "filmOrder": "S10b",
+      "filmOrderConfidence": "[seen] night establishing",
       "approxStoryStep": 7,
       "type": "map-only",
       "who": [],
@@ -363,7 +377,8 @@
     },
     {
       "id": "pool-munhak",
-      "filmOrder": null,
+      "filmOrder": "S11",
+      "filmOrderConfidence": "[2] meet before the date",
       "approxStoryStep": 9,
       "type": "map-only",
       "who": [
@@ -390,7 +405,8 @@
     },
     {
       "id": "dasan",
-      "filmOrder": null,
+      "filmOrder": "S12",
+      "filmOrderConfidence": "[2] date after the meet",
       "approxStoryStep": 9,
       "type": "map-only",
       "who": [
@@ -416,7 +432,8 @@
     },
     {
       "id": "hospital",
-      "filmOrder": null,
+      "filmOrder": "S13",
+      "filmOrderConfidence": "[2+] fire during the date",
       "approxStoryStep": 11,
       "type": "map-only",
       "who": [
@@ -448,7 +465,8 @@
     },
     {
       "id": "pool-dowon",
-      "filmOrder": null,
+      "filmOrder": "S14",
+      "filmOrderConfidence": "[2+] Ga-eul talk, dive, confession",
       "approxStoryStep": 12,
       "type": "map-only",
       "who": [
@@ -479,7 +497,8 @@
     },
     {
       "id": "yeonnam",
-      "filmOrder": null,
+      "filmOrder": "S15",
+      "filmOrderConfidence": "[2+] in the separation stretch; exact spot [?]",
       "approxStoryStep": 13,
       "type": "conversation",
       "who": [
@@ -506,7 +525,8 @@
     },
     {
       "id": "pension",
-      "filmOrder": null,
+      "filmOrder": "S16",
+      "filmOrderConfidence": "[2+] after Ga-eul's talk, before the dive",
       "approxStoryStep": 14,
       "type": "map-only",
       "who": [
@@ -534,7 +554,8 @@
     },
     {
       "id": "huiu-439",
-      "filmOrder": null,
+      "filmOrder": "S17",
+      "filmOrderConfidence": "[?] director's mirror scene; late placement is my reading",
       "approxStoryStep": 15,
       "type": "conversation",
       "who": [
@@ -560,7 +581,8 @@
     },
     {
       "id": "shop",
-      "filmOrder": null,
+      "filmOrder": "S18",
+      "filmOrderConfidence": "[2+] ending",
       "approxStoryStep": 16,
       "type": "delivery",
       "who": [
@@ -593,7 +615,8 @@
     },
     {
       "id": "jaejin-shop",
-      "filmOrder": null,
+      "filmOrder": "S03",
+      "filmOrderConfidence": "[2+] scooter repair early",
       "approxStoryStep": null,
       "type": "map-only",
       "who": [
@@ -622,7 +645,8 @@
     },
     {
       "id": "sign-center",
-      "filmOrder": null,
+      "filmOrder": "S10c",
+      "filmOrderConfidence": "[?] anywhere in act 1-2",
       "approxStoryStep": null,
       "type": "map-only",
       "who": [
@@ -647,7 +671,8 @@
     },
     {
       "id": "saetgol",
-      "filmOrder": null,
+      "filmOrder": "S10d",
+      "filmOrderConfidence": "[?] anywhere in act 1-2",
       "approxStoryStep": null,
       "type": "map-only",
       "who": [
@@ -672,7 +697,8 @@
     },
     {
       "id": "samseon-2",
-      "filmOrder": null,
+      "filmOrder": "S05b",
+      "filmOrderConfidence": "[?] delivery ride",
       "approxStoryStep": null,
       "type": "passing",
       "who": [
@@ -696,7 +722,8 @@
     },
     {
       "id": "samseon-20",
-      "filmOrder": null,
+      "filmOrder": "S05c",
+      "filmOrderConfidence": "[?] filler",
       "approxStoryStep": null,
       "type": "passing",
       "who": [],
@@ -718,7 +745,8 @@
     },
     {
       "id": "samseon-44",
-      "filmOrder": null,
+      "filmOrder": "S05d",
+      "filmOrderConfidence": "[?] filler",
       "approxStoryStep": null,
       "type": "passing",
       "who": [],
@@ -741,6 +769,7 @@
     {
       "id": "cu",
       "filmOrder": null,
+      "filmOrderConfidence": "[?] unknown",
       "approxStoryStep": null,
       "type": "map-only",
       "who": [],

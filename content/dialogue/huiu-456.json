@@ -1,12 +1,46 @@
 {
   "location": "huiu-456",
-  "status": "needs-scene-notes",
-  "_note": "Placeholder. Dialogue is written only after Matina's scene notes for this stop exist (GAME_SPEC.md 8.3).",
+  "status": "research",
+  "_note": "Written in our own words from research/scene-notes.md (cross-checked recaps, no rewatch). First meeting at the pool [2+] (pool-seobu, map-only); 'ask her yourself' [2] (godlife24, note.com). Ride stop placement [?].",
   "beats": [
     {
-      "speaker": null,
       "mode": "narration",
-      "text": "Scene notes needed: Huiujeong-ro main road. This stop gets its dialogue after the rewatch notes are filled in."
+      "text": "Huiujeong-ro, the wide road toward the river. Yong-jun rides straight down the middle of the summer."
+    },
+    {
+      "mode": "narration",
+      "text": "He keeps thinking about the pool. Lunchbox bags in both hands, and on the poolside a young woman timing a swimmer and signing to her."
+    },
+    {
+      "mode": "narration",
+      "text": "The swimmer was her sister. The swimmers there are deaf, and the young woman talked to her in fast, easy sign."
+    },
+    {
+      "mode": "narration",
+      "text": "He asked the sister, still in the water, for the young woman's name and number. The sister grinned and signed: ask her yourself."
+    },
+    {
+      "choice": "What do you think about on the ride?",
+      "options": [
+        {
+          "text": "Next time, I'll ask her myself.",
+          "effects": {
+            "yeoreum": 1
+          },
+          "journal": "Next time, ask her myself."
+        },
+        {
+          "text": "I don't even know her name.",
+          "journal": "Don't even know her name."
+        },
+        {
+          "text": "The sister was funny. I liked her.",
+          "effects": {
+            "gaeul": 1
+          },
+          "journal": "Her sister was funny."
+        }
+      ]
     }
   ]
 }

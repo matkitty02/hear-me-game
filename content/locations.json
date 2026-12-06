@@ -1,11 +1,36 @@
 {
-  "_note": "Filming locations from GAME_SPEC.md section 8.2. 'coords' is null until milestone 3 (geocode and check each one). 'filmOrder' is null until Matina's rewatch gives a timestamp. 'sceneNotes' is null until Matina fills the section 8.3 template; until then the stop plays the 'Scene notes needed' placeholder. 'confidence': 'seen' = matches the film still for that address, '?' = best guess, confirm in the rewatch.",
+  "_note": "Filming locations from GAME_SPEC.md section 8.2. 'coords' are [lat, lng], geocoded from the Kakao Map result for each address on 6 Dec 2026 and calibrated against Hapjeong and City Hall stations (about 20 m accuracy). 'filmOrder' is null until Matina's rewatch gives a timestamp. 'sceneNotes' is null until Matina fills the section 8.3 template; until then the stop plays the 'Scene notes needed' placeholder. 'confidence': 'seen' = matches the film still for that address, '?' = best guess, confirm in the rewatch. filmOrder holds research sort codes (S00..S18, not timestamps): shop is S00 because it is also the start stop; huiu-445 and samseon-44 are filler rides moved to S06b/S07b to carry the parent and bus memories. 'filmScene' is the player-facing, spoiler-free one-liner shown on the map and in the gallery; storyLink and sceneNotes are working notes.",
   "districts": [
-    { "id": "mapo", "name": "Mapo-gu", "nameKo": "마포구", "note": "Hapjeong, Mangwon, Yeonnam. Walkable, one fieldwork day." },
-    { "id": "seongbuk", "name": "Seongbuk-gu", "nameKo": "성북구", "note": "Samseon-dong, near Hansung Univ. Station. Walkable." },
-    { "id": "dobong", "name": "Dobong-gu", "nameKo": "도봉구", "note": "Ssangmun-dong, far north." },
-    { "id": "songpa", "name": "Songpa-gu", "nameKo": "송파구", "note": "Samjeon-dong." },
-    { "id": "other", "name": "Other filming places", "nameKo": "기타", "note": "In the source list but not on Matina's fieldwork route. Shown as map-only pins." }
+    {
+      "id": "mapo",
+      "name": "Mapo-gu",
+      "nameKo": "마포구",
+      "note": "Hapjeong, Mangwon, Yeonnam. Walkable, one fieldwork day."
+    },
+    {
+      "id": "seongbuk",
+      "name": "Seongbuk-gu",
+      "nameKo": "성북구",
+      "note": "Samseon-dong, near Hansung Univ. Station. Walkable."
+    },
+    {
+      "id": "dobong",
+      "name": "Dobong-gu",
+      "nameKo": "도봉구",
+      "note": "Ssangmun-dong, far north."
+    },
+    {
+      "id": "songpa",
+      "name": "Songpa-gu",
+      "nameKo": "송파구",
+      "note": "Samjeon-dong."
+    },
+    {
+      "id": "other",
+      "name": "Other filming places",
+      "nameKo": "기타",
+      "note": "In the source list but not on Matina's fieldwork route. Shown as map-only pins."
+    }
   ],
   "locations": [
     {
@@ -14,15 +39,40 @@
       "address": "438-6, Hapjeong-dong, Mapo-gu, Seoul",
       "district": "mapo",
       "type": "passing",
-      "coords": null,
-      "filmOrder": null,
+      "coords": [
+        37.55026,
+        126.90654
+      ],
+      "filmOrder": "S04b",
       "sound": "quiet",
       "stillsShow": "Long-lens shot down a brick-walled alley; a girl in a helmet pushes the scooter.",
       "stillsConfidence": "seen",
       "storyLink": "Everyday life with the sisters; the scooter Yeo-reum always drives (a twist clue).",
       "storyConfidence": "?",
-      "fieldwork": { "visited": null, "photos": [], "changedSinceFilming": "", "note": "" },
-      "sceneNotes": null
+      "fieldwork": {
+        "visited": null,
+        "photos": [],
+        "changedSinceFilming": "",
+        "note": ""
+      },
+      "sceneNotes": {
+        "filmOrder": "S04b",
+        "filmOrderConfidence": "[?] filler",
+        "who": [
+          "Yong-jun",
+          "Yeo-reum"
+        ],
+        "whatHappens": "In a brick alley, a rider stands by the white scooter while someone walks down the lane.",
+        "mood": "everyday",
+        "howTheyTalk": "signed",
+        "storyPoint": "Ordinary days together.",
+        "confidence": "[?]",
+        "sources": [
+          "haechi"
+        ],
+        "source": "research/scene-notes.draft.json (no rewatch; Matina approved, 6 Dec 2026)"
+      },
+      "filmScene": "The sisters ride the mint scooter through the brick alleys of Hapjeong. Yeo-reum always drives."
     },
     {
       "id": "bench",
@@ -30,15 +80,42 @@
       "address": "438-9, Hapjeong-dong, Mapo-gu, Seoul",
       "district": "mapo",
       "type": "conversation",
-      "coords": null,
-      "filmOrder": null,
+      "coords": [
+        37.55011,
+        126.90652
+      ],
+      "filmOrder": "S04",
       "sound": "quiet",
       "stillsShow": "Yong-jun and Yeo-reum on a bench by an ivy wall with drinks; Yong-jun seated, Yeo-reum standing.",
       "stillsConfidence": "seen",
       "storyLink": "A quiet talk while they get to know each other.",
       "storyConfidence": "?",
-      "fieldwork": { "visited": null, "photos": [], "changedSinceFilming": "", "note": "" },
-      "sceneNotes": null
+      "fieldwork": {
+        "visited": null,
+        "photos": [],
+        "changedSinceFilming": "",
+        "note": ""
+      },
+      "sceneNotes": {
+        "filmOrder": "S04",
+        "filmOrderConfidence": "[1] shot early, friendship",
+        "who": [
+          "Yong-jun",
+          "Yeo-reum"
+        ],
+        "whatHappens": "They sit together on a bench by a plant-lined wall drinking coffee, then she stands to go.",
+        "mood": "easy, shy",
+        "howTheyTalk": "signed",
+        "storyPoint": "The friendship growing; she wanted to repay him for the scooter and he asked for friendship instead.",
+        "confidence": "coffee bench [1]; beat [?]",
+        "sources": [
+          "haechi",
+          "Xportsnews",
+          "godlife24"
+        ],
+        "source": "research/scene-notes.draft.json (no rewatch; Matina approved, 6 Dec 2026)"
+      },
+      "filmScene": "Yong-jun and Yeo-reum share coffee on a bench by an ivy wall, early in their friendship."
     },
     {
       "id": "huiu-439",
@@ -46,15 +123,41 @@
       "address": "439-8, Hapjeong-dong, Mapo-gu, Seoul",
       "district": "mapo",
       "type": "conversation",
-      "coords": null,
-      "filmOrder": null,
+      "coords": [
+        37.55049,
+        126.906
+      ],
+      "filmOrder": "S17",
       "sound": "street",
       "stillsShow": "Yong-jun and Yeo-reum face each other on a corner; Yeo-reum crosses the crosswalk toward him. There is a cafe on the corner, on a cherry-blossom road.",
       "stillsConfidence": "seen",
       "storyLink": "Possibly the 'mirror' scene: Yeo-reum spots Yong-jun walking, the way he once spotted her. A cafe review also names this corner as a filming spot.",
       "storyConfidence": "?",
-      "fieldwork": { "visited": null, "photos": [], "changedSinceFilming": "", "note": "" },
-      "sceneNotes": null
+      "fieldwork": {
+        "visited": null,
+        "photos": [],
+        "changedSinceFilming": "",
+        "note": ""
+      },
+      "sceneNotes": {
+        "filmOrder": "S17",
+        "filmOrderConfidence": "[?] director's mirror scene; late placement is my reading",
+        "who": [
+          "Yong-jun",
+          "Yeo-reum"
+        ],
+        "whatHappens": "Yeo-reum spots Yong-jun walking on the corner first; they face each other; at dusk she crosses the crosswalk toward him.",
+        "mood": "hesitant, hopeful",
+        "howTheyTalk": "signed",
+        "storyPoint": "Mirrors the first pool scene: now she is the one who sees him.",
+        "confidence": "[1] + [seen]; late placement [?]",
+        "sources": [
+          "SR Times",
+          "haechi"
+        ],
+        "source": "research/scene-notes.draft.json (no rewatch; Matina approved, 6 Dec 2026)"
+      },
+      "filmScene": "A corner where Yeo-reum spots Yong-jun first and crosses the road toward him."
     },
     {
       "id": "huiu-445",
@@ -62,15 +165,37 @@
       "address": "445-19, Hapjeong-dong, Mapo-gu, Seoul",
       "district": "mapo",
       "type": "passing",
-      "coords": null,
-      "filmOrder": null,
+      "coords": [
+        37.54992,
+        126.90614
+      ],
+      "filmOrder": "S06b",
       "sound": "quiet",
       "stillsShow": "Tree-lined lane between brick walls, a figure with a scooter far down the lane.",
       "stillsConfidence": "seen",
       "storyLink": "Riding through the neighbourhood.",
       "storyConfidence": "?",
-      "fieldwork": { "visited": null, "photos": [], "changedSinceFilming": "", "note": "" },
-      "sceneNotes": null
+      "fieldwork": {
+        "visited": null,
+        "photos": [],
+        "changedSinceFilming": "",
+        "note": ""
+      },
+      "sceneNotes": {
+        "filmOrder": "S05e",
+        "filmOrderConfidence": "[?] filler",
+        "who": [],
+        "whatHappens": "A rider on the white scooter far down a tree-lined lane.",
+        "mood": "quiet",
+        "howTheyTalk": "none",
+        "storyPoint": "Riding through the neighbourhood.",
+        "confidence": "[seen]",
+        "sources": [
+          "haechi"
+        ],
+        "source": "research/scene-notes.draft.json (no rewatch; Matina approved, 6 Dec 2026)"
+      },
+      "filmScene": "A tree-lined lane the scooters ride through."
     },
     {
       "id": "sulgeurida",
@@ -78,15 +203,37 @@
       "address": "445-9, Hapjeong-dong, Mapo-gu, Seoul",
       "district": "mapo",
       "type": "passing",
-      "coords": null,
-      "filmOrder": null,
+      "coords": [
+        37.54975,
+        126.90635
+      ],
+      "filmOrder": "S08b",
       "sound": "street",
       "stillsShow": "Street outside a traditional-liquor bar on the riverside road next to Yanghwa Bridge; a girl in white by a scooter on the corner.",
       "stillsConfidence": "seen",
       "storyLink": "A scooter stop on the street, not inside the bar.",
       "storyConfidence": "?",
-      "fieldwork": { "visited": null, "photos": [], "changedSinceFilming": "", "note": "" },
-      "sceneNotes": null
+      "fieldwork": {
+        "visited": null,
+        "photos": [],
+        "changedSinceFilming": "",
+        "note": ""
+      },
+      "sceneNotes": {
+        "filmOrder": "S08b",
+        "filmOrderConfidence": "[?] filler",
+        "who": [],
+        "whatHappens": "A rider in a helmet on the white scooter at a street corner.",
+        "mood": "street bustle",
+        "howTheyTalk": "none",
+        "storyPoint": "A scooter stop.",
+        "confidence": "[seen]",
+        "sources": [
+          "haechi"
+        ],
+        "source": "research/scene-notes.draft.json (no rewatch; Matina approved, 6 Dec 2026)"
+      },
+      "filmScene": "A street corner by the river road where the scooters stop."
     },
     {
       "id": "huiu-456",
@@ -95,15 +242,39 @@
       "district": "mapo",
       "type": "passing",
       "ride": true,
-      "coords": null,
-      "filmOrder": null,
+      "coords": [
+        37.55401,
+        126.90036
+      ],
+      "filmOrder": "S02",
       "sound": "street",
       "stillsShow": "Yong-jun riding the delivery scooter straight toward the camera down a wide road.",
       "stillsConfidence": "seen",
       "storyLink": "Delivery rides.",
       "storyConfidence": "seen",
-      "fieldwork": { "visited": null, "photos": [], "changedSinceFilming": "", "note": "" },
-      "sceneNotes": null
+      "fieldwork": {
+        "visited": null,
+        "photos": [],
+        "changedSinceFilming": "",
+        "note": ""
+      },
+      "sceneNotes": {
+        "filmOrder": "S02",
+        "filmOrderConfidence": "[?] ride, no source places it",
+        "who": [
+          "Yong-jun"
+        ],
+        "whatHappens": "Yong-jun rides his white scooter straight down the main road. In another shot he has a passenger behind him.",
+        "mood": "breezy",
+        "howTheyTalk": "none",
+        "storyPoint": "Delivery life in the neighbourhood.",
+        "confidence": "[seen]; passenger [?]",
+        "sources": [
+          "haechi"
+        ],
+        "source": "research/scene-notes.draft.json (no rewatch; Matina approved, 6 Dec 2026)"
+      },
+      "filmScene": "Yong-jun rides his delivery scooter down the wide main road."
     },
     {
       "id": "hyewon",
@@ -111,15 +282,37 @@
       "address": "463-10, Mangwon-dong, Mapo-gu, Seoul",
       "district": "mapo",
       "type": "passing",
-      "coords": null,
-      "filmOrder": null,
+      "coords": [
+        37.55942,
+        126.8977
+      ],
+      "filmOrder": "S03b",
       "sound": "quiet",
       "stillsShow": "A scooter rider coming down a residential street in daylight.",
       "stillsConfidence": "seen",
       "storyLink": "Delivery or riding.",
       "storyConfidence": "?",
-      "fieldwork": { "visited": null, "photos": [], "changedSinceFilming": "", "note": "" },
-      "sceneNotes": null
+      "fieldwork": {
+        "visited": null,
+        "photos": [],
+        "changedSinceFilming": "",
+        "note": ""
+      },
+      "sceneNotes": {
+        "filmOrder": "S03b",
+        "filmOrderConfidence": "[?] mint scooter = after the swap?",
+        "who": [],
+        "whatHappens": "A rider on the mint (sisters') scooter comes down a residential street past two students.",
+        "mood": "daylight",
+        "howTheyTalk": "none",
+        "storyPoint": "Riding; rider unknown.",
+        "confidence": "[?]",
+        "sources": [
+          "haechi"
+        ],
+        "source": "research/scene-notes.draft.json (no rewatch; Matina approved, 6 Dec 2026)"
+      },
+      "filmScene": "A scooter rides down a quiet residential street in Mangwon."
     },
     {
       "id": "yejian",
@@ -127,15 +320,42 @@
       "address": "463-10, Mangwon-dong, Mapo-gu, Seoul",
       "district": "mapo",
       "type": "conversation",
-      "coords": null,
-      "filmOrder": null,
+      "coords": [
+        37.55942,
+        126.8977
+      ],
+      "filmOrder": "S10",
       "sound": "quiet",
       "stillsShow": "Night. The three walking together; then Yong-jun and Yeo-reum walking alone between parked cars.",
       "stillsConfidence": "seen",
       "storyLink": "The walk home after the club, with the car coming up behind them (story step 7). Strong match.",
       "storyConfidence": "?",
-      "fieldwork": { "visited": null, "photos": [], "changedSinceFilming": "", "note": "" },
-      "sceneNotes": null
+      "fieldwork": {
+        "visited": null,
+        "photos": [],
+        "changedSinceFilming": "",
+        "note": ""
+      },
+      "sceneNotes": {
+        "filmOrder": "S10",
+        "filmOrderConfidence": "[1] right after the club",
+        "who": [
+          "Yong-jun",
+          "Yeo-reum",
+          "Ga-eul"
+        ],
+        "whatHappens": "Walking home at night; after Ga-eul goes in, a car comes up behind and Yeo-reum pulls him aside before he notices.",
+        "mood": "quiet, close",
+        "howTheyTalk": "signed",
+        "storyPoint": "Twist clue: she reacts first.",
+        "confidence": "[1] + [seen]",
+        "sources": [
+          "muko",
+          "haechi"
+        ],
+        "source": "research/scene-notes.draft.json (no rewatch; Matina approved, 6 Dec 2026)"
+      },
+      "filmScene": "The walk home after the club, at night. A car comes up behind them."
     },
     {
       "id": "yejian-area",
@@ -143,15 +363,37 @@
       "address": "512, Mangwon-dong, Mapo-gu, Seoul",
       "district": "mapo",
       "type": "map-only",
-      "coords": null,
-      "filmOrder": null,
+      "coords": [
+        37.55914,
+        126.89603
+      ],
+      "filmOrder": "S10b",
       "sound": "quiet",
       "stillsShow": "Night view over the neighbourhood rooftops.",
       "stillsConfidence": "seen",
       "storyLink": "A night establishing shot.",
       "storyConfidence": "seen",
-      "fieldwork": { "visited": null, "photos": [], "changedSinceFilming": "", "note": "" },
-      "sceneNotes": null
+      "fieldwork": {
+        "visited": null,
+        "photos": [],
+        "changedSinceFilming": "",
+        "note": ""
+      },
+      "sceneNotes": {
+        "filmOrder": "S10b",
+        "filmOrderConfidence": "[seen] night establishing",
+        "who": [],
+        "whatHappens": "Night view over the rooftops.",
+        "mood": "calm",
+        "howTheyTalk": "none",
+        "storyPoint": "Establishing shot.",
+        "confidence": "[seen]",
+        "sources": [
+          "haechi"
+        ],
+        "source": "research/scene-notes.draft.json (no rewatch; Matina approved, 6 Dec 2026)"
+      },
+      "filmScene": "The neighbourhood rooftops at night."
     },
     {
       "id": "greenworld",
@@ -159,15 +401,43 @@
       "address": "464-11, Mangwon-dong, Mapo-gu, Seoul",
       "district": "mapo",
       "type": "conversation",
-      "coords": null,
-      "filmOrder": null,
+      "coords": [
+        37.55949,
+        126.89705
+      ],
+      "filmOrder": "S08",
       "sound": "quiet",
       "stillsShow": "The building from the street; the sisters putting on helmets by the scooter in the ground-floor parking.",
       "stillsConfidence": "seen",
       "storyLink": "Likely the sisters' home, so possibly the building of the fire.",
       "storyConfidence": "?",
-      "fieldwork": { "visited": null, "photos": [], "changedSinceFilming": "", "note": "" },
-      "sceneNotes": null
+      "fieldwork": {
+        "visited": null,
+        "photos": [],
+        "changedSinceFilming": "",
+        "note": ""
+      },
+      "sceneNotes": {
+        "filmOrder": "S08",
+        "filmOrderConfidence": "[?] outing with the sisters",
+        "who": [
+          "Yong-jun",
+          "Yeo-reum",
+          "Ga-eul"
+        ],
+        "whatHappens": "The sisters put on helmets beside the mint scooter in the ground-floor parking while Yong-jun rides in on his white scooter. Probably also where he later comes to her door and she tells him not to contact her again.",
+        "mood": "cheerful",
+        "howTheyTalk": "signed",
+        "storyPoint": "Yeo-reum always drives, never Ga-eul (twist clue). Probably their home, where the fire happens.",
+        "confidence": "[seen]; home/fire/door scene [?]",
+        "sources": [
+          "haechi",
+          "muko",
+          "godlife24"
+        ],
+        "source": "research/scene-notes.draft.json (no rewatch; Matina approved, 6 Dec 2026)"
+      },
+      "filmScene": "The sisters put on their helmets beside the mint scooter as Yong-jun rides in."
     },
     {
       "id": "yeonnam",
@@ -176,15 +446,42 @@
       "district": "mapo",
       "type": "conversation",
       "solo": true,
-      "coords": null,
-      "filmOrder": null,
+      "coords": [
+        37.5634,
+        126.92279
+      ],
+      "filmOrder": "S15",
       "sound": "muffled",
       "stillsShow": "Yong-jun walking alone with his hands over his ears among school students; a car behind him.",
       "stillsConfidence": "seen",
       "storyLink": "Story step 13: he blocks his ears to feel Yeo-reum's world, and someone warns him about the car. Strong match.",
       "storyConfidence": "seen",
-      "fieldwork": { "visited": null, "photos": [], "changedSinceFilming": "", "note": "" },
-      "sceneNotes": null
+      "fieldwork": {
+        "visited": null,
+        "photos": [],
+        "changedSinceFilming": "",
+        "note": ""
+      },
+      "sceneNotes": {
+        "filmOrder": "S15",
+        "filmOrderConfidence": "[2+] in the separation stretch; exact spot [?]",
+        "who": [
+          "Yong-jun"
+        ],
+        "whatHappens": "Yong-jun walks with his ears covered among students; he misses a car horn and passers-by warn him.",
+        "mood": "muffled, earnest",
+        "howTheyTalk": "none",
+        "storyPoint": "He tries to see, not just hear.",
+        "confidence": "[2+]; hands vs earplugs [?]",
+        "sources": [
+          "haechi",
+          "director (viewofthearts)",
+          "brunch 4db66",
+          "note.com"
+        ],
+        "source": "research/scene-notes.draft.json (no rewatch; Matina approved, 6 Dec 2026)"
+      },
+      "filmScene": "Yong-jun walks with his ears covered to understand Yeo-reum's world."
     },
     {
       "id": "club",
@@ -192,15 +489,44 @@
       "address": "363-5, Seogyo-dong, Mapo-gu, Seoul",
       "district": "mapo",
       "type": "map-only",
-      "coords": null,
-      "filmOrder": null,
+      "coords": [
+        37.55047,
+        126.92189
+      ],
+      "filmOrder": "S09",
       "sound": "street",
       "stillsShow": "Neon stairs down; the three drinking at the bar; the dance floor; a phone filming dancers.",
       "stillsConfidence": "seen",
       "storyLink": "The club scene (story step 6). A loud room is the perfect place to talk in sign. Not in the original film.",
       "storyConfidence": "seen",
-      "fieldwork": { "visited": null, "photos": [], "changedSinceFilming": "", "note": "" },
-      "sceneNotes": null
+      "fieldwork": {
+        "visited": null,
+        "photos": [],
+        "changedSinceFilming": "",
+        "note": ""
+      },
+      "sceneNotes": {
+        "filmOrder": "S09",
+        "filmOrderConfidence": "[2+] after lunchboxes/parent",
+        "who": [
+          "Yong-jun",
+          "Yeo-reum",
+          "Ga-eul"
+        ],
+        "whatHappens": "Yong-jun takes the sisters to a club; the music fades to vibration and they touch the speakers. The sound drops only on Ga-eul's close-up.",
+        "mood": "electric, joyful",
+        "howTheyTalk": "signed",
+        "storyPoint": "Where Yeo-reum first sees him as more than a friend (director).",
+        "confidence": "[2+]",
+        "sources": [
+          "SR Times",
+          "muko",
+          "note.com",
+          "Namuwiki"
+        ],
+        "source": "research/scene-notes.draft.json (no rewatch; Matina approved, 6 Dec 2026)"
+      },
+      "filmScene": "Yong-jun takes the sisters to a club, where a loud room is the perfect place to talk in sign."
     },
     {
       "id": "store",
@@ -208,15 +534,41 @@
       "address": "73-3, Samseon-dong 5-ga, Seongbuk-gu, Seoul",
       "district": "seongbuk",
       "type": "conversation",
-      "coords": null,
-      "filmOrder": null,
+      "coords": [
+        37.58741,
+        127.01375
+      ],
+      "filmOrder": "S05",
       "sound": "muffled",
       "stillsShow": "Yeo-reum eating alone at the window counter; the scooter parked outside.",
       "stillsConfidence": "seen",
       "storyLink": "She is so busy she eats on the go (story step 3). Whether she works there is not confirmed.",
       "storyConfidence": "?",
-      "fieldwork": { "visited": null, "photos": [], "changedSinceFilming": "", "note": "" },
-      "sceneNotes": null
+      "fieldwork": {
+        "visited": null,
+        "photos": [],
+        "changedSinceFilming": "",
+        "note": ""
+      },
+      "sceneNotes": {
+        "filmOrder": "S05",
+        "filmOrderConfidence": "[2+] lunchbox stretch; place [?]",
+        "who": [
+          "Yeo-reum"
+        ],
+        "whatHappens": "Yeo-reum eats alone at the window counter, her mint scooter outside, between jobs.",
+        "mood": "rushed, tired",
+        "howTheyTalk": "none / signed if Yong-jun joins",
+        "storyPoint": "How busy her life is: part-time jobs, sign class, Ga-eul's training.",
+        "confidence": "[?] eating, no source says she works here",
+        "sources": [
+          "haechi",
+          "brunch pm0105",
+          "OhmyStar"
+        ],
+        "source": "research/scene-notes.draft.json (no rewatch; Matina approved, 6 Dec 2026)"
+      },
+      "filmScene": "Yeo-reum, between jobs, eats alone at the window counter."
     },
     {
       "id": "samseon-2",
@@ -225,15 +577,39 @@
       "district": "seongbuk",
       "type": "passing",
       "ride": true,
-      "coords": null,
-      "filmOrder": null,
+      "coords": [
+        37.58872,
+        127.01288
+      ],
+      "filmOrder": "S05b",
       "sound": "street",
       "stillsShow": "Yong-jun riding with the orange delivery box down a tree-lined road.",
       "stillsConfidence": "seen",
       "storyLink": "Delivery ride.",
       "storyConfidence": "seen",
-      "fieldwork": { "visited": null, "photos": [], "changedSinceFilming": "", "note": "" },
-      "sceneNotes": null
+      "fieldwork": {
+        "visited": null,
+        "photos": [],
+        "changedSinceFilming": "",
+        "note": ""
+      },
+      "sceneNotes": {
+        "filmOrder": "S05b",
+        "filmOrderConfidence": "[?] delivery ride",
+        "who": [
+          "Yong-jun"
+        ],
+        "whatHappens": "Yong-jun rides with the orange-red delivery box down a tree-lined road.",
+        "mood": "busy",
+        "howTheyTalk": "none",
+        "storyPoint": "Delivery ride.",
+        "confidence": "[seen]",
+        "sources": [
+          "haechi"
+        ],
+        "source": "research/scene-notes.draft.json (no rewatch; Matina approved, 6 Dec 2026)"
+      },
+      "filmScene": "Yong-jun rides with the delivery box down a tree-lined road."
     },
     {
       "id": "samseon-20",
@@ -241,15 +617,37 @@
       "address": "1-2, Samseon-dong 5-ga, Seongbuk-gu, Seoul",
       "district": "seongbuk",
       "type": "passing",
-      "coords": null,
-      "filmOrder": null,
+      "coords": [
+        37.58851,
+        127.01282
+      ],
+      "filmOrder": "S05c",
       "sound": "street",
       "stillsShow": "A street with a crosswalk and a scooter in the distance.",
       "stillsConfidence": "seen",
       "storyLink": "Riding or delivery.",
       "storyConfidence": "?",
-      "fieldwork": { "visited": null, "photos": [], "changedSinceFilming": "", "note": "" },
-      "sceneNotes": null
+      "fieldwork": {
+        "visited": null,
+        "photos": [],
+        "changedSinceFilming": "",
+        "note": ""
+      },
+      "sceneNotes": {
+        "filmOrder": "S05c",
+        "filmOrderConfidence": "[?] filler",
+        "who": [],
+        "whatHappens": "A crossing with a scooter far down the road.",
+        "mood": "street",
+        "howTheyTalk": "none",
+        "storyPoint": "Riding.",
+        "confidence": "[seen]",
+        "sources": [
+          "haechi"
+        ],
+        "source": "research/scene-notes.draft.json (no rewatch; Matina approved, 6 Dec 2026)"
+      },
+      "filmScene": "A crossing with a scooter far down the road."
     },
     {
       "id": "samseon-44",
@@ -257,15 +655,37 @@
       "address": "44, Samseon-dong 4-ga, Seongbuk-gu, Seoul",
       "district": "seongbuk",
       "type": "passing",
-      "coords": null,
-      "filmOrder": null,
+      "coords": [
+        37.58894,
+        127.01225
+      ],
+      "filmOrder": "S07b",
       "sound": "street",
       "stillsShow": "A street with a scooter coming and a pedestrian crossing.",
       "stillsConfidence": "seen",
       "storyLink": "Riding or delivery.",
       "storyConfidence": "?",
-      "fieldwork": { "visited": null, "photos": [], "changedSinceFilming": "", "note": "" },
-      "sceneNotes": null
+      "fieldwork": {
+        "visited": null,
+        "photos": [],
+        "changedSinceFilming": "",
+        "note": ""
+      },
+      "sceneNotes": {
+        "filmOrder": "S05d",
+        "filmOrderConfidence": "[?] filler",
+        "who": [],
+        "whatHappens": "A woman crosses; a scooter in the distance.",
+        "mood": "street",
+        "howTheyTalk": "none",
+        "storyPoint": "Riding.",
+        "confidence": "[seen]",
+        "sources": [
+          "haechi"
+        ],
+        "source": "research/scene-notes.draft.json (no rewatch; Matina approved, 6 Dec 2026)"
+      },
+      "filmScene": "A street crossing with a scooter coming."
     },
     {
       "id": "shop",
@@ -274,15 +694,48 @@
       "district": "dobong",
       "type": "delivery",
       "ending": true,
-      "coords": null,
-      "filmOrder": null,
+      "coords": [
+        37.64738,
+        127.02439
+      ],
+      "filmOrder": "S00",
       "sound": "quiet",
       "stillsShow": "The street outside with a scooter, then a restaurant interior where a middle-aged couple welcomes Yeo-reum.",
       "stillsConfidence": "seen",
       "storyLink": "Almost certainly Mijeong Dosirak, the parents' lunchbox shop, and the ending (story step 16). The shop set must be on or next to this address. Check on site. Strong match.",
       "storyConfidence": "?",
-      "fieldwork": { "visited": null, "photos": [], "changedSinceFilming": "", "note": "" },
-      "sceneNotes": null
+      "fieldwork": {
+        "visited": null,
+        "photos": [],
+        "changedSinceFilming": "",
+        "note": ""
+      },
+      "sceneNotes": {
+        "filmOrder": "S18",
+        "filmOrderConfidence": "[2+] ending",
+        "who": [
+          "Yong-jun",
+          "Yeo-reum",
+          "Mi-jeong",
+          "In-cheol"
+        ],
+        "whatHappens": "Yeo-reum comes to the shop for a job interview; his parents greet her with clumsy sign and sketchbook notes and ask if she will give their son another try. She answers '좋아요!' out loud. Shock. She is a CODA and took him for Deaf because he signed first. He asks: yes to the job or to me? She signs 'I like you'.",
+        "mood": "shock, then warmth",
+        "howTheyTalk": "mixed: written + spoken + signed",
+        "storyPoint": "The twist; 'hearing and speaking doesn't mean you know how to communicate'.",
+        "confidence": "[2+]; her signed reply [1]",
+        "sources": [
+          "brunch 4db66",
+          "Namuwiki",
+          "oppanoona",
+          "viewofthearts",
+          "godlife24",
+          "syachi27",
+          "spec"
+        ],
+        "source": "research/scene-notes.draft.json (no rewatch; Matina approved, 6 Dec 2026)"
+      },
+      "filmScene": "Mijeong Dosirak, the family lunchbox shop, where the story begins and ends."
     },
     {
       "id": "cu",
@@ -290,15 +743,37 @@
       "address": "294-38, Ssangmun-dong, Dobong-gu, Seoul",
       "district": "dobong",
       "type": "map-only",
-      "coords": null,
+      "coords": [
+        37.64944,
+        127.02321
+      ],
       "filmOrder": null,
       "sound": "street",
       "stillsShow": "Only the storefront, with a passer-by.",
       "stillsConfidence": "seen",
       "storyLink": "Unknown. Possibly near the shop for an errand scene.",
       "storyConfidence": "?",
-      "fieldwork": { "visited": null, "photos": [], "changedSinceFilming": "", "note": "" },
-      "sceneNotes": null
+      "fieldwork": {
+        "visited": null,
+        "photos": [],
+        "changedSinceFilming": "",
+        "note": ""
+      },
+      "sceneNotes": {
+        "filmOrder": null,
+        "filmOrderConfidence": "[?] unknown",
+        "who": [],
+        "whatHappens": "Storefront with a passer-by.",
+        "mood": "street",
+        "howTheyTalk": "none",
+        "storyPoint": "Unknown.",
+        "confidence": "[?]",
+        "sources": [
+          "haechi"
+        ],
+        "source": "research/scene-notes.draft.json (no rewatch; Matina approved, 6 Dec 2026)"
+      },
+      "filmScene": "A convenience store near the shop."
     },
     {
       "id": "jaejin-shop",
@@ -306,15 +781,44 @@
       "address": "38-9, Samjeon-dong, Songpa-gu, Seoul",
       "district": "songpa",
       "type": "map-only",
-      "coords": null,
-      "filmOrder": null,
+      "coords": [
+        37.50024,
+        127.08632
+      ],
+      "filmOrder": "S03",
       "sound": "street",
       "stillsShow": "A motorcycle repair shop; a scooter rider pulls in.",
       "stillsConfidence": "seen",
       "storyLink": "Jae-jin's repair shop. Strong match.",
       "storyConfidence": "?",
-      "fieldwork": { "visited": null, "photos": [], "changedSinceFilming": "", "note": "" },
-      "sceneNotes": null
+      "fieldwork": {
+        "visited": null,
+        "photos": [],
+        "changedSinceFilming": "",
+        "note": ""
+      },
+      "sceneNotes": {
+        "filmOrder": "S03",
+        "filmOrderConfidence": "[2+] scooter repair early",
+        "who": [
+          "Yong-jun",
+          "Jae-jin"
+        ],
+        "whatHappens": "Yong-jun brings Yeo-reum's broken scooter here to be fixed during the scooter swap; later tells Jae-jin he was turned down. Jae-jin falls for Ga-eul and, in the post-film cookie, kneels at her pool to confess with his own signs.",
+        "mood": "comic",
+        "howTheyTalk": "spoken",
+        "storyPoint": "A hearing friend without prejudice.",
+        "confidence": "shop [2]; scooter repair [2+]",
+        "sources": [
+          "Namuwiki",
+          "muko",
+          "brunch gaon",
+          "godlife24",
+          "syachi27"
+        ],
+        "source": "research/scene-notes.draft.json (no rewatch; Matina approved, 6 Dec 2026)"
+      },
+      "filmScene": "Jae-jin's motorcycle repair shop, where Yeo-reum's scooter gets fixed."
     },
     {
       "id": "pool-seobu",
@@ -322,15 +826,46 @@
       "address": "Yangju, Gyeonggi-do",
       "district": "other",
       "type": "map-only",
-      "coords": null,
-      "filmOrder": null,
+      "coords": [
+        37.8131,
+        126.96988
+      ],
+      "filmOrder": "S01",
       "sound": "muffled",
       "stillsShow": "Yong-jun arriving with lunchboxes; the training pool.",
       "stillsConfidence": "seen",
       "storyLink": "The first meeting (story step 1): he delivers lunchboxes to a pool where deaf athletes train and sees Yeo-reum signing with her sister.",
       "storyConfidence": "seen",
-      "fieldwork": { "visited": null, "photos": [], "changedSinceFilming": "", "note": "" },
-      "sceneNotes": null
+      "fieldwork": {
+        "visited": null,
+        "photos": [],
+        "changedSinceFilming": "",
+        "note": ""
+      },
+      "sceneNotes": {
+        "filmOrder": "S01",
+        "filmOrderConfidence": "[2+]",
+        "who": [
+          "Yong-jun",
+          "Yeo-reum",
+          "Ga-eul"
+        ],
+        "whatHappens": "Yong-jun walks in with bags of lunchboxes to a pool where deaf swimmers train. He sees Yeo-reum timing Ga-eul at the poolside, signing with her, and falls for her on the spot. He asks Ga-eul in the water for her name and number; Ga-eul tells him to ask her himself.",
+        "mood": "dazed, bright",
+        "howTheyTalk": "signed (he watches)",
+        "storyPoint": "How the story starts: an aimless delivery guy, a sister whose life is built around her sister.",
+        "confidence": "[2+]",
+        "sources": [
+          "haechi",
+          "SCMP",
+          "SR Times",
+          "brunch 4db66",
+          "godlife24",
+          "note.com"
+        ],
+        "source": "research/scene-notes.draft.json (no rewatch; Matina approved, 6 Dec 2026)"
+      },
+      "filmScene": "The pool where Yong-jun delivers lunchboxes and first sees Yeo-reum."
     },
     {
       "id": "sahmyook",
@@ -338,15 +873,42 @@
       "address": "Gongneung-dong, Nowon-gu, Seoul",
       "district": "other",
       "type": "map-only",
-      "coords": null,
-      "filmOrder": null,
+      "coords": [
+        37.64096,
+        127.10605
+      ],
+      "filmOrder": "S06",
       "sound": "quiet",
       "stillsShow": "Yong-jun's delivery scooter outside; Yong-jun crouching by Yeo-reum on a bench outside the building.",
       "stillsConfidence": "seen",
       "storyLink": "An early delivery and talk.",
       "storyConfidence": "seen",
-      "fieldwork": { "visited": null, "photos": [], "changedSinceFilming": "", "note": "" },
-      "sceneNotes": null
+      "fieldwork": {
+        "visited": null,
+        "photos": [],
+        "changedSinceFilming": "",
+        "note": ""
+      },
+      "sceneNotes": {
+        "filmOrder": "S06",
+        "filmOrderConfidence": "[2] lunchbox + rude parent stretch",
+        "who": [
+          "Yong-jun",
+          "Yeo-reum"
+        ],
+        "whatHappens": "Both scooters parked outside. On a bench Yong-jun opens a container between them, possibly a lunchbox for her. He runs toward a white SUV, possibly going after the rude parent to tell him: if we are people who hear, Deaf people are people who see.",
+        "mood": "warm, then tense",
+        "howTheyTalk": "signed (spoken to the parent)",
+        "storyPoint": "She barely eats; he stands up for the sisters.",
+        "confidence": "line [2]; place [?]",
+        "sources": [
+          "haechi",
+          "Cine21",
+          "eToday"
+        ],
+        "source": "research/scene-notes.draft.json (no rewatch; Matina approved, 6 Dec 2026)"
+      },
+      "filmScene": "Yong-jun and Yeo-reum on a bench outside a sports centre, with lunch."
     },
     {
       "id": "sign-center",
@@ -354,15 +916,40 @@
       "address": "32-11, Chungjeong-ro 3-ga, Seodaemun-gu, Seoul",
       "district": "other",
       "type": "map-only",
-      "coords": null,
-      "filmOrder": null,
+      "coords": [
+        37.56038,
+        126.96107
+      ],
+      "filmOrder": "S10c",
       "sound": "quiet",
       "stillsShow": "Yeo-reum in a sign-language class; a recording session in front of a blue screen.",
       "stillsConfidence": "seen",
       "storyLink": "Her international sign-language study.",
       "storyConfidence": "seen",
-      "fieldwork": { "visited": null, "photos": [], "changedSinceFilming": "", "note": "" },
-      "sceneNotes": null
+      "fieldwork": {
+        "visited": null,
+        "photos": [],
+        "changedSinceFilming": "",
+        "note": ""
+      },
+      "sceneNotes": {
+        "filmOrder": "S10c",
+        "filmOrderConfidence": "[?] anywhere in act 1-2",
+        "who": [
+          "Yeo-reum"
+        ],
+        "whatHappens": "Yeo-reum in an international sign class and a blue-screen recording.",
+        "mood": "focused",
+        "howTheyTalk": "signed",
+        "storyPoint": "Her own study squeezed between jobs.",
+        "confidence": "[2+]",
+        "sources": [
+          "Namuwiki",
+          "OhmyStar"
+        ],
+        "source": "research/scene-notes.draft.json (no rewatch; Matina approved, 6 Dec 2026)"
+      },
+      "filmScene": "Yeo-reum's international sign language class."
     },
     {
       "id": "bus",
@@ -370,15 +957,43 @@
       "address": "Yeouido-dong, Yeongdeungpo-gu, Seoul",
       "district": "other",
       "type": "map-only",
-      "coords": null,
-      "filmOrder": null,
+      "coords": [
+        37.52667,
+        126.93229
+      ],
+      "filmOrder": "S07",
       "sound": "street",
       "stillsShow": "A green city bus at the stop.",
       "stillsConfidence": "seen",
       "storyLink": "The bus scene (story step 5): the three sign to each other on a packed bus, in silence.",
       "storyConfidence": "seen",
-      "fieldwork": { "visited": null, "photos": [], "changedSinceFilming": "", "note": "" },
-      "sceneNotes": null
+      "fieldwork": {
+        "visited": null,
+        "photos": [],
+        "changedSinceFilming": "",
+        "note": ""
+      },
+      "sceneNotes": {
+        "filmOrder": "S07",
+        "filmOrderConfidence": "[?] between friendship and club",
+        "who": [
+          "Yong-jun",
+          "Yeo-reum",
+          "Ga-eul"
+        ],
+        "whatHappens": "On a packed bus Yong-jun passes messages between the sisters in sign; Yeo-reum, looking out of the window, starts to warm to him.",
+        "mood": "silent, intimate",
+        "howTheyTalk": "signed",
+        "storyPoint": "Sign can be the considerate language in a crowd.",
+        "confidence": "[2]",
+        "sources": [
+          "spec",
+          "brunch pm0105",
+          "OhmyStar"
+        ],
+        "source": "research/scene-notes.draft.json (no rewatch; Matina approved, 6 Dec 2026)"
+      },
+      "filmScene": "The three sign to each other on a packed bus."
     },
     {
       "id": "pool-munhak",
@@ -386,15 +1001,42 @@
       "address": "Incheon",
       "district": "other",
       "type": "map-only",
-      "coords": null,
-      "filmOrder": null,
+      "coords": [
+        37.43385,
+        126.69522
+      ],
+      "filmOrder": "S11",
       "sound": "muffled",
       "stillsShow": "A big competition pool.",
       "stillsConfidence": "seen",
       "storyLink": "The swim meet (story step 9).",
       "storyConfidence": "seen",
-      "fieldwork": { "visited": null, "photos": [], "changedSinceFilming": "", "note": "" },
-      "sceneNotes": null
+      "fieldwork": {
+        "visited": null,
+        "photos": [],
+        "changedSinceFilming": "",
+        "note": ""
+      },
+      "sceneNotes": {
+        "filmOrder": "S11",
+        "filmOrderConfidence": "[2] meet before the date",
+        "who": [
+          "Yong-jun",
+          "Yeo-reum",
+          "Ga-eul"
+        ],
+        "whatHappens": "The 25th Seoul City Hall swim meet; Ga-eul races.",
+        "mood": "tense, hopeful",
+        "howTheyTalk": "signed",
+        "storyPoint": "Ga-eul's goal: national team / Olympics.",
+        "confidence": "[1]",
+        "sources": [
+          "Namuwiki",
+          "spec"
+        ],
+        "source": "research/scene-notes.draft.json (no rewatch; Matina approved, 6 Dec 2026)"
+      },
+      "filmScene": "Ga-eul races at a swim meet."
     },
     {
       "id": "pool-dowon",
@@ -402,15 +1044,46 @@
       "address": "Dowon-dong, Incheon",
       "district": "other",
       "type": "map-only",
-      "coords": null,
-      "filmOrder": null,
+      "coords": [
+        37.46515,
+        126.63877
+      ],
+      "filmOrder": "S14",
       "sound": "silence",
       "stillsShow": "A training pool by day; Yeo-reum alone at the pool at night.",
       "stillsConfidence": "seen",
       "storyLink": "Training, and likely the night pool and the confession (story steps 13 and 15).",
       "storyConfidence": "?",
-      "fieldwork": { "visited": null, "photos": [], "changedSinceFilming": "", "note": "" },
-      "sceneNotes": null
+      "fieldwork": {
+        "visited": null,
+        "photos": [],
+        "changedSinceFilming": "",
+        "note": ""
+      },
+      "sceneNotes": {
+        "filmOrder": "S14",
+        "filmOrderConfidence": "[2+] Ga-eul talk, dive, confession",
+        "who": [
+          "Yeo-reum",
+          "Ga-eul",
+          "Yong-jun"
+        ],
+        "whatHappens": "Yeo-reum finds Ga-eul crying alone; Ga-eul says she hates that her dream is her sister's dream and tells her not to give up on Yong-jun. Later Yeo-reum dives to feel Ga-eul's world; Yong-jun walks in and apologises out loud from behind; she freezes, turns, takes his hand and pulls him into the water.",
+        "mood": "raw, then tender",
+        "howTheyTalk": "spoken (him) + signed (sisters)",
+        "storyPoint": "She hears him: the twist, before the audience knows.",
+        "confidence": "pool events [2+]; this address [?]",
+        "sources": [
+          "brunch pm0105",
+          "brunch 4db66",
+          "muko",
+          "godlife24",
+          "MT",
+          "director (viewofthearts)"
+        ],
+        "source": "research/scene-notes.draft.json (no rewatch; Matina approved, 6 Dec 2026)"
+      },
+      "filmScene": "Ga-eul's training pool."
     },
     {
       "id": "saetgol",
@@ -418,15 +1091,40 @@
       "address": "Dowon-dong, Incheon",
       "district": "other",
       "type": "map-only",
-      "coords": null,
-      "filmOrder": null,
+      "coords": [
+        37.46514,
+        126.63988
+      ],
+      "filmOrder": "S10d",
       "sound": "street",
       "stillsShow": "The sisters in helmets on the scooter.",
       "stillsConfidence": "seen",
       "storyLink": "Riding together.",
       "storyConfidence": "seen",
-      "fieldwork": { "visited": null, "photos": [], "changedSinceFilming": "", "note": "" },
-      "sceneNotes": null
+      "fieldwork": {
+        "visited": null,
+        "photos": [],
+        "changedSinceFilming": "",
+        "note": ""
+      },
+      "sceneNotes": {
+        "filmOrder": "S10d",
+        "filmOrderConfidence": "[?] anywhere in act 1-2",
+        "who": [
+          "Yeo-reum",
+          "Ga-eul"
+        ],
+        "whatHappens": "The sisters smiling on the mint scooter.",
+        "mood": "happy",
+        "howTheyTalk": "signed",
+        "storyPoint": "Sisters together.",
+        "confidence": "[seen]",
+        "sources": [
+          "haechi"
+        ],
+        "source": "research/scene-notes.draft.json (no rewatch; Matina approved, 6 Dec 2026)"
+      },
+      "filmScene": "The sisters ride together on the mint scooter."
     },
     {
       "id": "dasan",
@@ -434,15 +1132,41 @@
       "address": "Namyangju, Gyeonggi-do",
       "district": "other",
       "type": "map-only",
-      "coords": null,
-      "filmOrder": null,
+      "coords": [
+        37.5133,
+        127.29703
+      ],
+      "filmOrder": "S12",
       "sound": "quiet",
       "stillsShow": "Yong-jun and Yeo-reum walking a riverside path.",
       "stillsConfidence": "seen",
       "storyLink": "The date (story step 9).",
       "storyConfidence": "seen",
-      "fieldwork": { "visited": null, "photos": [], "changedSinceFilming": "", "note": "" },
-      "sceneNotes": null
+      "fieldwork": {
+        "visited": null,
+        "photos": [],
+        "changedSinceFilming": "",
+        "note": ""
+      },
+      "sceneNotes": {
+        "filmOrder": "S12",
+        "filmOrderConfidence": "[2] date after the meet",
+        "who": [
+          "Yong-jun",
+          "Yeo-reum"
+        ],
+        "whatHappens": "A date walk along the riverside after the meet.",
+        "mood": "light, romantic",
+        "howTheyTalk": "signed",
+        "storyPoint": "After this, how she looks at him changes.",
+        "confidence": "[1]",
+        "sources": [
+          "SR Times",
+          "spec"
+        ],
+        "source": "research/scene-notes.draft.json (no rewatch; Matina approved, 6 Dec 2026)"
+      },
+      "filmScene": "Yong-jun and Yeo-reum walk the riverside on a date."
     },
     {
       "id": "hospital",
@@ -450,15 +1174,47 @@
       "address": "Goyang, Gyeonggi-do",
       "district": "other",
       "type": "map-only",
-      "coords": null,
-      "filmOrder": null,
+      "coords": [
+        37.5855,
+        126.87496
+      ],
+      "filmOrder": "S13",
       "sound": "quiet",
       "stillsShow": "Emergency entrance; Ga-eul in a hospital bed.",
       "stillsConfidence": "seen",
       "storyLink": "After the fire (story step 11).",
       "storyConfidence": "seen",
-      "fieldwork": { "visited": null, "photos": [], "changedSinceFilming": "", "note": "" },
-      "sceneNotes": null
+      "fieldwork": {
+        "visited": null,
+        "photos": [],
+        "changedSinceFilming": "",
+        "note": ""
+      },
+      "sceneNotes": {
+        "filmOrder": "S13",
+        "filmOrderConfidence": "[2+] fire during the date",
+        "who": [
+          "Yeo-reum",
+          "Ga-eul"
+        ],
+        "whatHappens": "The fire breaks out at home while Ga-eul is alone and can't hear the alarm; Jae-jin gets her out of a stuck lift. Yeo-reum, out with Yong-jun just as he is about to confess, runs to the hospital. Ga-eul's breathing is hurt and she misses the national trials.",
+        "mood": "guilt, fear",
+        "howTheyTalk": "signed",
+        "storyPoint": "Yeo-reum blames herself and leaves Yong-jun.",
+        "confidence": "[2+]; lift rescue and interrupted confession [1]",
+        "sources": [
+          "brunch 4db66",
+          "OhmyStar",
+          "brunch gaon",
+          "note.com",
+          "godlife24",
+          "paranmint",
+          "syachi27",
+          "oppanoona"
+        ],
+        "source": "research/scene-notes.draft.json (no rewatch; Matina approved, 6 Dec 2026)"
+      },
+      "filmScene": "Ga-eul in hospital, after a fire."
     },
     {
       "id": "pension",
@@ -466,15 +1222,43 @@
       "address": "Yangpyeong, Gyeonggi-do",
       "district": "other",
       "type": "map-only",
-      "coords": null,
-      "filmOrder": null,
+      "coords": [
+        37.52025,
+        127.37945
+      ],
+      "filmOrder": "S16",
       "sound": "quiet",
       "stillsShow": "Yeo-reum with her mother at a garden table.",
       "stillsConfidence": "seen",
       "storyLink": "The parents' pension (story step 14).",
       "storyConfidence": "seen",
-      "fieldwork": { "visited": null, "photos": [], "changedSinceFilming": "", "note": "" },
-      "sceneNotes": null
+      "fieldwork": {
+        "visited": null,
+        "photos": [],
+        "changedSinceFilming": "",
+        "note": ""
+      },
+      "sceneNotes": {
+        "filmOrder": "S16",
+        "filmOrderConfidence": "[2+] after Ga-eul's talk, before the dive",
+        "who": [
+          "Yeo-reum"
+        ],
+        "whatHappens": "At her parents' pension Yeo-reum asks her mother in sign whether she was afraid of disability and whether helping is not good; her mother says that is pity, not help, and to live her own life.",
+        "mood": "gentle, searching",
+        "howTheyTalk": "signed",
+        "storyPoint": "Her family is Deaf; she has lived only for them.",
+        "confidence": "[2+]",
+        "sources": [
+          "spec",
+          "muko",
+          "Namuwiki",
+          "eToday",
+          "godlife24"
+        ],
+        "source": "research/scene-notes.draft.json (no rewatch; Matina approved, 6 Dec 2026)"
+      },
+      "filmScene": "Yeo-reum visits her parents at their guesthouse."
     }
   ]
 }

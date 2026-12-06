@@ -1,9 +1,9 @@
 // The game's state machine. Each screen is a state; moving between them goes through the URL hash,
 // so the browser back button works and a refresh keeps you on the same screen.
 
-export type ScreenId = 'title' | 'who' | 'credits' | 'map' | 'gallery' | 'scene';
+export type ScreenId = 'title' | 'who' | 'credits' | 'map' | 'gallery' | 'scene' | 'reveal' | 'ending';
 
-const SCREENS: ScreenId[] = ['title', 'who', 'credits', 'map', 'gallery', 'scene'];
+const SCREENS: ScreenId[] = ['title', 'who', 'credits', 'map', 'gallery', 'scene', 'reveal', 'ending'];
 
 export interface Route {
   screen: ScreenId;

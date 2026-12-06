@@ -1,6 +1,8 @@
 // Dev builds only: shows the meters and flags, and lets you nudge them to test all three endings.
 import { h } from './dom';
 import { state, save, maxScores, selectEnding } from './game';
+import { storyStops } from './content';
+import { go } from './router';
 import type { Content } from './types';
 
 export function mountDebug(c: Content): void {
@@ -31,6 +33,13 @@ export function mountDebug(c: Content): void {
       btn('G−', nudge('gaeul', -1)),
       btn('G+', nudge('gaeul', 1)),
       btn('shouted', toggleShout),
+      btn('play ending', () => {
+        state.completed = storyStops(c).map((s) => s.id);
+        state.current = null;
+        state.ending = selectEnding(c);
+        save();
+        go('ending');
+      }),
     ),
   );
   function render() {

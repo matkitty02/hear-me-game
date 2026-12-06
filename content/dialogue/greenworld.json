@@ -1,12 +1,125 @@
 {
   "location": "greenworld",
-  "status": "needs-scene-notes",
-  "_note": "Placeholder. Dialogue is written only after Matina's scene notes for this stop exist (GAME_SPEC.md 8.3).",
+  "status": "research",
+  "_note": "Written in our own words from research/scene-notes.md (cross-checked recaps, no rewatch). Still: sisters with helmets by the mint scooter, Yong-jun arriving on the white one [seen]; Ga-eul makes time for them [2+]; heading to the club next [2+]. Green World as their home [?].",
   "beats": [
     {
-      "speaker": null,
       "mode": "narration",
-      "text": "Scene notes needed: Green World Apartment. This stop gets its dialogue after the rewatch notes are filled in."
+      "text": "Green World Apartment, Mangwon-dong. The ground-floor parking smells of hot concrete."
+    },
+    {
+      "mode": "narration",
+      "text": "The sisters are putting on their helmets beside the mint scooter. Yong-jun rides in on his white one."
+    },
+    {
+      "speaker": "gaeul",
+      "mode": "silent",
+      "text": "Ga-eul looks at him, then at her sister, then back at him, with a very big grin."
+    },
+    {
+      "speaker": "gaeul",
+      "mode": "signed",
+      "text": "So you're the lunchbox guy."
+    },
+    {
+      "choice": "Answer Ga-eul:",
+      "options": [
+        {
+          "text": "Sign to her directly: \"Guilty. You told me to ask her myself.\"",
+          "effects": {
+            "gaeul": 2
+          },
+          "reply": [
+            {
+              "speaker": "gaeul",
+              "mode": "signed",
+              "text": "And you did. Good. Took you long enough."
+            }
+          ],
+          "journal": "Answered Ga-eul myself. She remembered the pool."
+        },
+        {
+          "text": "Turn to Yeo-reum and let her explain.",
+          "effects": {
+            "gaeul": -1
+          },
+          "reply": [
+            {
+              "speaker": "gaeul",
+              "mode": "signed",
+              "text": "He can talk to me, you know. He has hands."
+            }
+          ],
+          "journal": "Let Yeo-reum answer for me. Ga-eul noticed."
+        },
+        {
+          "text": "Hand her a lunchbox.",
+          "effects": {
+            "gaeul": 1
+          },
+          "journal": "Bribed Ga-eul with a lunchbox."
+        }
+      ]
+    },
+    {
+      "speaker": "yeoreum",
+      "mode": "signed",
+      "text": "We're going out tonight. Ga-eul said you'd know a place."
+    },
+    {
+      "speaker": "gaeul",
+      "mode": "signed",
+      "text": "Somewhere loud. Loud is the best place to talk with your hands. Nobody can hear anybody anyway."
+    },
+    {
+      "choice": "Where do you suggest?",
+      "options": [
+        {
+          "text": "\"A club. A really loud one.\"",
+          "effects": {
+            "yeoreum": 1,
+            "gaeul": 2,
+            "flags": [
+              "club_idea"
+            ]
+          },
+          "journal": "Suggested a club. Ga-eul approved."
+        },
+        {
+          "text": "\"A quiet cafe, so we can talk.\"",
+          "effects": {
+            "gaeul": -1
+          },
+          "reply": [
+            {
+              "speaker": "gaeul",
+              "mode": "signed",
+              "text": "Quiet? For who?"
+            }
+          ],
+          "journal": "Suggested a quiet cafe. Ga-eul rolled her eyes."
+        },
+        {
+          "text": "\"Wherever Ga-eul wants.\"",
+          "effects": {
+            "gaeul": 1
+          },
+          "journal": "Let Ga-eul pick. She picked the loudest place in Mapo."
+        }
+      ]
+    },
+    {
+      "mode": "narration",
+      "text": "Ga-eul climbs on behind her sister. Yeo-reum drives, as always."
+    },
+    {
+      "mode": "narration",
+      "text": "Behind her sister's back, Ga-eul signs to Yong-jun:"
+    },
+    {
+      "speaker": "gaeul",
+      "mode": "signed",
+      "text": "Take care of her tonight."
     }
   ]
 }

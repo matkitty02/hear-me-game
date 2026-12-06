@@ -1,12 +1,98 @@
 {
   "location": "huiu-439",
-  "status": "needs-scene-notes",
-  "_note": "Placeholder. Dialogue is written only after Matina's scene notes for this stop exist (GAME_SPEC.md 8.3).",
+  "status": "research",
+  "_note": "Written in our own words from research/scene-notes.md (cross-checked recaps, no rewatch). Mirror scene (she spots him first, crosses toward him) [1] director + [seen]; placement late is a reading [?]. Ga-eul's 'don't give up on him' [2]; her mother's 'live your own life' [2+]. Exact dialogue here is game dialogue.",
   "beats": [
     {
-      "speaker": null,
       "mode": "narration",
-      "text": "Scene notes needed: Huiujeong-ro crosswalk corner. This stop gets its dialogue after the rewatch notes are filled in."
+      "text": "The crosswalk corner on Huiujeong-ro, Hapjeong-dong. Dusk. A cafe on the corner, the trees along the road."
+    },
+    {
+      "mode": "narration",
+      "text": "Yong-jun is walking without looking where he's going. On the other side of the road, someone sees him first."
+    },
+    {
+      "mode": "narration",
+      "text": "It's Yeo-reum. Like the day at the pool, but the other way round: this time she is the one who spots him."
+    },
+    {
+      "mode": "narration",
+      "text": "The light turns green. She crosses toward him."
+    },
+    {
+      "speaker": "yeoreum",
+      "mode": "signed",
+      "text": "Ga-eul says I'm an idiot. She says not to give up on you."
+    },
+    {
+      "choice": "What do you sign?",
+      "options": [
+        {
+          "text": "\"Ga-eul is very wise.\"",
+          "effects": {
+            "yeoreum": 1,
+            "gaeul": 2
+          },
+          "journal": "Agreed with Ga-eul."
+        },
+        {
+          "text": "\"I'm sorry. I thought I understood your life. I didn't.\"",
+          "effects": {
+            "yeoreum": 2
+          },
+          "journal": "Apologised to her on the corner."
+        },
+        {
+          "text": "\"Why now?\"",
+          "effects": {
+            "yeoreum": -1
+          },
+          "journal": "Asked her why now."
+        }
+      ]
+    },
+    {
+      "if": "shouted_once",
+      "speaker": "yeoreum",
+      "mode": "signed",
+      "text": "The first time we really talked, you shouted at me. You've come a long way."
+    },
+    {
+      "if": "washed_scooter",
+      "speaker": "yeoreum",
+      "mode": "signed",
+      "text": "My scooter still looks better than when I bought it."
+    },
+    {
+      "speaker": "yeoreum",
+      "mode": "signed",
+      "text": "My parents told me to live my own life. I don't know how yet."
+    },
+    {
+      "choice": "Before she goes:",
+      "options": [
+        {
+          "text": "\"Come to the shop. Mom needs help, and I'd like to see you.\"",
+          "effects": {
+            "yeoreum": 2,
+            "flags": [
+              "invited_to_shop"
+            ]
+          },
+          "journal": "Invited her to the shop."
+        },
+        {
+          "text": "\"Take all the time you need.\"",
+          "effects": {
+            "yeoreum": 1
+          },
+          "journal": "Told her to take her time."
+        },
+        {
+          "text": "Let her go without asking.",
+          "journal": "Let her go without asking anything."
+        }
+      ]
     }
   ]
 }

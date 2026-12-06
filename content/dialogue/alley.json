@@ -1,68 +1,38 @@
 {
   "location": "alley",
-  "status": "draft",
-  "_note": "Matina's first-pass draft from GAME_SPEC.md section 9, put into game format so the engine can be tested. Not final: it gets rewritten to match the film once the scene notes for this stop exist (spec 8.4). Beats with 'verify' must be checked against the rewatch.",
+  "status": "research",
+  "_note": "Written in our own words from research/scene-notes.md (cross-checked recaps, no rewatch). Alley still: a rider by a scooter [seen]; the sisters' scooter is mint [seen]. 'Yeo-reum always drives' is a twist clue from viewer analysis [1] (Muko). Placement [?].",
   "beats": [
-    { "mode": "narration", "text": "Hapjeong-dong, late afternoon. Yong-jun is finished with college and has no plan. His parents run a lunchbox shop, so he delivers lunchboxes." },
-    { "mode": "narration", "text": "His notebook has one line in it: \"Find something you actually want.\" It's been blank under that line for months." },
-    { "mode": "narration", "text": "Down the alley, a girl in a white shirt is pushing a scooter that won't start.", "verify": "SCENE" },
-    { "speaker": "yeoreum", "mode": "signed", "text": "Sorry, is this alley a dead end? My scooter died and I'm late for my sister." },
-    { "mode": "narration", "text": "She signs fast, as if she does it every day. Yong-jun learned sign language as a kid. He hasn't used it in years." },
     {
-      "choice": "How do you answer?",
-      "options": [
-        {
-          "text": "Say it out loud: \"It goes through to the main road!\"",
-          "effects": { "yeoreum": -1, "flags": ["shouted_once"] },
-          "reply": [{ "mode": "narration", "text": "She frowns and signs \"Sorry?\" She didn't catch it." }],
-          "journal": "I shouted at her. She didn't catch a word."
-        },
-        {
-          "text": "Sign it, slowly: \"It goes through. Want me to look at the scooter?\"",
-          "effects": { "yeoreum": 2, "flags": ["signed_first"] },
-          "reply": [{ "mode": "narration", "text": "Her hands stop for a second, then she grins." }],
-          "journal": "I signed to her. Slowly, but I signed."
-        },
-        {
-          "text": "Write it on your phone.",
-          "effects": { "yeoreum": 1 },
-          "reply": [{ "mode": "narration", "text": "She reads it, nods, and types a polite thank-you." }],
-          "journal": "I wrote it on my phone. She typed back a polite thank-you."
-        }
-      ]
+      "mode": "narration",
+      "text": "A brick-walled alley off Huiujeong-ro. A mint scooter comes round the corner."
     },
-    { "speaker": "yeoreum", "mode": "signed", "text": "My sister is Ga-eul. She swims. Really swims, like national-team swims. I'm the one who carries her bag." },
-    { "speaker": "yeoreum", "mode": "signed", "text": "She's deaf. Pools are loud for everyone else. For her, they're just water." },
-    { "speaker": "yongjun", "mode": "signed", "text": "And you? Do you swim?" },
-    { "speaker": "yeoreum", "mode": "signed", "text": "Me? I do schedules. Part-time jobs. Lunch, when I remember." },
     {
-      "choice": "What do you offer?",
-      "options": [
-        {
-          "text": "\"I deliver lunchboxes. I'll bring you one tomorrow.\"",
-          "effects": { "yeoreum": 1, "flags": ["promised_lunch"] },
-          "journal": "Promised her a lunchbox tomorrow."
-        },
-        {
-          "text": "\"You should eat more.\"",
-          "effects": { "yeoreum": -1 },
-          "reply": [{ "mode": "narration", "text": "She raises an eyebrow. Everybody tells her that." }],
-          "journal": "Told her to eat more. Everybody tells her that."
-        },
-        {
-          "text": "Fix the scooter without a word.",
-          "effects": { "yeoreum": 1, "gaeul": 1 },
-          "journal": "Fixed her scooter. Ga-eul will hear about it."
-        }
-      ]
+      "mode": "narration",
+      "text": "Yeo-reum drives, Ga-eul sits behind her with the swim bag. It is always Yeo-reum who drives."
     },
-    { "mode": "narration", "text": "She rides off. He doesn't have her number. He knows the villa at the end of the alley, though." },
     {
-      "choice": "Write in your notebook:",
+      "choice": "They pass you. You:",
       "options": [
-        { "text": "\"Learn more signs.\"", "effects": { "yeoreum": 1, "flags": ["studying"] }, "journal": "Learn more signs." },
-        { "text": "\"Probably never see her again.\"", "journal": "Probably never see her again." },
-        { "text": "\"Lunchbox, 12:30, the villa.\"", "effects": { "flags": ["promised_lunch"] }, "journal": "Lunchbox, 12:30, the villa." }
+        {
+          "text": "Sign \"See you!\" as they go.",
+          "effects": {
+            "yeoreum": 1,
+            "gaeul": 1
+          },
+          "journal": "Signed hello in the alley. Ga-eul waved back."
+        },
+        {
+          "text": "Just wave.",
+          "journal": "Waved in the alley."
+        },
+        {
+          "text": "Pretend you didn't see them.",
+          "effects": {
+            "gaeul": -1
+          },
+          "journal": "Pretended I didn't see them. Stupid."
+        }
       ]
     }
   ]

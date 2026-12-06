@@ -1,6 +1,6 @@
 # Scene notes per location: research draft
 
-Researched 6 Dec 2026 for Matina's rewatch. This is a draft to check against the film, not a replacement for the rewatch. The matching JSON is `scene-notes.draft.json` in this folder. It uses the GAME_SPEC 8.3 template, plus `approxStoryStep` (the GAME_SPEC 5 step number) and `sources`. `filmOrder` stays `null` until you have a timestamp.
+Researched 6 Dec 2026 for Matina's rewatch. This is a draft to check against the film, not a replacement for the rewatch. The matching JSON is `scene-notes.draft.json` in this folder, and the canon ending outline is `canon-beats.draft.json`. It uses the GAME_SPEC 8.3 template, plus `approxStoryStep` (the GAME_SPEC 5 step number) and `sources`. `filmOrder` stays `null` until you have a timestamp.
 
 Confidence works like the spec:
 - **[2+]**: two or more independent sources agree.
@@ -47,6 +47,37 @@ All the stills come from one page: **Haechi's location post, https://haechi-trav
 | 65–68 | 동교로41길 | yeonnam |
 
 A detail from the stills that the spec didn't have: **the sisters' scooter is mint, and Yong-jun's is white.** That helps tell who is riding in each still.
+
+## Final (round 3): scene order and canon beats
+
+Matina approved using cross-checked plot recaps and the official trailers in place of a rewatch. A beat counts as solid when two or more sources agree. Everything else stays marked.
+
+**Trailer check:** I sampled frames from the official main trailer (Plus M, https://www.youtube.com/watch?v=mGhUIExGY4Y). It confirms these beats on screen:
+- Yong-jun arrives at the pool with lunchbox bags.
+- Yong-jun crouches at the pool edge to talk to Ga-eul in the water.
+- The two of them sit on a bench at Sahmyook.
+- The riverside date at Dasan.
+- Yeo-reum underwater.
+- Yong-jun walking with his ears covered.
+- A hand pressed on a speaker in the club.
+- The sisters at home.
+
+I couldn't read the trailer captions (YouTube blocks them), and the trailer doesn't show the ending.
+
+**Scene order:** see `filmOrder` and `filmOrderConfidence` in `scene-notes.draft.json`. These are sort codes, S01 to S18, not timestamps. A letter after the number means the same stretch of the film. The solid spine is:
+
+pool-seobu → scooter swap / jaejin-shop → bench (friendship) → lunchboxes (store, sahmyook) → rude parent → club → yejian walk home → pool-munhak meet → dasan date → fire (hospital) → separation (greenworld door, yeonnam) → Ga-eul's talk (pool-dowon) → pension → dive and confession (pool-dowon) → shop → cookie.
+
+The passing ride stops (alley, huiu-445, sulgeurida, samseon-*) have no source that places them. They are spread through the early stretch as filler **[?]**. huiu-439 is placed late by my reading **[?]**.
+
+**Canon ending:** `canon-beats.draft.json` has 14 beat outlines, each with place, who, how they talk, confidence and sources. Beats 10–14 are the ending at the shop plus the cookie. Beats 1–9 are the final act that leads into it.
+
+**Still uncertain** (couldn't be settled without watching the film; skipped for now):
+- Who signs "I like you", and where.
+- Exactly where yeonnam falls in the separation stretch.
+- Whether the fire and the door scene happen at Green World.
+- What huiu-439 is.
+- What the passing rides are.
 
 ## Open [?] items: what I found
 

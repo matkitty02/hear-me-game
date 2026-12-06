@@ -1,6 +1,6 @@
 import { h } from '../dom';
 import { backButton, confidenceTag } from './common';
-import { givenName } from '../content';
+import { givenName, spriteUrl } from '../content';
 import type { Character, Content } from '../types';
 
 export function whoScreen(c: Content): HTMLElement {
@@ -37,12 +37,10 @@ function card(ch: Character): HTMLElement {
 
 // Uses the generated sprite once it exists (milestone 6); until then a drawn placeholder frame.
 function sketch(ch: Character, label: string): HTMLElement {
-  const frame = h('div', { class: 'card-sketch' }, h('span', { class: 'sketch-initial' }, label));
-  const img = h('img', {
-    src: `${import.meta.env.BASE_URL}sprites/${ch.sprite}-standing.png`,
-    alt: `Sketch of ${ch.name}`,
-    loading: 'lazy',
-  });
-  img.addEventListener('load', () => frame.replaceChildren(img));
-  return frame;
+  const url = spriteUrl(`${ch.sprite}-standing`);
+  return h(
+    'div',
+    { class: 'card-sketch' },
+    url ? h('img', { src: url, alt: `Sketch of ${ch.name}`, loading: 'lazy' }) : h('span', { class: 'sketch-initial' }, label),
+  );
 }
