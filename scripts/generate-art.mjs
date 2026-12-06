@@ -20,10 +20,11 @@ const EST_PER_IMAGE = 0.05;
 
 const RUN = process.argv.includes('--run');
 
+// Palette switched from the spec's brick red / yellow to the film poster colours (Matina, 6 Dec 2026).
 const BG_PROMPT =
   'Turn this photo into a detailed pencil-and-ink urban sketch on white paper. Loose graphite lines, ' +
-  'cross-hatching in the shadows, light watercolour washes in pale scooter blue, brick red, leaf green and ' +
-  'convenience-store yellow. Bright summer afternoon light, full green leaves, even if the photo is in winter. ' +
+  'cross-hatching in the shadows, light watercolour washes in the colours of the film posters: hazy pale sky blue, ' +
+  'mint green, soft pink, aqua and sunlit leaf green. Airy, slightly overexposed summer light. Bright summer afternoon light, full green leaves, even if the photo is in winter. ' +
   'No people, no readable text, no brand logos. 16:9.';
 
 const POSES = {
