@@ -1,0 +1,764 @@
+{
+  "_note": "Research draft from research/scene-notes.md. Not applied to content/locations.json. Check each in the rewatch, fill filmOrder, then copy into sceneNotes. Stills are for study only; never ship them.",
+  "notes": [
+    {
+      "id": "pool-seobu",
+      "filmOrder": null,
+      "approxStoryStep": 1,
+      "type": "map-only",
+      "who": [
+        "Yong-jun",
+        "Yeo-reum",
+        "Ga-eul"
+      ],
+      "whatHappens": "Yong-jun walks in with bags of lunchboxes to a pool where deaf swimmers train. He sees Yeo-reum timing Ga-eul at the poolside, signing with her, and falls for her on the spot. He asks Ga-eul in the water for her name and number; Ga-eul tells him to ask her himself.",
+      "mood": "dazed, bright",
+      "howTheyTalk": "signed (he watches)",
+      "storyPoint": "How the story starts: an aimless delivery guy, a sister whose life is built around her sister.",
+      "stills": "haechi-travel.tistory.com/592 #0-4",
+      "sources": [
+        "haechi",
+        "SCMP",
+        "SR Times",
+        "brunch 4db66",
+        "godlife24",
+        "note.com"
+      ],
+      "confidence": "[2+]",
+      "status": "research-draft",
+      "fieldwork": {
+        "visited": null,
+        "photos": [],
+        "changedSinceFilming": ""
+      }
+    },
+    {
+      "id": "huiu-456",
+      "filmOrder": null,
+      "approxStoryStep": 2,
+      "type": "passing",
+      "who": [
+        "Yong-jun"
+      ],
+      "whatHappens": "Yong-jun rides his white scooter straight down the main road. In another shot he has a passenger behind him.",
+      "mood": "breezy",
+      "howTheyTalk": "none",
+      "storyPoint": "Delivery life in the neighbourhood.",
+      "stills": "haechi-travel.tistory.com/592 #9-10",
+      "sources": [
+        "haechi"
+      ],
+      "confidence": "[seen]; passenger [?]",
+      "status": "research-draft",
+      "fieldwork": {
+        "visited": null,
+        "photos": [],
+        "changedSinceFilming": ""
+      }
+    },
+    {
+      "id": "sahmyook",
+      "filmOrder": null,
+      "approxStoryStep": 3,
+      "type": "map-only",
+      "who": [
+        "Yong-jun",
+        "Yeo-reum"
+      ],
+      "whatHappens": "Both scooters parked outside. On a bench Yong-jun opens a container between them, possibly a lunchbox for her. He runs toward a white SUV, possibly going after the rude parent to tell him: if we are people who hear, Deaf people are people who see.",
+      "mood": "warm, then tense",
+      "howTheyTalk": "signed (spoken to the parent)",
+      "storyPoint": "She barely eats; he stands up for the sisters.",
+      "stills": "haechi-travel.tistory.com/592 #11-15",
+      "sources": [
+        "haechi",
+        "Cine21",
+        "eToday"
+      ],
+      "confidence": "line [2]; place [?]",
+      "status": "research-draft",
+      "fieldwork": {
+        "visited": null,
+        "photos": [],
+        "changedSinceFilming": ""
+      }
+    },
+    {
+      "id": "store",
+      "filmOrder": null,
+      "approxStoryStep": 3,
+      "type": "conversation",
+      "who": [
+        "Yeo-reum"
+      ],
+      "whatHappens": "Yeo-reum eats alone at the window counter, her mint scooter outside, between jobs.",
+      "mood": "rushed, tired",
+      "howTheyTalk": "none / signed if Yong-jun joins",
+      "storyPoint": "How busy her life is: part-time jobs, sign class, Ga-eul's training.",
+      "stills": "haechi-travel.tistory.com/592 #30",
+      "sources": [
+        "haechi",
+        "brunch pm0105",
+        "OhmyStar"
+      ],
+      "confidence": "[?] eating, no source says she works here",
+      "status": "research-draft",
+      "fieldwork": {
+        "visited": null,
+        "photos": [],
+        "changedSinceFilming": ""
+      }
+    },
+    {
+      "id": "bench",
+      "filmOrder": null,
+      "approxStoryStep": 3,
+      "type": "conversation",
+      "who": [
+        "Yong-jun",
+        "Yeo-reum"
+      ],
+      "whatHappens": "They sit together on a bench by a plant-lined wall drinking coffee, then she stands to go.",
+      "mood": "easy, shy",
+      "howTheyTalk": "signed",
+      "storyPoint": "The friendship growing; she wanted to repay him for the scooter and he asked for friendship instead.",
+      "stills": "haechi-travel.tistory.com/592 #28-29",
+      "sources": [
+        "haechi",
+        "Xportsnews",
+        "godlife24"
+      ],
+      "confidence": "coffee bench [1]; beat [?]",
+      "status": "research-draft",
+      "fieldwork": {
+        "visited": null,
+        "photos": [],
+        "changedSinceFilming": ""
+      }
+    },
+    {
+      "id": "alley",
+      "filmOrder": null,
+      "approxStoryStep": 3,
+      "type": "passing",
+      "who": [
+        "Yong-jun",
+        "Yeo-reum"
+      ],
+      "whatHappens": "In a brick alley, a rider stands by the white scooter while someone walks down the lane.",
+      "mood": "everyday",
+      "howTheyTalk": "signed",
+      "storyPoint": "Ordinary days together.",
+      "stills": "haechi-travel.tistory.com/592 #18",
+      "sources": [
+        "haechi"
+      ],
+      "confidence": "[?]",
+      "status": "research-draft",
+      "fieldwork": {
+        "visited": null,
+        "photos": [],
+        "changedSinceFilming": ""
+      }
+    },
+    {
+      "id": "huiu-445",
+      "filmOrder": null,
+      "approxStoryStep": 3,
+      "type": "passing",
+      "who": [],
+      "whatHappens": "A rider on the white scooter far down a tree-lined lane.",
+      "mood": "quiet",
+      "howTheyTalk": "none",
+      "storyPoint": "Riding through the neighbourhood.",
+      "stills": "haechi-travel.tistory.com/592 #17",
+      "sources": [
+        "haechi"
+      ],
+      "confidence": "[seen]",
+      "status": "research-draft",
+      "fieldwork": {
+        "visited": null,
+        "photos": [],
+        "changedSinceFilming": ""
+      }
+    },
+    {
+      "id": "sulgeurida",
+      "filmOrder": null,
+      "approxStoryStep": 3,
+      "type": "passing",
+      "who": [],
+      "whatHappens": "A rider in a helmet on the white scooter at a street corner.",
+      "mood": "street bustle",
+      "howTheyTalk": "none",
+      "storyPoint": "A scooter stop.",
+      "stills": "haechi-travel.tistory.com/592 #16",
+      "sources": [
+        "haechi"
+      ],
+      "confidence": "[seen]",
+      "status": "research-draft",
+      "fieldwork": {
+        "visited": null,
+        "photos": [],
+        "changedSinceFilming": ""
+      }
+    },
+    {
+      "id": "hyewon",
+      "filmOrder": null,
+      "approxStoryStep": 3,
+      "type": "passing",
+      "who": [],
+      "whatHappens": "A rider on the mint (sisters') scooter comes down a residential street past two students.",
+      "mood": "daylight",
+      "howTheyTalk": "none",
+      "storyPoint": "Riding; rider unknown.",
+      "stills": "haechi-travel.tistory.com/592 #31",
+      "sources": [
+        "haechi"
+      ],
+      "confidence": "[?]",
+      "status": "research-draft",
+      "fieldwork": {
+        "visited": null,
+        "photos": [],
+        "changedSinceFilming": ""
+      }
+    },
+    {
+      "id": "greenworld",
+      "filmOrder": null,
+      "approxStoryStep": 3,
+      "type": "conversation",
+      "who": [
+        "Yong-jun",
+        "Yeo-reum",
+        "Ga-eul"
+      ],
+      "whatHappens": "The sisters put on helmets beside the mint scooter in the ground-floor parking while Yong-jun rides in on his white scooter. Probably also where he later comes to her door and she tells him not to contact her again.",
+      "mood": "cheerful",
+      "howTheyTalk": "signed",
+      "storyPoint": "Yeo-reum always drives, never Ga-eul (twist clue). Probably their home, where the fire happens.",
+      "stills": "haechi-travel.tistory.com/592 #26-27",
+      "sources": [
+        "haechi",
+        "muko",
+        "godlife24"
+      ],
+      "confidence": "[seen]; home/fire/door scene [?]",
+      "status": "research-draft",
+      "fieldwork": {
+        "visited": null,
+        "photos": [],
+        "changedSinceFilming": ""
+      }
+    },
+    {
+      "id": "bus",
+      "filmOrder": null,
+      "approxStoryStep": 5,
+      "type": "map-only",
+      "who": [
+        "Yong-jun",
+        "Yeo-reum",
+        "Ga-eul"
+      ],
+      "whatHappens": "On a packed bus Yong-jun passes messages between the sisters in sign; Yeo-reum, looking out of the window, starts to warm to him.",
+      "mood": "silent, intimate",
+      "howTheyTalk": "signed",
+      "storyPoint": "Sign can be the considerate language in a crowd.",
+      "stills": "haechi-travel.tistory.com/592 #32",
+      "sources": [
+        "spec",
+        "brunch pm0105",
+        "OhmyStar"
+      ],
+      "confidence": "[2]",
+      "status": "research-draft",
+      "fieldwork": {
+        "visited": null,
+        "photos": [],
+        "changedSinceFilming": ""
+      }
+    },
+    {
+      "id": "club",
+      "filmOrder": null,
+      "approxStoryStep": 6,
+      "type": "map-only",
+      "who": [
+        "Yong-jun",
+        "Yeo-reum",
+        "Ga-eul"
+      ],
+      "whatHappens": "Yong-jun takes the sisters to a club; the music fades to vibration and they touch the speakers. The sound drops only on Ga-eul's close-up.",
+      "mood": "electric, joyful",
+      "howTheyTalk": "signed",
+      "storyPoint": "Where Yeo-reum first sees him as more than a friend (director).",
+      "stills": "haechi-travel.tistory.com/592 #33-36",
+      "sources": [
+        "SR Times",
+        "muko",
+        "note.com",
+        "Namuwiki"
+      ],
+      "confidence": "[2+]",
+      "status": "research-draft",
+      "fieldwork": {
+        "visited": null,
+        "photos": [],
+        "changedSinceFilming": ""
+      }
+    },
+    {
+      "id": "yejian",
+      "filmOrder": null,
+      "approxStoryStep": 7,
+      "type": "conversation",
+      "who": [
+        "Yong-jun",
+        "Yeo-reum",
+        "Ga-eul"
+      ],
+      "whatHappens": "Walking home at night; after Ga-eul goes in, a car comes up behind and Yeo-reum pulls him aside before he notices.",
+      "mood": "quiet, close",
+      "howTheyTalk": "signed",
+      "storyPoint": "Twist clue: she reacts first.",
+      "stills": "haechi-travel.tistory.com/592 #38-39",
+      "sources": [
+        "muko",
+        "haechi"
+      ],
+      "confidence": "[1] + [seen]",
+      "status": "research-draft",
+      "fieldwork": {
+        "visited": null,
+        "photos": [],
+        "changedSinceFilming": ""
+      }
+    },
+    {
+      "id": "yejian-area",
+      "filmOrder": null,
+      "approxStoryStep": 7,
+      "type": "map-only",
+      "who": [],
+      "whatHappens": "Night view over the rooftops.",
+      "mood": "calm",
+      "howTheyTalk": "none",
+      "storyPoint": "Establishing shot.",
+      "stills": "haechi-travel.tistory.com/592 #37",
+      "sources": [
+        "haechi"
+      ],
+      "confidence": "[seen]",
+      "status": "research-draft",
+      "fieldwork": {
+        "visited": null,
+        "photos": [],
+        "changedSinceFilming": ""
+      }
+    },
+    {
+      "id": "pool-munhak",
+      "filmOrder": null,
+      "approxStoryStep": 9,
+      "type": "map-only",
+      "who": [
+        "Yong-jun",
+        "Yeo-reum",
+        "Ga-eul"
+      ],
+      "whatHappens": "The 25th Seoul City Hall swim meet; Ga-eul races.",
+      "mood": "tense, hopeful",
+      "howTheyTalk": "signed",
+      "storyPoint": "Ga-eul's goal: national team / Olympics.",
+      "stills": "haechi-travel.tistory.com/592 #51-52",
+      "sources": [
+        "Namuwiki",
+        "spec"
+      ],
+      "confidence": "[1]",
+      "status": "research-draft",
+      "fieldwork": {
+        "visited": null,
+        "photos": [],
+        "changedSinceFilming": ""
+      }
+    },
+    {
+      "id": "dasan",
+      "filmOrder": null,
+      "approxStoryStep": 9,
+      "type": "map-only",
+      "who": [
+        "Yong-jun",
+        "Yeo-reum"
+      ],
+      "whatHappens": "A date walk along the riverside after the meet.",
+      "mood": "light, romantic",
+      "howTheyTalk": "signed",
+      "storyPoint": "After this, how she looks at him changes.",
+      "stills": "haechi-travel.tistory.com/592 #57-60",
+      "sources": [
+        "SR Times",
+        "spec"
+      ],
+      "confidence": "[1]",
+      "status": "research-draft",
+      "fieldwork": {
+        "visited": null,
+        "photos": [],
+        "changedSinceFilming": ""
+      }
+    },
+    {
+      "id": "hospital",
+      "filmOrder": null,
+      "approxStoryStep": 11,
+      "type": "map-only",
+      "who": [
+        "Yeo-reum",
+        "Ga-eul"
+      ],
+      "whatHappens": "The fire breaks out at home while Ga-eul is alone and can't hear the alarm; Jae-jin gets her out of a stuck lift. Yeo-reum, out with Yong-jun just as he is about to confess, runs to the hospital. Ga-eul's breathing is hurt and she misses the national trials.",
+      "mood": "guilt, fear",
+      "howTheyTalk": "signed",
+      "storyPoint": "Yeo-reum blames herself and leaves Yong-jun.",
+      "stills": "haechi-travel.tistory.com/592 #61-62",
+      "sources": [
+        "brunch 4db66",
+        "OhmyStar",
+        "brunch gaon",
+        "note.com",
+        "godlife24",
+        "paranmint",
+        "syachi27",
+        "oppanoona"
+      ],
+      "confidence": "[2+]; lift rescue and interrupted confession [1]",
+      "status": "research-draft",
+      "fieldwork": {
+        "visited": null,
+        "photos": [],
+        "changedSinceFilming": ""
+      }
+    },
+    {
+      "id": "pool-dowon",
+      "filmOrder": null,
+      "approxStoryStep": 12,
+      "type": "map-only",
+      "who": [
+        "Yeo-reum",
+        "Ga-eul",
+        "Yong-jun"
+      ],
+      "whatHappens": "Yeo-reum finds Ga-eul crying alone; Ga-eul says she hates that her dream is her sister's dream and tells her not to give up on Yong-jun. Later Yeo-reum dives to feel Ga-eul's world; Yong-jun walks in and apologises out loud from behind; she freezes, turns, takes his hand and pulls him into the water.",
+      "mood": "raw, then tender",
+      "howTheyTalk": "spoken (him) + signed (sisters)",
+      "storyPoint": "She hears him: the twist, before the audience knows.",
+      "stills": "haechi-travel.tistory.com/592 #45-50",
+      "sources": [
+        "brunch pm0105",
+        "brunch 4db66",
+        "muko",
+        "godlife24",
+        "MT",
+        "director (viewofthearts)"
+      ],
+      "confidence": "pool events [2+]; this address [?]",
+      "status": "research-draft",
+      "fieldwork": {
+        "visited": null,
+        "photos": [],
+        "changedSinceFilming": ""
+      }
+    },
+    {
+      "id": "yeonnam",
+      "filmOrder": null,
+      "approxStoryStep": 13,
+      "type": "conversation",
+      "who": [
+        "Yong-jun"
+      ],
+      "whatHappens": "Yong-jun walks with his ears covered among students; he misses a car horn and passers-by warn him.",
+      "mood": "muffled, earnest",
+      "howTheyTalk": "none",
+      "storyPoint": "He tries to see, not just hear.",
+      "stills": "haechi-travel.tistory.com/592 #65-68",
+      "sources": [
+        "haechi",
+        "director (viewofthearts)",
+        "brunch 4db66",
+        "note.com"
+      ],
+      "confidence": "[2+]; hands vs earplugs [?]",
+      "status": "research-draft",
+      "fieldwork": {
+        "visited": null,
+        "photos": [],
+        "changedSinceFilming": ""
+      }
+    },
+    {
+      "id": "pension",
+      "filmOrder": null,
+      "approxStoryStep": 14,
+      "type": "map-only",
+      "who": [
+        "Yeo-reum"
+      ],
+      "whatHappens": "At her parents' pension Yeo-reum asks her mother in sign whether she was afraid of disability and whether helping is not good; her mother says that is pity, not help, and to live her own life.",
+      "mood": "gentle, searching",
+      "howTheyTalk": "signed",
+      "storyPoint": "Her family is Deaf; she has lived only for them.",
+      "stills": "haechi-travel.tistory.com/592 #63-64",
+      "sources": [
+        "spec",
+        "muko",
+        "Namuwiki",
+        "eToday",
+        "godlife24"
+      ],
+      "confidence": "[2+]",
+      "status": "research-draft",
+      "fieldwork": {
+        "visited": null,
+        "photos": [],
+        "changedSinceFilming": ""
+      }
+    },
+    {
+      "id": "huiu-439",
+      "filmOrder": null,
+      "approxStoryStep": 15,
+      "type": "conversation",
+      "who": [
+        "Yong-jun",
+        "Yeo-reum"
+      ],
+      "whatHappens": "Yeo-reum spots Yong-jun walking on the corner first; they face each other; at dusk she crosses the crosswalk toward him.",
+      "mood": "hesitant, hopeful",
+      "howTheyTalk": "signed",
+      "storyPoint": "Mirrors the first pool scene: now she is the one who sees him.",
+      "stills": "haechi-travel.tistory.com/592 #53-56",
+      "sources": [
+        "SR Times",
+        "haechi"
+      ],
+      "confidence": "[1] + [seen]; late placement [?]",
+      "status": "research-draft",
+      "fieldwork": {
+        "visited": null,
+        "photos": [],
+        "changedSinceFilming": ""
+      }
+    },
+    {
+      "id": "shop",
+      "filmOrder": null,
+      "approxStoryStep": 16,
+      "type": "delivery",
+      "who": [
+        "Yong-jun",
+        "Yeo-reum",
+        "Mi-jeong",
+        "In-cheol"
+      ],
+      "whatHappens": "Yeo-reum comes to the shop for a job interview; his parents greet her with clumsy sign and sketchbook notes and ask if she will give their son another try. She answers '좋아요!' out loud. Shock. She is a CODA and took him for Deaf because he signed first. He asks: yes to the job or to me? She signs 'I like you'.",
+      "mood": "shock, then warmth",
+      "howTheyTalk": "mixed: written + spoken + signed",
+      "storyPoint": "The twist; 'hearing and speaking doesn't mean you know how to communicate'.",
+      "stills": "haechi-travel.tistory.com/592 #5-8",
+      "sources": [
+        "brunch 4db66",
+        "Namuwiki",
+        "oppanoona",
+        "viewofthearts",
+        "godlife24",
+        "syachi27",
+        "spec"
+      ],
+      "confidence": "[2+]; her signed reply [1]",
+      "status": "research-draft",
+      "fieldwork": {
+        "visited": null,
+        "photos": [],
+        "changedSinceFilming": ""
+      }
+    },
+    {
+      "id": "jaejin-shop",
+      "filmOrder": null,
+      "approxStoryStep": null,
+      "type": "map-only",
+      "who": [
+        "Yong-jun",
+        "Jae-jin"
+      ],
+      "whatHappens": "Yong-jun brings Yeo-reum's broken scooter here to be fixed during the scooter swap; later tells Jae-jin he was turned down. Jae-jin falls for Ga-eul and, in the post-film cookie, kneels at her pool to confess with his own signs.",
+      "mood": "comic",
+      "howTheyTalk": "spoken",
+      "storyPoint": "A hearing friend without prejudice.",
+      "stills": "haechi-travel.tistory.com/592 #19-20",
+      "sources": [
+        "Namuwiki",
+        "muko",
+        "brunch gaon",
+        "godlife24",
+        "syachi27"
+      ],
+      "confidence": "shop [2]; scooter repair [2+]",
+      "status": "research-draft",
+      "fieldwork": {
+        "visited": null,
+        "photos": [],
+        "changedSinceFilming": ""
+      }
+    },
+    {
+      "id": "sign-center",
+      "filmOrder": null,
+      "approxStoryStep": null,
+      "type": "map-only",
+      "who": [
+        "Yeo-reum"
+      ],
+      "whatHappens": "Yeo-reum in an international sign class and a blue-screen recording.",
+      "mood": "focused",
+      "howTheyTalk": "signed",
+      "storyPoint": "Her own study squeezed between jobs.",
+      "stills": "haechi-travel.tistory.com/592 #22-25",
+      "sources": [
+        "Namuwiki",
+        "OhmyStar"
+      ],
+      "confidence": "[2+]",
+      "status": "research-draft",
+      "fieldwork": {
+        "visited": null,
+        "photos": [],
+        "changedSinceFilming": ""
+      }
+    },
+    {
+      "id": "saetgol",
+      "filmOrder": null,
+      "approxStoryStep": null,
+      "type": "map-only",
+      "who": [
+        "Yeo-reum",
+        "Ga-eul"
+      ],
+      "whatHappens": "The sisters smiling on the mint scooter.",
+      "mood": "happy",
+      "howTheyTalk": "signed",
+      "storyPoint": "Sisters together.",
+      "stills": "haechi-travel.tistory.com/592 #43-44",
+      "sources": [
+        "haechi"
+      ],
+      "confidence": "[seen]",
+      "status": "research-draft",
+      "fieldwork": {
+        "visited": null,
+        "photos": [],
+        "changedSinceFilming": ""
+      }
+    },
+    {
+      "id": "samseon-2",
+      "filmOrder": null,
+      "approxStoryStep": null,
+      "type": "passing",
+      "who": [
+        "Yong-jun"
+      ],
+      "whatHappens": "Yong-jun rides with the orange-red delivery box down a tree-lined road.",
+      "mood": "busy",
+      "howTheyTalk": "none",
+      "storyPoint": "Delivery ride.",
+      "stills": "haechi-travel.tistory.com/592 #42",
+      "sources": [
+        "haechi"
+      ],
+      "confidence": "[seen]",
+      "status": "research-draft",
+      "fieldwork": {
+        "visited": null,
+        "photos": [],
+        "changedSinceFilming": ""
+      }
+    },
+    {
+      "id": "samseon-20",
+      "filmOrder": null,
+      "approxStoryStep": null,
+      "type": "passing",
+      "who": [],
+      "whatHappens": "A crossing with a scooter far down the road.",
+      "mood": "street",
+      "howTheyTalk": "none",
+      "storyPoint": "Riding.",
+      "stills": "haechi-travel.tistory.com/592 #40",
+      "sources": [
+        "haechi"
+      ],
+      "confidence": "[seen]",
+      "status": "research-draft",
+      "fieldwork": {
+        "visited": null,
+        "photos": [],
+        "changedSinceFilming": ""
+      }
+    },
+    {
+      "id": "samseon-44",
+      "filmOrder": null,
+      "approxStoryStep": null,
+      "type": "passing",
+      "who": [],
+      "whatHappens": "A woman crosses; a scooter in the distance.",
+      "mood": "street",
+      "howTheyTalk": "none",
+      "storyPoint": "Riding.",
+      "stills": "haechi-travel.tistory.com/592 #41",
+      "sources": [
+        "haechi"
+      ],
+      "confidence": "[seen]",
+      "status": "research-draft",
+      "fieldwork": {
+        "visited": null,
+        "photos": [],
+        "changedSinceFilming": ""
+      }
+    },
+    {
+      "id": "cu",
+      "filmOrder": null,
+      "approxStoryStep": null,
+      "type": "map-only",
+      "who": [],
+      "whatHappens": "Storefront with a passer-by.",
+      "mood": "street",
+      "howTheyTalk": "none",
+      "storyPoint": "Unknown.",
+      "stills": "haechi-travel.tistory.com/592 #21",
+      "sources": [
+        "haechi"
+      ],
+      "confidence": "[?]",
+      "status": "research-draft",
+      "fieldwork": {
+        "visited": null,
+        "photos": [],
+        "changedSinceFilming": ""
+      }
+    }
+  ]
+}
