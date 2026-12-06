@@ -1,25 +1,32 @@
 import './style.css';
 import { loadContent, contentSummary } from './content';
-import { onScreenChange, type ScreenId } from './router';
+import { onRouteChange, type Route, type ScreenId } from './router';
 import { titleScreen } from './screens/title';
 import { whoScreen } from './screens/who';
 import { creditsScreen } from './screens/credits';
+import { mapScreen } from './screens/map';
+import { sceneScreen } from './screens/scene';
 import { laterScreen } from './screens/later';
+import { mountDebug } from './debug';
 
 const content = loadContent();
-if (import.meta.env.DEV) console.info('[content]', contentSummary(content));
+if (import.meta.env.DEV) {
+  console.info('[content]', contentSummary(content));
+  mountDebug(content);
+}
 const app = document.getElementById('app')!;
 
-const screens: Record<ScreenId, () => HTMLElement> = {
+const screens: Record<ScreenId, (r: Route) => HTMLElement> = {
   title: () => titleScreen(content),
   who: () => whoScreen(content),
   credits: () => creditsScreen(content),
-  map: () => laterScreen('Map', 3),
+  map: () => mapScreen(content),
+  scene: (r) => sceneScreen(content, r.param ?? ''),
   gallery: () => laterScreen('Gallery', 4),
 };
 
-onScreenChange((id) => {
-  app.replaceChildren(screens[id]());
-  app.dataset.screen = id;
+onRouteChange((r) => {
+  app.replaceChildren(screens[r.screen](r));
+  app.dataset.screen = r.screen;
   window.scrollTo(0, 0);
 });

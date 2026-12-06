@@ -1,5 +1,6 @@
 import { h } from '../dom';
 import { go } from '../router';
+import { hasSave } from '../game';
 import type { Content } from '../types';
 
 export function titleScreen(c: Content): HTMLElement {
@@ -33,7 +34,7 @@ export function titleScreen(c: Content): HTMLElement {
       h(
         'nav',
         { class: 'menu' },
-        h('button', { class: 'btn btn-primary', type: 'button', onclick: () => go('map') }, 'Start'),
+        h('button', { class: 'btn btn-primary', type: 'button', onclick: () => go('map') }, hasSave() ? 'Continue' : 'Start'),
         h('button', { class: 'btn', type: 'button', onclick: () => go('gallery') }, 'Gallery'),
         h('button', { class: 'btn', type: 'button', onclick: () => go('who') }, "Who's who"),
       ),

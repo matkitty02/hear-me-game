@@ -25,9 +25,10 @@ export function loadContent(): Content {
   for (const [path, d] of Object.entries(dialogueFiles)) {
     const id = path.split('/').pop()!.replace(/\.json$/, '');
     if (d.location !== id) warnings.push(`dialogue/${id}.json says location "${d.location}"`);
-    for (const b of d.beats) {
-      if (!MODES.includes(b.mode)) warnings.push(`dialogue/${id}.json beat ${b.id}: unknown mode "${b.mode}"`);
-    }
+    d.beats.forEach((b, i) => {
+      const lines = 'choice' in b ? b.options.flatMap((o) => o.reply ?? []) : [b];
+      for (const l of lines) if (!MODES.includes(l.mode)) warnings.push(`dialogue/${id}.json beat ${i}: unknown mode "${l.mode}"`);
+    });
     dialogue[id] = d;
   }
 
@@ -63,4 +64,25 @@ export function contentSummary(c: Content): string {
   const withNotes = playable.filter((l) => l.sceneNotes).length;
   const photos = c.locations.reduce((n, l) => n + l.fieldwork.photos.length, 0);
   return `${c.locations.length} places · ${playable.length} playable · ${withNotes} with scene notes · ${photos} photos`;
+}
+
+/** "Yong-jun" from "Lee Yong-jun". Falls back to the id for unknown speakers. */
+export function speakerName(c: Content, id: string): string {
+  const ch = c.characters.find((x) => x.id === id);
+  return ch ? ch.name.replace(/^(Lee|Seo|Jo)\s+/, '') : id;
+}
+
+/** Playable stops in story order: by filmOrder once the rewatch fills it in, otherwise file order. */
+export function storyStops(c: Content): Location[] {
+  const playable = c.locations.filter((l) => l.type !== 'map-only');
+  return playable
+    .map((l, i) => ({ l, i }))
+    .sort((a, b) => {
+      const fa = a.l.filmOrder, fb = b.l.filmOrder;
+      if (fa && fb) return fa.localeCompare(fb);
+      if (fa) return -1;
+      if (fb) return 1;
+      return a.i - b.i;
+    })
+    .map((x) => x.l);
 }

@@ -50,12 +50,38 @@ export interface Location {
   sceneNotes: Record<string, unknown> | null;
 }
 
-export interface Beat {
-  id: string;
-  speaker: string | null;
+export interface Effects {
+  yeoreum?: number;
+  gaeul?: number;
+  flags?: string[];
+}
+
+/** A line of dialogue or narration. `if` is a flag name, or "!flag" for "only if not set". */
+export interface Line {
+  speaker?: string | null;
   mode: Mode;
   text: string;
+  if?: string;
+  verify?: string;
 }
+
+export interface Option {
+  text: string;
+  if?: string;
+  effects?: Effects;
+  /** Replaces `effects` when the flag is set. */
+  effectsIf?: { flag: string; effects: Effects };
+  reply?: Line[];
+  journal?: string;
+}
+
+export interface Choice {
+  choice: string;
+  if?: string;
+  options: Option[];
+}
+
+export type Beat = Line | Choice;
 
 export interface Dialogue {
   location: string;
@@ -69,7 +95,7 @@ export interface Ending {
   status: string;
   summary?: string;
   todo?: string;
-  beats: Beat[];
+  beats: Line[];
 }
 
 export interface Endings {

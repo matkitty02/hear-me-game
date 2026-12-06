@@ -1,13 +1,69 @@
 {
   "location": "bench",
-  "status": "needs-scene-notes",
-  "_note": "Placeholder. Dialogue is written only after Matina's scene notes for this stop exist (GAME_SPEC.md 8.3).",
+  "status": "draft",
+  "_note": "Matina's first-pass draft from GAME_SPEC.md section 9, in game format for engine testing. Rewritten once scene notes exist (spec 8.4). The last line's reason for the store visit is unconfirmed (verify).",
   "beats": [
+    { "mode": "narration", "text": "The small garden in front of Samsung Villa: pots, ivy, a bench, a no-smoking sign nobody reads." },
+    { "if": "promised_lunch", "mode": "narration", "text": "Yong-jun has two lunchboxes. One of them was never on the order list." },
+    { "speaker": "yeoreum", "mode": "signed", "text": "You actually came." },
+    { "speaker": "gaeul", "mode": "silent", "text": "Ga-eul walks out with her swim bag and stops. She looks at Yong-jun the way a coach looks at a new swimmer." },
+    { "speaker": "gaeul", "mode": "signed", "text": "Who is this?" },
     {
-      "id": "placeholder",
-      "speaker": null,
-      "mode": "narration",
-      "text": "Scene notes needed: Samsung Villa garden. This stop gets its dialogue after the rewatch notes are filled in."
-    }
+      "choice": "Answer Ga-eul:",
+      "options": [
+        {
+          "text": "Sign: \"The lunchbox guy. I wanted to see your sister again.\"",
+          "effects": { "gaeul": 2 },
+          "reply": [{ "speaker": "gaeul", "mode": "silent", "text": "She laughs at how direct he is." }],
+          "journal": "Told Ga-eul the truth. She laughed."
+        },
+        {
+          "text": "Turn to Yeo-reum and let her explain.",
+          "effects": { "gaeul": -1 },
+          "reply": [{ "speaker": "gaeul", "mode": "signed", "text": "He can't talk to me?" }],
+          "journal": "Let Yeo-reum answer for me. Ga-eul noticed."
+        },
+        {
+          "text": "Write \"Delivery\" on the lid.",
+          "journal": "Wrote \"Delivery\" on the lid."
+        }
+      ]
+    },
+    { "speaker": "gaeul", "mode": "silent", "text": "Ga-eul leaves for training. On the way out, she gives Yong-jun a thumbs up behind her sister's back." },
+    { "speaker": "yeoreum", "mode": "signed", "text": "She's going to tease me for weeks." },
+    { "speaker": "yeoreum", "mode": "signed", "text": "Since we were kids it's been her races, her goals. I'm good at making her dream work." },
+    {
+      "choice": "What do you ask?",
+      "options": [
+        {
+          "text": "\"And what do you want?\"",
+          "effects": { "yeoreum": 2, "flags": ["asked_what_she_wants"] },
+          "reply": [{ "mode": "narration", "text": "She looks at him for a long time. Nobody has asked her that in a while." }],
+          "journal": "Asked what she wants. Nobody had asked her in a while."
+        },
+        {
+          "text": "\"She must be really fast.\"",
+          "effects": { "yeoreum": 1, "gaeul": 1 },
+          "journal": "Asked about Ga-eul's swimming."
+        },
+        {
+          "text": "Speak slowly and loudly so she can read your lips.",
+          "effects": { "yeoreum": -2, "flags": ["shouted_once"] },
+          "journal": "Spoke loudly at her. Wrong move."
+        }
+      ]
+    },
+    { "if": "studying", "mode": "narration", "text": "He uses a sign he practised last night. He gets one handshape wrong, and she corrects it with her fingers on his." },
+    { "speaker": "yongjun", "mode": "signed", "text": "I don't know what I want either. I'm 24 and I deliver rice." },
+    { "speaker": "yeoreum", "mode": "signed", "text": "You deliver it well." },
+    {
+      "choice": "Before she leaves:",
+      "options": [
+        { "text": "Ask for her number.", "effects": { "yeoreum": 1, "flags": ["has_number"] }, "journal": "Got her number." },
+        { "text": "Say you'll bring lunch every day this week.", "effects": { "yeoreum": 1, "flags": ["daily_lunch"] }, "journal": "Lunch every day this week. I said it, so I'll do it." },
+        { "text": "Let her go without asking.", "journal": "Let her go without asking." }
+      ]
+    },
+    { "speaker": "yeoreum", "mode": "signed", "text": "I have a shift tonight. A convenience store in Samseon-dong. Don't come.", "verify": "SCENE: check that she works there in the film; otherwise change the reason she's there." }
   ]
 }

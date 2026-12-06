@@ -15,7 +15,7 @@ npm run build    # type-check and build to dist/
 - `GAME_SPEC.md`: the build spec. The source of truth.
 - `content/locations.json`: every filming place. Fill `sceneNotes` (template in `content/SCENE_NOTES_TEMPLATE.json`) and `filmOrder` while rewatching. `coords` get filled in milestone 3.
 - `content/characters.json`: the Who's who cards and the sprite descriptions.
-- `content/dialogue/<id>.json`: one file per playable stop. All are "Scene notes needed" placeholders until the notes exist.
+- `content/dialogue/<id>.json`: one file per playable stop. `alley`, `bench` and `store` hold the section 9 drafts (status "draft"); the rest are "Scene notes needed" placeholders. Format: lines `{speaker, mode, text, if}` and choices `{choice, options: [{text, if, effects, effectsIf, reply, journal}]}`. `if` is a flag name or `!flag`.
 - `content/dialogue/endings.json`: the three endings. `canon.beats` is a TODO for Matina's rewatch notes.
 - `content/credits.json`: credits and sources.
 - `public/photos/`: Matina's own photos only. Never AI-generated.
@@ -23,7 +23,7 @@ npm run build    # type-check and build to dist/
 ## Milestones
 
 1. [x] Scaffold, content loading, title, Who's who, credits
-2. [ ] Scene engine: dialogue, modes, choices, meters, flags, journal, save and load
+2. [x] Scene engine: dialogue, modes, choices, meters, flags, journal, save and load
 3. [ ] Leaflet map with real coordinates and scooter animation
 4. [ ] Reveal, then/now slider, gallery and Reset
 5. [ ] Endings and the epilogue card
