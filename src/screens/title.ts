@@ -1,6 +1,5 @@
 import { h } from '../dom';
 import { go } from '../router';
-import { contentSummary } from '../content';
 import type { Content } from '../types';
 
 export function titleScreen(c: Content): HTMLElement {
@@ -26,16 +25,6 @@ export function titleScreen(c: Content): HTMLElement {
       ),
       h('button', { class: 'link-btn', type: 'button', onclick: () => go('credits') }, 'Credits and sources'),
     ),
-    import.meta.env.DEV ? devNote(c) : null,
   );
 }
 
-function devNote(c: Content): HTMLElement {
-  return h(
-    'aside',
-    { class: 'dev-note' },
-    h('strong', {}, 'Dev: '),
-    contentSummary(c),
-    c.warnings.length ? h('span', { class: 'dev-warn' }, ` · ${c.warnings.length} content warnings (see console)`) : null,
-  );
-}

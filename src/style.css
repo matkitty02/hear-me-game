@@ -82,11 +82,6 @@ p { margin: 0 0 0.8em; }
 .premise { max-width: 30ch; margin: 0 auto 28px; font-size: 1.1rem; color: var(--ink-soft); }
 .menu { display: grid; gap: 14px; max-width: 320px; margin: 0 auto 12px; }
 
-.dev-note {
-  margin-top: 24px; padding: 8px 12px; font-size: 0.8rem; color: var(--ink-soft);
-  border: 1px dashed var(--line); border-radius: 8px; text-align: center;
-}
-.dev-warn { color: var(--brick); }
 
 /* Paper panels and cards */
 .paper, .card {
