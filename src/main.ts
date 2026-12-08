@@ -23,7 +23,7 @@ const screens: Record<ScreenId, (r: Route) => HTMLElement> = {
   title: () => titleScreen(content),
   who: () => whoScreen(content),
   credits: () => creditsScreen(content),
-  map: () => mapScreen(content),
+  map: (r) => mapScreen(content, r.param === 'film' ? 'film' : 'route'),
   scene: (r) => sceneScreen(content, r.param ?? ''),
   reveal: (r) => revealScreen(content, r.param ?? ''),
   gallery: () => galleryScreen(content),

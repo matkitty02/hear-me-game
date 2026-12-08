@@ -47,6 +47,8 @@ export interface Location {
   storyLink: string;
   /** Player-facing, spoiler-free line about the scene shot here. */
   filmScene: string;
+  /** Short map label for off-route filming places. */
+  label?: string;
   storyConfidence: Confidence;
   fieldwork: Fieldwork;
   sceneNotes: Record<string, unknown> | null;

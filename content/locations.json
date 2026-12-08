@@ -1,5 +1,5 @@
 {
-  "_note": "Filming locations from GAME_SPEC.md section 8.2. 'coords' are [lat, lng], geocoded from the Kakao Map result for each address on 6 Dec 2026 and calibrated against Hapjeong and City Hall stations (about 20 m accuracy). 'filmOrder' is null until Matina's rewatch gives a timestamp. 'sceneNotes' is null until Matina fills the section 8.3 template; until then the stop plays the 'Scene notes needed' placeholder. 'confidence': 'seen' = matches the film still for that address, '?' = best guess, confirm in the rewatch. filmOrder holds research sort codes (S00..S18, not timestamps): shop is S00 because it is also the start stop; huiu-445 and samseon-44 are filler rides moved to S06b/S07b to carry the parent and bus memories. 'filmScene' is the player-facing, spoiler-free one-liner shown on the map and in the gallery; storyLink and sceneNotes are working notes.",
+  "_note": "Filming locations from GAME_SPEC.md section 8.2. 'coords' are [lat, lng], geocoded from the Kakao Map result for each address on 6 Dec 2026 and calibrated against Hapjeong and City Hall stations (about 20 m accuracy). 'filmOrder' is null until Matina's rewatch gives a timestamp. 'sceneNotes' is null until Matina fills the section 8.3 template; until then the stop plays the 'Scene notes needed' placeholder. 'confidence': 'seen' = matches the film still for that address, '?' = best guess, confirm in the rewatch. filmOrder holds research sort codes (S00..S18, not timestamps): shop is S00 because it is also the start stop; huiu-445 and samseon-44 are filler rides moved to S06b/S07b to carry the parent and bus memories. 'filmScene' is the player-facing, spoiler-free one-liner shown on the map and in the gallery; storyLink and sceneNotes are working notes. 'label' is the short map label for off-route filming places.",
   "districts": [
     {
       "id": "mapo",
@@ -393,7 +393,8 @@
         ],
         "source": "research/scene-notes.draft.json (no rewatch; Matina approved, 6 Dec 2026)"
       },
-      "filmScene": "The neighbourhood rooftops at night."
+      "filmScene": "The neighbourhood rooftops at night.",
+      "label": "Night rooftops"
     },
     {
       "id": "greenworld",
@@ -526,7 +527,8 @@
         ],
         "source": "research/scene-notes.draft.json (no rewatch; Matina approved, 6 Dec 2026)"
       },
-      "filmScene": "Yong-jun takes the sisters to a club, where a loud room is the perfect place to talk in sign."
+      "filmScene": "Yong-jun takes the sisters to a club, where a loud room is the perfect place to talk in sign.",
+      "label": "The club"
     },
     {
       "id": "store",
@@ -773,7 +775,8 @@
         ],
         "source": "research/scene-notes.draft.json (no rewatch; Matina approved, 6 Dec 2026)"
       },
-      "filmScene": "A convenience store near the shop."
+      "filmScene": "A convenience store near the shop.",
+      "label": "Corner store"
     },
     {
       "id": "jaejin-shop",
@@ -818,7 +821,8 @@
         ],
         "source": "research/scene-notes.draft.json (no rewatch; Matina approved, 6 Dec 2026)"
       },
-      "filmScene": "Jae-jin's motorcycle repair shop, where Yeo-reum's scooter gets fixed."
+      "filmScene": "Jae-jin's motorcycle repair shop, where Yeo-reum's scooter gets fixed.",
+      "label": "Jae-jin's shop"
     },
     {
       "id": "pool-seobu",
@@ -865,7 +869,8 @@
         ],
         "source": "research/scene-notes.draft.json (no rewatch; Matina approved, 6 Dec 2026)"
       },
-      "filmScene": "The pool where Yong-jun delivers lunchboxes and first sees Yeo-reum."
+      "filmScene": "The pool where Yong-jun delivers lunchboxes and first sees Yeo-reum.",
+      "label": "First meeting"
     },
     {
       "id": "sahmyook",
@@ -908,7 +913,8 @@
         ],
         "source": "research/scene-notes.draft.json (no rewatch; Matina approved, 6 Dec 2026)"
       },
-      "filmScene": "Yong-jun and Yeo-reum on a bench outside a sports centre, with lunch."
+      "filmScene": "Yong-jun and Yeo-reum on a bench outside a sports centre, with lunch.",
+      "label": "Lunch on a bench"
     },
     {
       "id": "sign-center",
@@ -949,7 +955,8 @@
         ],
         "source": "research/scene-notes.draft.json (no rewatch; Matina approved, 6 Dec 2026)"
       },
-      "filmScene": "Yeo-reum's international sign language class."
+      "filmScene": "Yeo-reum's international sign language class.",
+      "label": "Sign class"
     },
     {
       "id": "bus",
@@ -993,7 +1000,8 @@
         ],
         "source": "research/scene-notes.draft.json (no rewatch; Matina approved, 6 Dec 2026)"
       },
-      "filmScene": "The three sign to each other on a packed bus."
+      "filmScene": "The three sign to each other on a packed bus.",
+      "label": "The bus"
     },
     {
       "id": "pool-munhak",
@@ -1036,7 +1044,8 @@
         ],
         "source": "research/scene-notes.draft.json (no rewatch; Matina approved, 6 Dec 2026)"
       },
-      "filmScene": "Ga-eul races at a swim meet."
+      "filmScene": "Ga-eul races at a swim meet.",
+      "label": "Swim meet"
     },
     {
       "id": "pool-dowon",
@@ -1083,7 +1092,8 @@
         ],
         "source": "research/scene-notes.draft.json (no rewatch; Matina approved, 6 Dec 2026)"
       },
-      "filmScene": "Ga-eul's training pool."
+      "filmScene": "Ga-eul's training pool.",
+      "label": "Ga-eul's pool"
     },
     {
       "id": "saetgol",
@@ -1124,7 +1134,8 @@
         ],
         "source": "research/scene-notes.draft.json (no rewatch; Matina approved, 6 Dec 2026)"
       },
-      "filmScene": "The sisters ride together on the mint scooter."
+      "filmScene": "The sisters ride together on the mint scooter.",
+      "label": "Sisters ride"
     },
     {
       "id": "dasan",
@@ -1166,7 +1177,8 @@
         ],
         "source": "research/scene-notes.draft.json (no rewatch; Matina approved, 6 Dec 2026)"
       },
-      "filmScene": "Yong-jun and Yeo-reum walk the riverside on a date."
+      "filmScene": "Yong-jun and Yeo-reum walk the riverside on a date.",
+      "label": "The date"
     },
     {
       "id": "hospital",
@@ -1214,7 +1226,8 @@
         ],
         "source": "research/scene-notes.draft.json (no rewatch; Matina approved, 6 Dec 2026)"
       },
-      "filmScene": "Ga-eul in hospital, after a fire."
+      "filmScene": "Ga-eul in hospital, after a fire.",
+      "label": "Hospital"
     },
     {
       "id": "pension",
@@ -1258,7 +1271,8 @@
         ],
         "source": "research/scene-notes.draft.json (no rewatch; Matina approved, 6 Dec 2026)"
       },
-      "filmScene": "Yeo-reum visits her parents at their guesthouse."
+      "filmScene": "Yeo-reum visits her parents at their guesthouse.",
+      "label": "Parents' guesthouse"
     }
   ]
 }
