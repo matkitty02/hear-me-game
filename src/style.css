@@ -338,7 +338,6 @@ p { margin: 0 0 0.8em; }
 .map-key li { display: flex; align-items: center; gap: 6px; }
 .key-dot { display: inline-block; width: 14px; height: 14px; border-radius: 50%; border: 2px solid var(--ink); animation: none; }
 .key-dot.pin-film { border: 1.5px solid #fff; box-shadow: 0 0 0 1px var(--aqua); }
-.key-bubble { display: inline-grid; place-items: center; width: 20px; height: 20px; border-radius: 50%; font: 700 0.7rem var(--serif); font-style: normal; background: var(--sky); color: var(--ink); border: 2px solid #fff; box-shadow: 0 0 0 1.5px var(--sky-deep); }
 
 .leaflet-tooltip.pin-label {
   padding: 2px 8px; border-radius: 999px; border: 0; background: rgba(255, 255, 255, 0.92); color: #1f6f80;

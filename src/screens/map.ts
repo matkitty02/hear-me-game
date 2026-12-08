@@ -184,7 +184,6 @@ function legend(tab: 'route' | 'film'): HTMLElement {
     ...(tab === 'route'
       ? [item('next', 'Next stop'), item('done', 'Delivered'), item('locked', 'Later stops')]
       : [item('film', 'Filming place: tap a pin or a name below')]),
-    h('li', {}, h('i', { class: 'key-bubble' }, '3'), 'Pins close together: tap to zoom in'),
   );
 }
 
