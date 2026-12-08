@@ -18,7 +18,8 @@
   "made": [
     "Game: Matina Asgari",
     "Photos: Matina Asgari",
-    "Sketches generated from my photos with the OpenAI Images API"
+    "Sketches generated from my photos with the OpenAI Images API",
+    "Coded with the help of Claude Code"
   ],
   "map": "Map data © OpenStreetMap contributors. Map display with Leaflet.",
   "locationSource": [
@@ -109,5 +110,5 @@
       "url": "https://www.youtube.com/watch?v=mGhUIExGY4Y"
     }
   ],
-  "note": "Dialogue is written in our own words. No film stills, script text or actors' likenesses are used in the game."
+  "note": "Dialogue is original, written for this game. No film stills, script text or actors' likenesses are used in the game."
 }

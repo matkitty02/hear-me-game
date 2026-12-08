@@ -1,5 +1,5 @@
 // The delivery map: real coordinates on OpenStreetMap.
-// Two tabs: "Delivery route" (the 15 stops, played in story order) and "Film places" (the other filming
+// Two tabs: "Delivery route" (the 15 stops, played in story order) and "Other filming places" (the other filming
 // places, with a list). Nearby pins merge into numbered bubbles (Leaflet.markercluster); the next stop never does.
 import L from 'leaflet';
 import 'leaflet/dist/leaflet.css';
@@ -14,7 +14,6 @@ import { backButton } from './common';
 import type { Content, Location } from '../types';
 
 const RIDE_MS = 1600;
-const TIP_KEY = 'hearme-tip-film-places';
 
 type Status = 'done' | 'next' | 'locked' | 'film';
 
@@ -40,7 +39,7 @@ export function mapScreen(c: Content, tab: 'route' | 'film'): HTMLElement {
     'main',
     { class: 'screen screen-map' },
     h('div', { class: 'topbar' }, backButton(), h('span', { class: 'place' }, `${done.length} of ${stops.length} delivered`), notebookButton(c)),
-    h('nav', { class: 'tabs' }, tabBtn('route', 'Delivery route'), tabBtn('film', `Film places (${films.length})`)),
+    h('nav', { class: 'tabs' }, tabBtn('route', 'Delivery route'), tabBtn('film', 'Other filming places')),
     mapEl,
     legend(tab),
     below,
@@ -82,7 +81,6 @@ export function mapScreen(c: Content, tab: 'route' | 'film'): HTMLElement {
       stops.forEach((l, n) => {
         if (l.coords) pin(l, state.completed.includes(l.id) ? 'done' : l === next ? 'next' : 'locked', n);
       });
-      films.forEach((l) => pin(l, 'film', 0));
       const path = done.filter((s) => s.coords).map((s) => s.coords!);
       if (path.length > 1) L.polyline(path, { color: '#d9707f', weight: 3, dashArray: '6 8' }).addTo(m);
       scooter = L.marker(here.coords!, {
@@ -149,7 +147,6 @@ export function mapScreen(c: Content, tab: 'route' | 'film'): HTMLElement {
   } else if (next) {
     below.classList.add('map-card');
     below.append(
-      ...filmTip(),
       h('p', { class: 'map-card-label' }, `Stop ${stops.indexOf(next) + 1} · ${districtName(c, next)}`),
       h('h2', {}, next.name),
       h('p', { class: 'small' }, next.address),
@@ -185,22 +182,10 @@ function legend(tab: 'route' | 'film'): HTMLElement {
     'ul',
     { class: 'map-key' },
     ...(tab === 'route'
-      ? [item('next', 'Next stop'), item('done', 'Delivered'), item('locked', 'Later stops'), item('film', 'Other filming places')]
+      ? [item('next', 'Next stop'), item('done', 'Delivered'), item('locked', 'Later stops')]
       : [item('film', 'Filming place: tap a pin or a name below')]),
     h('li', {}, h('i', { class: 'key-bubble' }, '3'), 'Pins close together: tap to zoom in'),
   );
-}
-
-// A one-time tip on the first visit, pointing at the blue pins and the Film places tab.
-function filmTip(): HTMLElement[] {
-  let seen = true;
-  try {
-    seen = localStorage.getItem(TIP_KEY) === '1';
-    localStorage.setItem(TIP_KEY, '1');
-  } catch {
-    /* no storage: skip the tip */
-  }
-  return seen ? [] : [h('p', { class: 'film-tip' }, 'Tip: the small blue pins are other places from the film. Tap one, or open the Film places tab.')];
 }
 
 function districtName(c: Content, l: Location): string {

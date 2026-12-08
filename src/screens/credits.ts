@@ -1,5 +1,6 @@
 import { h } from '../dom';
 import { backButton } from './common';
+import { confirmReset } from '../ui';
 import type { Content, LinkRef } from '../types';
 
 export function creditsScreen(c: Content): HTMLElement {
@@ -27,6 +28,7 @@ export function creditsScreen(c: Content): HTMLElement {
     ),
     h('section', { class: 'paper' }, h('h3', {}, 'Filming locations'), links(c.credits.locationSource)),
     h('section', { class: 'paper' }, h('h3', {}, 'Story research'), links(c.credits.storySources)),
+    h('button', { class: 'btn btn-danger', type: 'button', onclick: confirmReset }, 'Reset the game'),
   );
 }
 
