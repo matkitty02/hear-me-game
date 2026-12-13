@@ -422,7 +422,9 @@
       "storyConfidence": "?",
       "fieldwork": {
         "visited": null,
-        "photos": [],
+        "photos": [
+          "greenworld-1.jpg"
+        ],
         "changedSinceFilming": "",
         "note": ""
       },
@@ -558,7 +560,9 @@
       "storyConfidence": "?",
       "fieldwork": {
         "visited": null,
-        "photos": [],
+        "photos": [
+          "store-1.jpg"
+        ],
         "changedSinceFilming": "",
         "note": ""
       },
