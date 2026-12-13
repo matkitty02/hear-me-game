@@ -10,6 +10,7 @@ import { go, onLeave } from '../router';
 import { state, save, selectEnding } from '../game';
 import { storyStops, nextStop } from '../content';
 import { notebookButton } from '../ui';
+import { sfx } from '../audio';
 import { backButton } from './common';
 import type { Content, Location } from '../types';
 
@@ -100,6 +101,7 @@ export function mapScreen(c: Content, tab: 'route' | 'film'): HTMLElement {
 
   function ride(m: L.Map, from: Location, to: Location) {
     m.closePopup();
+    sfx('scooter');
     const a = L.latLng(from.coords!), b = L.latLng(to.coords!);
     m.fitBounds(L.latLngBounds([a, b]), { padding: [60, 60], maxZoom: 16 });
     L.polyline([a, b], { color: '#3f8f74', weight: 3, dashArray: '6 8' }).addTo(m);

@@ -206,6 +206,7 @@ p { margin: 0 0 0.8em; }
   font-size: 0.75rem; padding: 1px 10px; border-radius: 999px;
   background: #eef3f8; color: var(--ink-soft); border: 1px solid var(--line);
 }
+.mode[hidden] { display: none; }
 .mode[data-mode='signed'] { background: #e7f4ee; color: var(--mint-deep); border-color: var(--mint); }
 .mode[data-mode='spoken'] { background: #fdecef; color: var(--pink-deep); border-color: var(--pink); }
 .mode[data-mode='silent'] { background: #e6f5f8; color: #2b8396; border-color: var(--aqua); }

@@ -69,6 +69,7 @@ export function createStage(c: Content) {
     speaker.textContent = who ? speakerName(c, who) : '';
     speaker.hidden = !who;
     mode.textContent = label;
+    mode.hidden = !label;
     mode.dataset.mode = m;
     box.dataset.mode = m;
     text.textContent = t;
@@ -85,7 +86,7 @@ export function createStage(c: Content) {
   }
 
   function showChoice(prompt: string, options: string[], onPick: (n: number) => void) {
-    setBox(null, 'choice', 'your choice', prompt);
+    setBox(null, 'choice', '', prompt);
     setSound(false);
     actions.replaceChildren(
       h(
