@@ -24,16 +24,15 @@ export function galleryScreen(c: Content): HTMLElement {
 function item(l: Location): HTMLElement {
   const photo = photoUrl(l);
   const then = stillUrls(l.id)[0] ?? sketchUrl(l.id);
-  const img = (src: string | null, alt: string, label: string) =>
-    src ? h('img', { src, alt, loading: 'lazy' }) : h('div', { class: 'img-slot' }, label);
+  const img = (src: string | null, alt: string) => (src ? h('img', { src, alt, loading: 'lazy' }) : null);
   return h(
     'article',
     { class: 'card gallery-item' },
     h(
       'div',
-      { class: 'gallery-imgs' },
-      img(then, `${l.name} in the film`, 'Film still coming'),
-      img(photo, `${l.name} today`, 'Photo coming'),
+      { class: `gallery-imgs${photo ? '' : ' gallery-imgs-one'}` },
+      img(then, `${l.name} in the film`),
+      img(photo, `${l.name} today`),
     ),
     h('h3', {}, l.name),
     h('p', { class: 'small' }, l.address),
