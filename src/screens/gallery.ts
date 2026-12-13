@@ -6,17 +6,12 @@ import type { Content, Location } from '../types';
 
 export function galleryScreen(c: Content): HTMLElement {
   const places = storyStops(c);
-  const withPhotos = places.filter((l) => photoUrl(l)).length;
   return h(
     'main',
     { class: 'screen screen-gallery' },
     backButton(),
     h('h2', {}, 'Gallery'),
-    h(
-      'p',
-      { class: 'lede' },
-      `The filming places, then and now: a still from the film, and a photo taken on site by Matina Asgari (${withPhotos} of ${places.length}).`,
-    ),
+    h('p', { class: 'lede' }, 'The filming places, then and now: a still from the film, and a photo taken on site by Matina Asgari.'),
     h('section', { class: 'gallery' }, ...places.map((l) => item(l))),
   );
 }
