@@ -141,7 +141,7 @@ export function levels(n: number): number[] {
 export const isMuted = () => muted;
 
 // Short interface sounds (the scooter on rides). They go straight to the master volume, so the mute button silences them too.
-const SFX_GAIN = { scooter: 0.25 }; // the scooter stays quiet
+const SFX_GAIN = { scooter: 0.5 }; // the file is normalised to the same loudness as the recordings, so this equals their street level
 export function sfx(name: keyof typeof SFX_GAIN): void {
   if (!ctx || muted) return;
   load(name)
