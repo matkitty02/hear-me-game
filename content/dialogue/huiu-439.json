@@ -33,21 +33,24 @@
             "yeoreum": 1,
             "gaeul": 2
           },
-          "journal": "Agreed with Ga-eul."
+          "journal": "Agreed with Ga-eul.",
+          "reaction": "Yeo-reum almost laughs."
         },
         {
           "text": "\"I'm sorry. I thought I understood your life. I didn't.\"",
           "effects": {
             "yeoreum": 2
           },
-          "journal": "Apologised to her on the corner."
+          "journal": "Apologised to her on the corner.",
+          "reaction": "Yeo-reum looks at your hands for a long time."
         },
         {
           "text": "\"Why now?\"",
           "effects": {
             "yeoreum": -1
           },
-          "journal": "Asked her why now."
+          "journal": "Asked her why now.",
+          "reaction": "Yeo-reum's face closes a little."
         }
       ]
     },
@@ -79,7 +82,8 @@
               "invited_to_shop"
             ]
           },
-          "journal": "Invited her to the shop."
+          "journal": "Invited her to the shop.",
+          "reaction": "Yeo-reum's \"maybe\" looks a lot like a yes."
         },
         {
           "text": "\"Take all the time you need.\"",

@@ -23,7 +23,8 @@
           "effects": {
             "yeoreum": 2
           },
-          "journal": "Texted her \"Look up.\" She did."
+          "journal": "Texted her \"Look up.\" She did.",
+          "reaction": "Yeo-reum laughs at her phone before she looks up."
         },
         {
           "text": "Hold up the lunchbox and wave it.",
@@ -43,7 +44,8 @@
               "text": "A couple of customers turn to look. She keeps eating, then finally notices him waving."
             }
           ],
-          "journal": "Knocked and called her name through the glass."
+          "journal": "Knocked and called her name through the glass.",
+          "reaction": "Yeo-reum hides behind her kimbap. Everyone saw."
         }
       ]
     },
@@ -124,11 +126,13 @@
               "daily_lunch"
             ]
           },
-          "journal": "On the lid: \"Tomorrow, same time.\""
+          "journal": "On the lid: \"Tomorrow, same time.\"",
+          "reaction": "Yeo-reum reads it twice. That's a promise now."
         },
         {
           "text": "Leave it blank.",
-          "journal": "Left the lid blank."
+          "journal": "Left the lid blank.",
+          "reaction": "Yeo-reum turns the lid over, looking for words that aren't there."
         }
       ]
     },

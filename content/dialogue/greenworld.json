@@ -36,7 +36,8 @@
               "text": "And you did. Good. Took you long enough."
             }
           ],
-          "journal": "Answered Ga-eul myself. She remembered the pool."
+          "journal": "Answered Ga-eul myself. She remembered the pool.",
+          "reaction": "Ga-eul gives you a thumbs up behind her sister's back."
         },
         {
           "text": "Turn to Yeo-reum and let her explain.",
@@ -50,7 +51,8 @@
               "text": "He can talk to me, you know. He has hands."
             }
           ],
-          "journal": "Let Yeo-reum answer for me. Ga-eul noticed."
+          "journal": "Let Yeo-reum answer for me. Ga-eul noticed.",
+          "reaction": "Ga-eul crosses her arms. Point taken."
         },
         {
           "text": "Hand her a lunchbox.",
@@ -83,7 +85,8 @@
               "club_idea"
             ]
           },
-          "journal": "Suggested a club. Ga-eul approved."
+          "journal": "Suggested a club. Ga-eul approved.",
+          "reaction": "Ga-eul is already planning her outfit."
         },
         {
           "text": "\"A quiet cafe, so we can talk.\"",
@@ -97,7 +100,8 @@
               "text": "Quiet? For who?"
             }
           ],
-          "journal": "Suggested a quiet cafe. Ga-eul rolled her eyes."
+          "journal": "Suggested a quiet cafe. Ga-eul rolled her eyes.",
+          "reaction": "Ga-eul signs \"boring\" at her sister."
         },
         {
           "text": "\"Wherever Ga-eul wants.\"",

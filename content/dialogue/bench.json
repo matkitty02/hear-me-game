@@ -38,7 +38,8 @@
               "text": "Friend. That's a strange price. ...All right. Deal."
             }
           ],
-          "journal": "Asked her to be my friend instead of paying."
+          "journal": "Asked her to be my friend instead of paying.",
+          "reaction": "Yeo-reum is still smiling when she looks away."
         },
         {
           "text": "\"Buy me a coffee and we're even.\"",
@@ -65,7 +66,8 @@
               "text": "It wasn't nothing. I'll pay you back. I always do."
             }
           ],
-          "journal": "Told her it was nothing. She didn't like that."
+          "journal": "Told her it was nothing. She didn't like that.",
+          "reaction": "Yeo-reum hates owing anyone. Now she owes you."
         }
       ]
     },
@@ -96,7 +98,8 @@
               "text": "Her hands stop. She looks at him for a long time, as if nobody has asked her that in years."
             }
           ],
-          "journal": "Asked what she wants. Nobody had asked her in a while."
+          "journal": "Asked what she wants. Nobody had asked her in a while.",
+          "reaction": "Something in Yeo-reum softens."
         },
         {
           "text": "Sign: \"She's lucky to have you.\"",
@@ -125,7 +128,8 @@
               "text": "You don't have to do that. Your signing is fine."
             }
           ],
-          "journal": "Spoke loudly at her, as if volume would help. Wrong move."
+          "journal": "Spoke loudly at her, as if volume would help. Wrong move.",
+          "reaction": "Yeo-reum's smile goes stiff. That stung a little."
         }
       ]
     },

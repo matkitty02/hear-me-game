@@ -76,6 +76,8 @@ export interface Option {
   /** Replaces `effects` when the flag is set. */
   effectsIf?: { flag: string; effects: Effects };
   reply?: Line[];
+  /** Short pop-up right after the choice. Without one: "<name> will remember that." */
+  reaction?: string;
   journal?: string;
 }
 

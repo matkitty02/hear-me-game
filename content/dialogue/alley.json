@@ -20,7 +20,8 @@
             "yeoreum": 1,
             "gaeul": 1
           },
-          "journal": "Signed hello in the alley. Ga-eul waved back."
+          "journal": "Signed hello in the alley. Ga-eul waved back.",
+          "reaction": "Ga-eul waves back with her whole arm."
         },
         {
           "text": "Just wave.",
@@ -31,7 +32,8 @@
           "effects": {
             "gaeul": -1
           },
-          "journal": "Pretended I didn't see them. Stupid."
+          "journal": "Pretended I didn't see them. Stupid.",
+          "reaction": "Ga-eul noticed. Her wave stops halfway."
         }
       ]
     }

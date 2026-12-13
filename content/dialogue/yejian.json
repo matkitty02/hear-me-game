@@ -45,14 +45,16 @@
             "yeoreum": 1,
             "gaeul": 1
           },
-          "journal": "Joked about Ga-eul's 'long way'."
+          "journal": "Joked about Ga-eul's 'long way'.",
+          "reaction": "Yeo-reum tries not to laugh, and fails."
         },
         {
           "text": "Say nothing. Just walk.",
           "effects": {
             "yeoreum": 1
           },
-          "journal": "Walked with her without saying anything."
+          "journal": "Walked with her without saying anything.",
+          "reaction": "Yeo-reum walks a little closer."
         }
       ]
     },
@@ -114,7 +116,8 @@
         },
         {
           "text": "Send \"the sea\".",
-          "journal": "Answered \"the sea\"."
+          "journal": "Answered \"the sea\".",
+          "reaction": "A good answer. Maybe a safe one."
         }
       ]
     }

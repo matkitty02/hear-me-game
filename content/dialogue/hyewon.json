@@ -31,7 +31,8 @@
               "washed_scooter"
             ]
           },
-          "journal": "Washed her scooter by hand."
+          "journal": "Washed her scooter by hand.",
+          "reaction": "The scooter has never looked this mint."
         },
         {
           "text": "Tell Jae-jin to mind his own business.",
@@ -42,7 +43,8 @@
           "effects": {
             "gaeul": 1
           },
-          "journal": "Jae-jin wants to meet the sisters."
+          "journal": "Jae-jin wants to meet the sisters.",
+          "reaction": "Jae-jin is already fixing his hair."
         }
       ]
     }

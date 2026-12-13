@@ -5,7 +5,7 @@ import { photoUrl } from '../content';
 import { createStage } from '../dialogueBox';
 import { notebookButton, toast } from '../ui';
 import { backButton } from './common';
-import type { Content, Line } from '../types';
+import type { Content, Effects, Line } from '../types';
 
 export function sceneScreen(c: Content, id: string): HTMLElement {
   // main.ts only routes here for the next stop on the route, so both exist.
@@ -45,7 +45,10 @@ export function sceneScreen(c: Content, id: string): HTMLElement {
       options.map((o) => o.text),
       (n) => {
         const o = options[n];
-        applyEffects(effectsOf(o));
+        const fx = effectsOf(o);
+        applyEffects(fx);
+        const text = o.reaction ?? rememberLine(fx);
+        if (text) toast(text);
         addJournal(id, o.journal ?? o.text);
         state.current!.beat = i + 1;
         save();
@@ -59,7 +62,6 @@ export function sceneScreen(c: Content, id: string): HTMLElement {
     state.completed.push(id);
     state.current = null;
     save();
-    if (beats.some(isChoice)) toast("She'll remember that.");
     // The reveal needs Matina's photo; without one, go straight back to the map.
     go(photoUrl(loc) ? 'reveal' : 'map', photoUrl(loc) ? id : undefined);
   }
@@ -72,4 +74,12 @@ export function sceneScreen(c: Content, id: string): HTMLElement {
     ui.stage,
     ui.box,
   );
+}
+
+/** Fallback reaction: whoever the choice moved most will remember it. */
+function rememberLine(fx: Effects): string | null {
+  const y = Math.abs(fx.yeoreum ?? 0);
+  const g = Math.abs(fx.gaeul ?? 0);
+  if (!y && !g) return null;
+  return `${g > y ? 'Ga-eul' : 'Yeo-reum'} will remember that.`;
 }
