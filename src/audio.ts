@@ -20,6 +20,14 @@ const DEFAULT_CLIP = 'hapjeong-1';
 // Each recording has two cuts; one is picked at random each time a place's sound starts, for variety.
 const pick = (clip: string) => (Math.random() < 0.5 ? clip : `${clip}-b`);
 
+// About half the time the clip also plays backwards, for more variety.
+function maybeReverse(buf: AudioBuffer): AudioBuffer {
+  if (Math.random() < 0.5) return buf;
+  const out = new AudioBuffer({ length: buf.length, numberOfChannels: buf.numberOfChannels, sampleRate: buf.sampleRate });
+  for (let ch = 0; ch < buf.numberOfChannels; ch++) out.copyToChannel(buf.getChannelData(ch).slice().reverse(), ch);
+  return out;
+}
+
 // How each sound level is heard: volume, low-pass cutoff (Hz) and pitch shift (cents).
 type Tone = { gain: number; cutoff: number; detune: number };
 const TONES: Record<Sound | 'map', Tone> = {
@@ -81,7 +89,7 @@ async function apply(): Promise<void> {
     const buf = await load(pick(target.clip)).catch(() => null);
     if (!buf || want !== target || current) return; // failed, or the player moved on while it loaded
     const src = ctx.createBufferSource();
-    src.buffer = buf;
+    src.buffer = maybeReverse(buf);
     src.loop = true;
     const gain = ctx.createGain();
     gain.gain.value = 0;
