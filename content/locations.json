@@ -51,7 +51,9 @@
       "storyConfidence": "?",
       "fieldwork": {
         "visited": null,
-        "photos": [],
+        "photos": [
+          "alley-1.jpg"
+        ],
         "changedSinceFilming": "",
         "note": ""
       },
@@ -177,7 +179,9 @@
       "storyConfidence": "?",
       "fieldwork": {
         "visited": null,
-        "photos": [],
+        "photos": [
+          "huiu-445-1.jpg"
+        ],
         "changedSinceFilming": "",
         "note": ""
       },
@@ -459,7 +463,9 @@
       "storyConfidence": "seen",
       "fieldwork": {
         "visited": null,
-        "photos": [],
+        "photos": [
+          "yeonnam-1.jpg"
+        ],
         "changedSinceFilming": "",
         "note": ""
       },
