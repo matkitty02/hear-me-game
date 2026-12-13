@@ -258,7 +258,9 @@
       "storyConfidence": "seen",
       "fieldwork": {
         "visited": null,
-        "photos": [],
+        "photos": [
+          "huiu-456-1.jpg"
+        ],
         "changedSinceFilming": "",
         "note": ""
       },
@@ -298,7 +300,9 @@
       "storyConfidence": "?",
       "fieldwork": {
         "visited": null,
-        "photos": [],
+        "photos": [
+          "hyewon-1.jpg"
+        ],
         "changedSinceFilming": "",
         "note": ""
       },
@@ -336,7 +340,9 @@
       "storyConfidence": "?",
       "fieldwork": {
         "visited": null,
-        "photos": [],
+        "photos": [
+          "hyewon-1.jpg"
+        ],
         "changedSinceFilming": "",
         "note": ""
       },
