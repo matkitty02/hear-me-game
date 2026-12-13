@@ -136,8 +136,8 @@ export function levels(n: number): number[] {
 
 export const isMuted = () => muted;
 
-// Short interface sounds (button click, scooter). They go straight to the master volume, so the mute button silences them too.
-const SFX_GAIN = { click: 0.3, scooter: 0.25 }; // the scooter stays quiet
+// Short interface sounds (the scooter on rides). They go straight to the master volume, so the mute button silences them too.
+const SFX_GAIN = { scooter: 0.25 }; // the scooter stays quiet
 export function sfx(name: keyof typeof SFX_GAIN): void {
   if (!ctx || muted) return;
   load(name)
@@ -151,12 +151,6 @@ export function sfx(name: keyof typeof SFX_GAIN): void {
     })
     .catch(() => {});
 }
-
-// Every button and button-like link clicks softly (the mute button itself stays silent).
-document.addEventListener('click', (e) => {
-  const el = (e.target as Element).closest('button, a.btn');
-  if (el && !el.classList.contains('mute')) sfx('click');
-});
 
 /** Small speaker button, fixed in the corner on every screen. */
 export function muteButton(): HTMLButtonElement {
