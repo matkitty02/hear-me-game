@@ -55,14 +55,18 @@ function load(clip: string): Promise<AudioBuffer> {
       clip,
       fetch(`${BASE}audio/${clip}.mp3`)
         .then((r) => r.arrayBuffer())
-        .then((b) => ctx!.decodeAudioData(b)),
+        .then((b) => ctx!.decodeAudioData(b))
+        .catch((e) => {
+          buffers.delete(clip); // allow a retry on the next visit
+          throw e;
+        }),
     );
   }
   return buffers.get(clip)!;
 }
 
 function start(): void {
-  if (ctx) return void ctx.resume();
+  if (ctx) return void (ctx.state !== 'running' && ctx.resume());
   ctx = new AudioContext();
   filter = ctx.createBiquadFilter();
   filter.type = 'lowpass';
@@ -171,5 +175,11 @@ export function muteButton(): HTMLButtonElement {
   return btn;
 }
 
-// The first tap or key anywhere unlocks sound.
-for (const ev of ['pointerdown', 'keydown']) window.addEventListener(ev, start, { once: true, capture: true });
+// Taps and keys unlock sound. iPhones only allow it on touchend/click (not pointerdown), so listen to all of them
+// and keep trying until the audio context is really running.
+const UNLOCK = ['pointerdown', 'touchend', 'click', 'keydown'];
+function unlock(): void {
+  start();
+  if (ctx?.state === 'running') for (const ev of UNLOCK) window.removeEventListener(ev, unlock, true);
+}
+for (const ev of UNLOCK) window.addEventListener(ev, unlock, true);
