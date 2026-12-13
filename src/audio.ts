@@ -34,7 +34,7 @@ const TONES: Record<Sound, Tone> = {
   street: { gain: 0.5, cutoff: 12000, detune: 0 },
   quiet: { gain: 0.3, cutoff: 2500, detune: -100 },
   muffled: { gain: 0.3, cutoff: 600, detune: -400 },
-  silence: { gain: 0.06, cutoff: 220, detune: -900 }, // Ga-eul's moments: the world sinks away
+  silence: { gain: 0.03, cutoff: 220, detune: -900 }, // Ga-eul's moments: the world sinks away
 };
 
 const FADE = 1.5; // seconds, crossfade between recordings
@@ -43,6 +43,7 @@ const GLIDE = 0.8; // seconds, tone changes within a place
 let ctx: AudioContext | null = null;
 let master: GainNode;
 let filter: BiquadFilterNode;
+let analyser: AnalyserNode;
 let current: { clip: string; src: AudioBufferSourceNode; gain: GainNode } | null = null;
 let want: { clip: string; tone: Tone } | null = null;
 let muted = localStorage.getItem(MUTE_KEY) === '1';
@@ -67,7 +68,12 @@ function start(): void {
   filter.type = 'lowpass';
   master = ctx.createGain();
   master.gain.value = muted ? 0 : 1;
-  filter.connect(master).connect(ctx.destination);
+  analyser = ctx.createAnalyser();
+  analyser.fftSize = 256;
+  analyser.minDecibels = -75;
+  analyser.maxDecibels = -30;
+  analyser.smoothingTimeConstant = 0.85;
+  filter.connect(master).connect(analyser).connect(ctx.destination);
   apply();
 }
 
@@ -114,6 +120,21 @@ export function ambientOff(): void {
   want = null;
   apply();
 }
+
+/** What is actually coming out of the speakers, as `n` bands from low to high, each 0..1 (all 0 when silent or muted). */
+export function levels(n: number): number[] {
+  if (!ctx || ctx.state !== 'running') return Array(n).fill(0);
+  const data = new Uint8Array(analyser.frequencyBinCount);
+  analyser.getByteFrequencyData(data);
+  // Bands spread on a log scale (most of what we hear is in the low bins).
+  const edges = Array.from({ length: n + 1 }, (_, i) => Math.round(Math.pow(data.length / 2, i / n)));
+  return Array.from({ length: n }, (_, i) => {
+    const band = data.subarray(edges[i], Math.max(edges[i + 1], edges[i] + 1));
+    return band.reduce((a, b) => a + b, 0) / band.length / 255;
+  });
+}
+
+export const isMuted = () => muted;
 
 /** Small speaker button, fixed in the corner on every screen. */
 export function muteButton(): HTMLButtonElement {

@@ -1,7 +1,7 @@
 // The stage (sketch, sprite, sound indicator) and the dialogue box. Used by scenes and endings.
 import { h } from './dom';
 import { speakerName, sketchUrl, spriteUrl } from './content';
-import { ambient } from './audio';
+import { ambient, levels, isMuted } from './audio';
 import type { Content, Line, Mode, Sound } from './types';
 
 const MODE_LABEL: Record<Mode, string> = {
@@ -12,13 +12,11 @@ const MODE_LABEL: Record<Mode, string> = {
   silent: 'no sound',
 };
 
-const SOUND_LEVEL: Record<Sound, number> = { street: 4, quiet: 2, muffled: 1, silence: 0 };
-
 export function createStage(c: Content) {
   const bg = h('img', { class: 'stage-bg', alt: '' });
   const name = h('span', { class: 'stage-name' });
   const sprite = h('img', { class: 'stage-sprite', alt: '' });
-  const bars = h('span', { class: 'sound-bars', 'aria-hidden': 'true' }, h('i'), h('i'), h('i'), h('i'));
+  const bars = h('span', { class: 'sound-bars', 'aria-hidden': 'true' }, h('i'), h('i'), h('i'), h('i'), h('i'));
   const soundLabel = h('span', { class: 'sound-label' });
   const sound = h('div', { class: 'sound' }, bars, soundLabel);
   const stage = h('div', { class: 'stage' }, bg, name, sprite, sound);
@@ -42,13 +40,30 @@ export function createStage(c: Content) {
     placeId = id;
   }
 
-  // The sound indicator goes flat, and the ambient sound sinks away, whenever Ga-eul is the focus.
+  // The ambient sound sinks away whenever Ga-eul is the focus; the label says which level is playing.
+  let level: Sound = 'quiet';
   function setSound(focusGaeul: boolean) {
-    sound.dataset.level = String(focusGaeul ? 0 : SOUND_LEVEL[placeSound]);
-    soundLabel.textContent = focusGaeul ? 'silence' : placeSound;
-    sound.setAttribute('aria-label', `Sound: ${soundLabel.textContent}`);
-    ambient(placeId, focusGaeul ? 'silence' : placeSound);
+    level = focusGaeul ? 'silence' : placeSound;
+    sound.dataset.level = level;
+    ambient(placeId, level);
   }
+
+  // The bars are a live meter of what is coming out of the speakers, so they always match what you hear.
+  const barEls = [...bars.children] as HTMLElement[];
+  let shown = false;
+  function meter() {
+    if (sound.isConnected) shown = true;
+    else if (shown) return; // the screen was left: stop
+    const off = isMuted();
+    const label = off ? 'sound off' : level;
+    if (soundLabel.textContent !== label) {
+      soundLabel.textContent = label;
+      sound.setAttribute('aria-label', `Sound: ${label}`);
+    }
+    levels(barEls.length).forEach((v, i) => (barEls[i].style.height = `${Math.round(3 + v * 25)}px`));
+    requestAnimationFrame(meter);
+  }
+  requestAnimationFrame(meter);
 
   function setBox(who: string | null, m: Mode | 'choice', label: string, t: string) {
     speaker.textContent = who ? speakerName(c, who) : '';
@@ -71,6 +86,7 @@ export function createStage(c: Content) {
 
   function showChoice(prompt: string, options: string[], onPick: (n: number) => void) {
     setBox(null, 'choice', 'your choice', prompt);
+    setSound(false);
     actions.replaceChildren(
       h(
         'div',
