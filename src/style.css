@@ -366,3 +366,11 @@ p { margin: 0 0 0.8em; }
 .film-name { font: 700 0.95rem var(--serif); }
 .film-scene { font-size: 0.9rem; color: var(--ink-soft); }
 .popup .film-label { display: block; }
+
+/* ---------- Sound on/off ---------- */
+.mute {
+  position: fixed; left: 12px; bottom: max(12px, env(safe-area-inset-bottom)); z-index: 25;
+  width: 40px; height: 40px; border-radius: 50%; border: 1.5px solid var(--ink);
+  background: var(--paper-2); font-size: 1.1rem; line-height: 1; cursor: pointer;
+  box-shadow: 0 3px 10px rgba(42, 52, 69, 0.15);
+}

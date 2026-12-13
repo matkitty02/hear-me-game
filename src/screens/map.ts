@@ -10,6 +10,7 @@ import { go, onLeave } from '../router';
 import { state, save, selectEnding } from '../game';
 import { storyStops, nextStop } from '../content';
 import { notebookButton } from '../ui';
+import { ambient, ambientOff } from '../audio';
 import { backButton } from './common';
 import type { Content, Location } from '../types';
 
@@ -25,6 +26,8 @@ export function mapScreen(c: Content, tab: 'route' | 'film'): HTMLElement {
   const next = nextStop(c, state.completed);
   const done = stops.filter((s) => state.completed.includes(s.id));
   const here = done[done.length - 1] ?? stops[0];
+  if (next) ambient(next.id, 'map');
+  else ambientOff();
 
   const mapEl = h('div', { class: 'map' });
   const below = h('section', { class: 'map-below' });

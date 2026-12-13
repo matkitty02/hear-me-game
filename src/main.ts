@@ -11,6 +11,7 @@ import { revealScreen } from './screens/reveal';
 import { galleryScreen } from './screens/gallery';
 import { endingScreen } from './screens/ending';
 import { mountDebug } from './debug';
+import { ambientOff, muteButton } from './audio';
 
 const content = loadContent();
 if (import.meta.env.DEV) {
@@ -18,6 +19,7 @@ if (import.meta.env.DEV) {
   mountDebug(content);
 }
 const app = document.getElementById('app')!;
+document.body.append(muteButton());
 
 const screens: Record<ScreenId, (r: Route) => HTMLElement> = {
   title: () => titleScreen(content),
@@ -36,6 +38,8 @@ onRouteChange((r) => {
     location.replace('#/map');
     return;
   }
+  // Screens with a place (map, scene, ending) set their own ambient sound; the rest are quiet.
+  if (!['map', 'scene', 'ending'].includes(r.screen)) ambientOff();
   app.replaceChildren(screens[r.screen](r));
   app.dataset.screen = r.screen;
   window.scrollTo(0, 0);

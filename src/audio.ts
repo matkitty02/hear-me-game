@@ -1,0 +1,129 @@
+// Ambient sound: Matina's field recordings, looped quietly under the map and the scenes.
+// Web Audio, so the filter, volume and pitch can follow the place's sound level (street / quiet / muffled)
+// and drop away when Ga-eul is the focus. Starts on the first tap (browsers block sound before that).
+import { h } from './dom';
+import type { Sound } from './types';
+
+const BASE = import.meta.env.BASE_URL;
+const MUTE_KEY = 'hear-me-muted';
+
+// Which recording plays at which stop. Anything not listed plays the default.
+const CLIPS: Record<string, string> = {
+  // Mapo, the later part of the route
+  yeonnam: 'hapjeong-2', greenworld: 'hapjeong-2', club: 'hapjeong-2', yejian: 'hapjeong-2', sulgeurida: 'hapjeong-2', 'huiu-439': 'hapjeong-2',
+  // Seongbuk
+  store: 'myeongnyun', 'samseon-2': 'myeongnyun', 'samseon-20': 'myeongnyun', 'samseon-44': 'myeongnyun',
+  // Dobong: the lunchbox shop
+  shop: 'recording-3',
+};
+const DEFAULT_CLIP = 'hapjeong-1';
+
+// How each sound level is heard: volume, low-pass cutoff (Hz) and pitch shift (cents).
+type Tone = { gain: number; cutoff: number; detune: number };
+const TONES: Record<Sound | 'map', Tone> = {
+  street: { gain: 0.5, cutoff: 12000, detune: 0 },
+  quiet: { gain: 0.3, cutoff: 2500, detune: -100 },
+  muffled: { gain: 0.3, cutoff: 600, detune: -400 },
+  silence: { gain: 0.06, cutoff: 220, detune: -900 }, // Ga-eul's moments: the world sinks away
+  map: { gain: 0.2, cutoff: 1500, detune: 0 }, // heard from the scooter, on the way there
+};
+
+const FADE = 1.5; // seconds, crossfade between recordings
+const GLIDE = 0.8; // seconds, tone changes within a place
+
+let ctx: AudioContext | null = null;
+let master: GainNode;
+let filter: BiquadFilterNode;
+let current: { clip: string; src: AudioBufferSourceNode; gain: GainNode } | null = null;
+let want: { clip: string; tone: Tone } | null = null;
+let muted = localStorage.getItem(MUTE_KEY) === '1';
+const buffers = new Map<string, Promise<AudioBuffer>>();
+
+function load(clip: string): Promise<AudioBuffer> {
+  if (!buffers.has(clip)) {
+    buffers.set(
+      clip,
+      fetch(`${BASE}audio/${clip}.mp3`)
+        .then((r) => r.arrayBuffer())
+        .then((b) => ctx!.decodeAudioData(b)),
+    );
+  }
+  return buffers.get(clip)!;
+}
+
+function start(): void {
+  if (ctx) return void ctx.resume();
+  ctx = new AudioContext();
+  filter = ctx.createBiquadFilter();
+  filter.type = 'lowpass';
+  master = ctx.createGain();
+  master.gain.value = muted ? 0 : 1;
+  filter.connect(master).connect(ctx.destination);
+  apply();
+}
+
+// Crossfade to the wanted recording if it changed, then glide the filter and pitch to the wanted tone.
+async function apply(): Promise<void> {
+  if (!ctx) return;
+  const t = ctx.currentTime;
+  const target = want;
+  if (current && current.clip !== target?.clip) {
+    const old = current;
+    old.gain.gain.setTargetAtTime(0, t, FADE / 3);
+    old.src.stop(t + FADE * 2);
+    current = null;
+  }
+  if (!target) return;
+  filter.frequency.setTargetAtTime(target.tone.cutoff, t, GLIDE / 3);
+  if (!current) {
+    const buf = await load(target.clip).catch(() => null);
+    if (!buf || want !== target || current) return; // failed, or the player moved on while it loaded
+    const src = ctx.createBufferSource();
+    src.buffer = buf;
+    src.loop = true;
+    const gain = ctx.createGain();
+    gain.gain.value = 0;
+    src.connect(gain).connect(filter);
+    src.start(0, Math.random() * buf.duration); // a different point each visit, so it doesn't sound like a loop
+    current = { clip: target.clip, src, gain };
+  }
+  const now = ctx.currentTime;
+  current.gain.gain.setTargetAtTime(target.tone.gain, now, FADE / 3);
+  current.src.detune.setTargetAtTime(target.tone.detune, now, GLIDE / 3);
+}
+
+/** Play a stop's recording at its sound level. Pass `map` while riding to it. */
+export function ambient(stopId: string, level: Sound | 'map'): void {
+  const clip = CLIPS[stopId] ?? DEFAULT_CLIP;
+  if (want?.clip === clip && want.tone === TONES[level]) return;
+  want = { clip, tone: TONES[level] };
+  apply();
+}
+
+/** Fade out (title, gallery and other screens with no place). */
+export function ambientOff(): void {
+  want = null;
+  apply();
+}
+
+/** Small speaker button, fixed in the corner on every screen. */
+export function muteButton(): HTMLButtonElement {
+  const btn = h('button', { class: 'mute', type: 'button' });
+  const show = () => {
+    btn.textContent = muted ? '🔇' : '🔊';
+    btn.setAttribute('aria-label', muted ? 'Turn sound on' : 'Turn sound off');
+    btn.setAttribute('aria-pressed', String(muted));
+  };
+  btn.addEventListener('click', () => {
+    muted = !muted;
+    localStorage.setItem(MUTE_KEY, muted ? '1' : '0');
+    start();
+    master.gain.setTargetAtTime(muted ? 0 : 1, ctx!.currentTime, 0.1);
+    show();
+  });
+  show();
+  return btn;
+}
+
+// The first tap or key anywhere unlocks sound.
+for (const ev of ['pointerdown', 'keydown']) window.addEventListener(ev, start, { once: true, capture: true });

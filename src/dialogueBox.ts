@@ -1,6 +1,7 @@
 // The stage (sketch, sprite, sound indicator) and the dialogue box. Used by scenes and endings.
 import { h } from './dom';
 import { speakerName, sketchUrl, spriteUrl } from './content';
+import { ambient } from './audio';
 import type { Content, Line, Mode, Sound } from './types';
 
 const MODE_LABEL: Record<Mode, string> = {
@@ -29,6 +30,7 @@ export function createStage(c: Content) {
   const box = h('section', { class: 'dialogue' }, h('div', { class: 'who' }, speaker, mode), text, actions);
 
   let placeSound: Sound = 'quiet';
+  let placeId = '';
 
   function setPlace(id: string, label: string, s: Sound) {
     const url = sketchUrl(id);
@@ -37,13 +39,15 @@ export function createStage(c: Content) {
     name.textContent = label;
     name.hidden = !!url;
     placeSound = s;
+    placeId = id;
   }
 
-  // The sound indicator goes flat whenever Ga-eul is the focus.
+  // The sound indicator goes flat, and the ambient sound sinks away, whenever Ga-eul is the focus.
   function setSound(focusGaeul: boolean) {
     sound.dataset.level = String(focusGaeul ? 0 : SOUND_LEVEL[placeSound]);
     soundLabel.textContent = focusGaeul ? 'silence' : placeSound;
     sound.setAttribute('aria-label', `Sound: ${soundLabel.textContent}`);
+    ambient(placeId, focusGaeul ? 'silence' : placeSound);
   }
 
   function setBox(who: string | null, m: Mode | 'choice', label: string, t: string) {
