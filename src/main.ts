@@ -7,7 +7,6 @@ import { whoScreen } from './screens/who';
 import { creditsScreen } from './screens/credits';
 import { mapScreen } from './screens/map';
 import { sceneScreen } from './screens/scene';
-import { revealScreen } from './screens/reveal';
 import { galleryScreen } from './screens/gallery';
 import { endingScreen } from './screens/ending';
 import { mountDebug } from './debug';
@@ -27,7 +26,6 @@ const screens: Record<ScreenId, (r: Route) => HTMLElement> = {
   credits: () => creditsScreen(content),
   map: (r) => mapScreen(content, r.param === 'film' ? 'film' : 'route'),
   scene: (r) => sceneScreen(content, r.param ?? ''),
-  reveal: (r) => revealScreen(content, r.param ?? ''),
   gallery: () => galleryScreen(content),
   ending: () => endingScreen(content),
 };

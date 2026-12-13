@@ -11,7 +11,6 @@ export function galleryScreen(c: Content): HTMLElement {
     { class: 'screen screen-gallery' },
     backButton(),
     h('h2', {}, 'Gallery'),
-    h('p', { class: 'lede' }, 'The filming places, then and now: a still from the film, and a photo taken on site by Matina Asgari.'),
     h('section', { class: 'gallery' }, ...places.map((l) => item(l))),
   );
 }

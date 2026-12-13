@@ -1,7 +1,6 @@
 import { h } from '../dom';
 import { go, onLeave } from '../router';
 import { state, save, passes, effectsOf, applyEffects, addJournal, isChoice } from '../game';
-import { photoUrl } from '../content';
 import { createStage } from '../dialogueBox';
 import { notebookButton, toast } from '../ui';
 import { backButton } from './common';
@@ -62,8 +61,7 @@ export function sceneScreen(c: Content, id: string): HTMLElement {
     state.completed.push(id);
     state.current = null;
     save();
-    // The reveal needs Matina's photo; without one, go straight back to the map.
-    go(photoUrl(loc) ? 'reveal' : 'map', photoUrl(loc) ? id : undefined);
+    go('map');
   }
 
   step();

@@ -1,6 +1,6 @@
 // The stage (sketch, sprite, sound indicator) and the dialogue box. Used by scenes and endings.
 import { h } from './dom';
-import { sceneImageUrl, speakerName, sketchUrl, spriteUrl, stillUrls } from './content';
+import { speakerName, sketchUrl, spriteUrl, stillUrls } from './content';
 import { ambient, levels, isMuted } from './audio';
 import type { Content, Line, Mode, Sound } from './types';
 
@@ -31,7 +31,7 @@ export function createStage(c: Content) {
   let placeId = '';
 
   function setPlace(id: string, label: string, s: Sound) {
-    const url = sceneImageUrl(id) ?? sketchUrl(id) ?? stillUrls(id)[0] ?? null;
+    const url = sketchUrl(id) ?? stillUrls(id)[0] ?? null;
     bg.hidden = !url;
     if (url) bg.src = url;
     name.textContent = label;

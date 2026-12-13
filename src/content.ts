@@ -123,11 +123,6 @@ export function stillUrls(id: string): string[] {
   return assetsFile.stills.filter((f) => re.test(f)).map((f) => `${BASE}stills/${f}`);
 }
 
-/** A picture chosen for the scene backdrop (public/stills/<id>-scene.jpg), or null. */
-export function sceneImageUrl(id: string): string | null {
-  return has(assetsFile.stills, `${id}-scene.jpg`) ? `${BASE}stills/${id}-scene.jpg` : null;
-}
-
 /** Official character poster or film still for a character card (public/stills/char-<id>.jpg). */
 export function characterStillUrl(id: string): string | null {
   return has(assetsFile.stills, `char-${id}.jpg`) ? `${BASE}stills/char-${id}.jpg` : null;

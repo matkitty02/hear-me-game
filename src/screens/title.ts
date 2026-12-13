@@ -28,7 +28,7 @@ export function titleScreen(c: Content): HTMLElement {
           {},
           'Ride through real filming locations of ',
           h('em', {}, 'Hear Me: Our Summer'),
-          ' (청설, 2024). At each stop, play the scene, make choices the sisters will remember, and see the place as it looks today in photos taken on site.',
+          ' (청설, 2024). At each stop, play the scene, make choices the sisters will remember, and see the places as they look today in the Gallery.',
         ),
       ),
       h(

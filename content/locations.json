@@ -258,7 +258,9 @@
       "storyConfidence": "seen",
       "fieldwork": {
         "visited": null,
-        "photos": [],
+        "photos": [
+          "huiu-456-1.jpg"
+        ],
         "changedSinceFilming": "",
         "note": ""
       },
