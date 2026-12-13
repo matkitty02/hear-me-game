@@ -1,4 +1,4 @@
-// Ambient sound: Matina's field recordings, looped quietly under the map and the scenes.
+// Ambient sound: Matina's field recordings, looped quietly under the dialogue scenes.
 // Web Audio, so the filter, volume and pitch can follow the place's sound level (street / quiet / muffled)
 // and drop away when Ga-eul is the focus. Starts on the first tap (browsers block sound before that).
 import { h } from './dom';
@@ -30,12 +30,11 @@ function maybeReverse(buf: AudioBuffer): AudioBuffer {
 
 // How each sound level is heard: volume, low-pass cutoff (Hz) and pitch shift (cents).
 type Tone = { gain: number; cutoff: number; detune: number };
-const TONES: Record<Sound | 'map', Tone> = {
+const TONES: Record<Sound, Tone> = {
   street: { gain: 0.5, cutoff: 12000, detune: 0 },
   quiet: { gain: 0.3, cutoff: 2500, detune: -100 },
   muffled: { gain: 0.3, cutoff: 600, detune: -400 },
   silence: { gain: 0.06, cutoff: 220, detune: -900 }, // Ga-eul's moments: the world sinks away
-  map: { gain: 0.2, cutoff: 1500, detune: 0 }, // heard from the scooter, on the way there
 };
 
 const FADE = 1.5; // seconds, crossfade between recordings
@@ -102,8 +101,8 @@ async function apply(): Promise<void> {
   current.src.detune.setTargetAtTime(target.tone.detune, now, GLIDE / 3);
 }
 
-/** Play a stop's recording at its sound level. Pass `map` while riding to it. */
-export function ambient(stopId: string, level: Sound | 'map'): void {
+/** Play a stop's recording at its sound level. */
+export function ambient(stopId: string, level: Sound): void {
   const clip = CLIPS[stopId] ?? DEFAULT_CLIP;
   if (want?.clip === clip && want.tone === TONES[level]) return;
   want = { clip, tone: TONES[level] };

@@ -38,8 +38,8 @@ onRouteChange((r) => {
     location.replace('#/map');
     return;
   }
-  // Screens with a place (map, scene, ending) set their own ambient sound; the rest are quiet.
-  if (!['map', 'scene', 'ending'].includes(r.screen)) ambientOff();
+  // Ambient sound plays only in the dialogue (scenes and the ending); everywhere else is quiet.
+  if (r.screen !== 'scene' && r.screen !== 'ending') ambientOff();
   app.replaceChildren(screens[r.screen](r));
   app.dataset.screen = r.screen;
   window.scrollTo(0, 0);
