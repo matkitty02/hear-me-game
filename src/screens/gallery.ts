@@ -1,6 +1,6 @@
-// Every place on the route: Matina's photo, the sketch, the address and the film scene.
+// Every place on the route: the film still (then), Matina's photo (now), the address and the film scene.
 import { h } from '../dom';
-import { photoUrl, sketchUrl, storyStops } from '../content';
+import { photoUrl, sketchUrl, stillUrls, storyStops } from '../content';
 import { backButton } from './common';
 import type { Content, Location } from '../types';
 
@@ -12,14 +12,18 @@ export function galleryScreen(c: Content): HTMLElement {
     { class: 'screen screen-gallery' },
     backButton(),
     h('h2', {}, 'Gallery'),
-    h('p', { class: 'lede' }, `The filming places, then and now. Photos taken on site by Matina Asgari (${withPhotos} of ${places.length}).`),
+    h(
+      'p',
+      { class: 'lede' },
+      `The filming places, then and now: a still from the film, and a photo taken on site by Matina Asgari (${withPhotos} of ${places.length}).`,
+    ),
     h('section', { class: 'gallery' }, ...places.map((l) => item(l))),
   );
 }
 
 function item(l: Location): HTMLElement {
   const photo = photoUrl(l);
-  const sketch = sketchUrl(l.id);
+  const then = stillUrls(l.id)[0] ?? sketchUrl(l.id);
   const img = (src: string | null, alt: string, label: string) =>
     src ? h('img', { src, alt, loading: 'lazy' }) : h('div', { class: 'img-slot' }, label);
   return h(
@@ -28,8 +32,8 @@ function item(l: Location): HTMLElement {
     h(
       'div',
       { class: 'gallery-imgs' },
+      img(then, `${l.name} in the film`, 'Film still coming'),
       img(photo, `${l.name} today`, 'Photo coming'),
-      img(sketch, `${l.name}, sketch`, 'Sketch coming'),
     ),
     h('h3', {}, l.name),
     h('p', { class: 'small' }, l.address),

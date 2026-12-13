@@ -1,5 +1,5 @@
 {
-  "_note": "Filming locations from GAME_SPEC.md section 8.2. 'coords' are [lat, lng], geocoded from the Kakao Map result for each address on 6 Dec 2026 and calibrated against Hapjeong and City Hall stations (about 20 m accuracy). 'filmOrder' is null until Matina's rewatch gives a timestamp. 'sceneNotes' is null until Matina fills the section 8.3 template; until then the stop plays the 'Scene notes needed' placeholder. 'confidence': 'seen' = matches the film still for that address, '?' = best guess, confirm in the rewatch. filmOrder holds research sort codes (S00..S18, not timestamps): shop is S00 because it is also the start stop; huiu-445 and samseon-44 are filler rides moved to S06b/S07b to carry the parent and bus memories. 'filmScene' is the player-facing, spoiler-free one-liner shown on the map and in the gallery; storyLink and sceneNotes are working notes. 'label' is the short map label for off-route filming places.",
+  "_note": "Filming locations from GAME_SPEC.md section 8.2. 'coords' are [lat, lng], geocoded from the Kakao Map result for each address on 6 Dec 2026 and rechecked on 13 Dec 2026 (Mulsori Saesori Pension moved about 14 km; Incheon Jung-gu addresses now Jemulpo-gu) and calibrated against Hapjeong and City Hall stations (about 20 m accuracy). 'filmOrder' is null until Matina's rewatch gives a timestamp. 'sceneNotes' is null until Matina fills the section 8.3 template; until then the stop plays the 'Scene notes needed' placeholder. 'confidence': 'seen' = matches the film still for that address, '?' = best guess, confirm in the rewatch. filmOrder holds research sort codes (S00..S18, not timestamps): shop is S00 because it is also the start stop; huiu-445 and samseon-44 are filler rides moved to S06b/S07b to carry the parent and bus memories. 'filmScene' is the player-facing, spoiler-free one-liner shown on the map and in the gallery; storyLink and sceneNotes are working notes. 'label' is the short map label for off-route filming places.",
   "districts": [
     {
       "id": "mapo",
@@ -827,7 +827,7 @@
     {
       "id": "pool-seobu",
       "name": "Seobu Sports Center indoor pool",
-      "address": "Yangju, Gyeonggi-do",
+      "address": "132, Gwangseok-ri, Gwangjeok-myeon, Yangju-si, Gyeonggi-do",
       "district": "other",
       "type": "map-only",
       "coords": [
@@ -875,7 +875,7 @@
     {
       "id": "sahmyook",
       "name": "Sahmyook Univ. Sports & Culture Center",
-      "address": "Gongneung-dong, Nowon-gu, Seoul",
+      "address": "26-21, Gongneung-dong, Nowon-gu, Seoul",
       "district": "other",
       "type": "map-only",
       "coords": [
@@ -961,7 +961,7 @@
     {
       "id": "bus",
       "name": "Yeouinaru Station bus stop",
-      "address": "Yeouido-dong, Yeongdeungpo-gu, Seoul",
+      "address": "30, Yeouido-dong, Yeongdeungpo-gu, Seoul (bus stop toward 63 Building)",
       "district": "other",
       "type": "map-only",
       "coords": [
@@ -1006,7 +1006,7 @@
     {
       "id": "pool-munhak",
       "name": "Munhak Park Tae-hwan Aquatics Center",
-      "address": "Incheon",
+      "address": "515, Munhak-dong, Michuhol-gu, Incheon",
       "district": "other",
       "type": "map-only",
       "coords": [
@@ -1050,7 +1050,7 @@
     {
       "id": "pool-dowon",
       "name": "Incheon Dowon municipal pool",
-      "address": "Dowon-dong, Incheon",
+      "address": "47, Dowon-dong, Jemulpo-gu, Incheon",
       "district": "other",
       "type": "map-only",
       "coords": [
@@ -1098,7 +1098,7 @@
     {
       "id": "saetgol",
       "name": "Saetgol-ro 41beon-gil",
-      "address": "Dowon-dong, Incheon",
+      "address": "12-155, Dowon-dong, Jemulpo-gu, Incheon",
       "district": "other",
       "type": "map-only",
       "coords": [
@@ -1140,7 +1140,7 @@
     {
       "id": "dasan",
       "name": "Dasan Ecological Park riverside rest area",
-      "address": "Namyangju, Gyeonggi-do",
+      "address": "San 81-8, Neungnae-ri, Joan-myeon, Namyangju-si, Gyeonggi-do",
       "district": "other",
       "type": "map-only",
       "coords": [
@@ -1183,7 +1183,7 @@
     {
       "id": "hospital",
       "name": "Urban Works Studio (hospital set)",
-      "address": "Goyang, Gyeonggi-do",
+      "address": "191-1, Deogeun-dong, Deogyang-gu, Goyang-si, Gyeonggi-do",
       "district": "other",
       "type": "map-only",
       "coords": [
@@ -1232,12 +1232,12 @@
     {
       "id": "pension",
       "name": "Mulsori Saesori Pension",
-      "address": "Yangpyeong, Gyeonggi-do",
+      "address": "695-7, Suip-ri, Seojong-myeon, Yangpyeong-gun, Gyeonggi-do",
       "district": "other",
       "type": "map-only",
       "coords": [
-        37.52025,
-        127.37945
+        37.64669,
+        127.3761
       ],
       "filmOrder": "S16",
       "sound": "quiet",

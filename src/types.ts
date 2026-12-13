@@ -127,6 +127,7 @@ export interface Credits {
   map: string;
   locationSource: LinkRef[];
   storySources: LinkRef[];
+  stills: { text: string; sources: LinkRef[] };
   note: string;
 }
 

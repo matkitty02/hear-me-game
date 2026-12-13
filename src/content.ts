@@ -116,3 +116,14 @@ export function sketchUrl(id: string): string | null {
 export function spriteUrl(name: string): string | null {
   return has(assetsFile.sprites, `${name}.png`) ? `${BASE}sprites/${name}.png` : null;
 }
+
+/** Film stills of a place (public/stills/<id>-1.jpg, <id>-2.jpg, ...), first one first. */
+export function stillUrls(id: string): string[] {
+  const re = new RegExp(`^${id}-\\d+\\.jpg$`);
+  return assetsFile.stills.filter((f) => re.test(f)).map((f) => `${BASE}stills/${f}`);
+}
+
+/** Official character poster or film still for a character card (public/stills/char-<id>.jpg). */
+export function characterStillUrl(id: string): string | null {
+  return has(assetsFile.stills, `char-${id}.jpg`) ? `${BASE}stills/char-${id}.jpg` : null;
+}

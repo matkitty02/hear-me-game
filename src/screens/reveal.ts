@@ -1,7 +1,7 @@
 // After a stop: the sketch dissolves into Matina's photo, with a then/now slider and a fieldwork note.
 import { h } from '../dom';
 import { go } from '../router';
-import { photoUrl, sketchUrl } from '../content';
+import { photoUrl, sketchUrl, stillUrls } from '../content';
 import type { Content } from '../types';
 
 export function revealScreen(c: Content, id: string): HTMLElement {
@@ -11,13 +11,13 @@ export function revealScreen(c: Content, id: string): HTMLElement {
     queueMicrotask(() => go('map'));
     return h('main');
   }
-  const sketch = sketchUrl(id);
+  const sketch = sketchUrl(id) ?? stillUrls(id)[0];
   const now = h('img', { class: 'reveal-now', src: photo, alt: `${loc.name} today, photo by Matina Asgari` });
   const frame = h('div', { class: 'reveal' }, now);
 
   if (sketch) {
     // The sketch sits on top and is clipped by the slider: left = summer in the film, right = now.
-    const then = h('img', { class: 'reveal-then', src: sketch, alt: `${loc.name}, sketch of the summer in the film` });
+    const then = h('img', { class: 'reveal-then', src: sketch, alt: `${loc.name} in the film` });
     const slider = h('input', { type: 'range', min: '0', max: '100', value: '100', class: 'reveal-slider', 'aria-label': 'Then and now' });
     const setClip = (v: number) => (then.style.clipPath = `inset(0 ${100 - v}% 0 0)`);
     slider.addEventListener('input', () => setClip(Number(slider.value)));

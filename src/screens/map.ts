@@ -8,7 +8,7 @@ import 'leaflet.markercluster/dist/MarkerCluster.css';
 import { h } from '../dom';
 import { go, onLeave } from '../router';
 import { state, save, selectEnding } from '../game';
-import { storyStops, nextStop } from '../content';
+import { storyStops, nextStop, stillUrls } from '../content';
 import { notebookButton } from '../ui';
 import { sfx } from '../audio';
 import { backButton } from './common';
@@ -138,6 +138,7 @@ export function mapScreen(c: Content, tab: 'route' | 'film'): HTMLElement {
             h(
               'button',
               { type: 'button', onclick: () => show(l) },
+              filmStill(l, 'film-thumb'),
               h('span', { class: 'film-label' }, l.label ?? l.name),
               h('span', { class: 'film-name' }, l.name),
               h('span', { class: 'film-scene' }, l.filmScene),
@@ -149,6 +150,7 @@ export function mapScreen(c: Content, tab: 'route' | 'film'): HTMLElement {
   } else if (next) {
     below.classList.add('map-card');
     below.append(
+      filmStill(next, 'film-thumb map-card-still') ?? '',
       h('p', { class: 'map-card-label' }, `Stop ${stops.indexOf(next) + 1} · ${districtName(c, next)}`),
       h('h2', {}, next.name),
       h('p', { class: 'small' }, next.address),
@@ -189,6 +191,12 @@ function legend(tab: 'route' | 'film'): HTMLElement {
   );
 }
 
+// The place's first film still, or nothing.
+function filmStill(l: Location, cls: string): HTMLElement | null {
+  const src = stillUrls(l.id)[0];
+  return src ? h('img', { class: cls, src, alt: `${l.name} in the film`, loading: 'lazy' }) : null;
+}
+
 function districtName(c: Content, l: Location): string {
   return c.districts.find((d) => d.id === l.district)?.name ?? '';
 }
@@ -197,6 +205,7 @@ function popup(c: Content, l: Location, status: Status, onRide: () => void): HTM
   const body = h(
     'div',
     { class: 'popup' },
+    filmStill(l, 'popup-still'),
     l.label ? h('span', { class: 'film-label' }, l.label) : null,
     h('strong', {}, l.name),
     h('p', { class: 'small' }, `${districtName(c, l)} · ${l.address}`),

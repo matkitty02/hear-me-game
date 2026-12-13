@@ -1,6 +1,6 @@
 import { h } from '../dom';
 import { backButton, confidenceTag } from './common';
-import { givenName, spriteUrl } from '../content';
+import { characterStillUrl, givenName, spriteUrl } from '../content';
 import type { Character, Content } from '../types';
 
 export function whoScreen(c: Content): HTMLElement {
@@ -23,7 +23,7 @@ function card(ch: Character): HTMLElement {
   return h(
     'article',
     { class: `card${ch.main ? ' card-main' : ''}` },
-    ch.sprite ? sketch(ch, given) : null,
+    ch.sprite || characterStillUrl(ch.id) ? sketch(ch, given) : null,
     h(
       'div',
       { class: 'card-body' },
@@ -35,12 +35,17 @@ function card(ch: Character): HTMLElement {
   );
 }
 
-// Uses the generated sprite once it exists (milestone 6); until then a drawn placeholder frame.
+// The generated sprite if there is one, else the character poster or film still, else a drawn placeholder frame.
 function sketch(ch: Character, label: string): HTMLElement {
-  const url = spriteUrl(`${ch.sprite}-standing`);
+  const sprite = ch.sprite ? spriteUrl(`${ch.sprite}-standing`) : null;
+  const still = characterStillUrl(ch.id);
   return h(
     'div',
-    { class: 'card-sketch' },
-    url ? h('img', { src: url, alt: `Sketch of ${ch.name}`, loading: 'lazy' }) : h('span', { class: 'sketch-initial' }, label),
+    { class: `card-sketch${!sprite && still ? ' card-photo' : ''}` },
+    sprite
+      ? h('img', { src: sprite, alt: `Sketch of ${ch.name}`, loading: 'lazy' })
+      : still
+        ? h('img', { src: still, alt: `${ch.name} in Hear Me: Our Summer`, loading: 'lazy' })
+        : h('span', { class: 'sketch-initial' }, label),
   );
 }

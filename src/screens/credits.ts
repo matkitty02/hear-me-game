@@ -26,6 +26,7 @@ export function creditsScreen(c: Content): HTMLElement {
       h('p', {}, c.credits.map),
       h('p', { class: 'small' }, c.credits.note),
     ),
+    h('section', { class: 'paper' }, h('h3', {}, 'Film stills and posters'), h('p', {}, c.credits.stills.text), links(c.credits.stills.sources)),
     h('section', { class: 'paper' }, h('h3', {}, 'Filming locations'), links(c.credits.locationSource)),
     h('section', { class: 'paper' }, h('h3', {}, 'Story research'), links(c.credits.storySources)),
     h('button', { class: 'btn btn-danger', type: 'button', onclick: confirmReset }, 'Reset the game'),
