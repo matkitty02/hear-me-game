@@ -307,7 +307,7 @@ p { margin: 0 0 0.8em; }
 .gallery-item p { margin: 0; }
 .gallery-imgs { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px; }
 .gallery-imgs-one { grid-template-columns: 1fr; }
-.gallery-imgs-one img { aspect-ratio: 16 / 9; }
+.gallery-imgs.gallery-imgs-one img { aspect-ratio: 16 / 9; }
 .gallery-imgs img, .img-slot { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 8px; }
 .img-slot {
   display: grid; place-items: center; font: 1.1rem var(--hand); color: var(--ink-soft);
