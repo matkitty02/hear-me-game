@@ -17,6 +17,8 @@ const CLIPS: Record<string, string> = {
   shop: 'recording-3',
 };
 const DEFAULT_CLIP = 'hapjeong-1';
+// Each recording has two cuts; one is picked at random each time a place's sound starts, for variety.
+const pick = (clip: string) => (Math.random() < 0.5 ? clip : `${clip}-b`);
 
 // How each sound level is heard: volume, low-pass cutoff (Hz) and pitch shift (cents).
 type Tone = { gain: number; cutoff: number; detune: number };
@@ -76,7 +78,7 @@ async function apply(): Promise<void> {
   if (!target) return;
   filter.frequency.setTargetAtTime(target.tone.cutoff, t, GLIDE / 3);
   if (!current) {
-    const buf = await load(target.clip).catch(() => null);
+    const buf = await load(pick(target.clip)).catch(() => null);
     if (!buf || want !== target || current) return; // failed, or the player moved on while it loaded
     const src = ctx.createBufferSource();
     src.buffer = buf;
