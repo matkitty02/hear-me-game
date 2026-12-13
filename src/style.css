@@ -91,10 +91,7 @@ p { margin: 0 0 0.8em; }
 .about { max-width: 46ch; margin: 0 auto 28px; text-align: left; color: var(--ink-soft); font-size: 0.98rem; }
 .about p { margin-bottom: 0.7em; }
 .menu { display: grid; gap: 14px; max-width: 320px; margin: 0 auto 12px; }
-.project { max-width: 46ch; margin: 18px auto 4px; text-align: left; color: var(--ink-soft); font-size: 0.98rem; }
-.project summary { cursor: pointer; text-align: center; min-height: 44px; padding: 10px; font: 1rem var(--serif); color: var(--ink); }
-.project h2 { font: 1.3rem var(--hand); color: var(--mint-deep); margin: 0.8em 0 0.3em; }
-.project p { margin-bottom: 0.7em; }
+.screen-about p { max-width: 60ch; margin-bottom: 0.8em; }
 
 
 /* Paper panels and cards */

@@ -4,6 +4,7 @@ import { state } from './game';
 import { onRouteChange, type Route, type ScreenId } from './router';
 import { titleScreen } from './screens/title';
 import { whoScreen } from './screens/who';
+import { aboutScreen } from './screens/about';
 import { creditsScreen } from './screens/credits';
 import { mapScreen } from './screens/map';
 import { sceneScreen } from './screens/scene';
@@ -23,6 +24,7 @@ document.body.append(muteButton());
 const screens: Record<ScreenId, (r: Route) => HTMLElement> = {
   title: () => titleScreen(content),
   who: () => whoScreen(content),
+  about: () => aboutScreen(),
   credits: () => creditsScreen(content),
   map: (r) => mapScreen(content, r.param === 'film' ? 'film' : 'route'),
   scene: (r) => sceneScreen(content, r.param ?? ''),
