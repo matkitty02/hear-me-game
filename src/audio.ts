@@ -137,7 +137,7 @@ export function levels(n: number): number[] {
 export const isMuted = () => muted;
 
 // Short interface sounds (button click, scooter). They go straight to the master volume, so the mute button silences them too.
-const SFX_GAIN = { click: 0.35, scooter: 0.2 }; // the scooter stays quiet
+const SFX_GAIN = { click: 0.3, scooter: 0.25 }; // the scooter stays quiet
 export function sfx(name: keyof typeof SFX_GAIN): void {
   if (!ctx || muted) return;
   load(name)
