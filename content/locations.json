@@ -52,7 +52,8 @@
       "fieldwork": {
         "visited": null,
         "photos": [
-          "alley-1.jpg"
+          "alley-1.jpg",
+          "alley-2.jpg"
         ],
         "changedSinceFilming": "",
         "note": ""
@@ -428,7 +429,8 @@
           "greenworld-1.jpg"
         ],
         "changedSinceFilming": "",
-        "note": ""
+        "note": "",
+        "streetView": true
       },
       "sceneNotes": {
         "filmOrder": "S08",
@@ -566,7 +568,8 @@
           "store-1.jpg"
         ],
         "changedSinceFilming": "",
-        "note": ""
+        "note": "",
+        "streetView": true
       },
       "sceneNotes": {
         "filmOrder": "S05",

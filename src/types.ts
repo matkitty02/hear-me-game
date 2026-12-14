@@ -28,6 +28,8 @@ export interface Fieldwork {
   photos: string[];
   changedSinceFilming: string;
   note: string;
+  /** The photo is a street view image, not Matina's own. */
+  streetView?: boolean;
 }
 
 export interface Location {

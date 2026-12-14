@@ -103,10 +103,9 @@ export function nextStop(c: Content, completed: string[]): Location | undefined 
 const BASE = import.meta.env.BASE_URL;
 const has = (list: string[], file: string) => list.includes(file);
 
-/** Matina's first photo of a place, or null. */
-export function photoUrl(l: Location): string | null {
-  const f = l.fieldwork.photos.find((p) => has(assetsFile.photos, p));
-  return f ? `${BASE}photos/${f}` : null;
+/** Matina's photos of a place that exist, first one first. */
+export function photoUrls(l: Location): string[] {
+  return l.fieldwork.photos.filter((p) => has(assetsFile.photos, p)).map((p) => `${BASE}photos/${p}`);
 }
 
 export function sketchUrl(id: string): string | null {
